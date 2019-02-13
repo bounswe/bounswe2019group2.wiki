@@ -1,7 +1,7 @@
 # Meeting Minute - 1
-## Meeting Information
-**Meeting Date/Starting Time:** 12.02.2019, 17:30
-**Meeting Purpose:** Meet and greet, get started
+## Meeting Information <br>
+**Meeting Date/Starting Time:** February 12, 17:30 <br>
+**Meeting Purpose:** Meet and greet, get started <br>
 **Meeting Location:** Bogazici University Northern Campus Study Lounge
 
 ## Attendees
@@ -47,7 +47,7 @@ Item | Notes |
 | | Readme Page | Dilruba | February 17, 23:59 |
 | | Wiki Home Page | Furkan | February 17, 23:59 |
 | | Personal Wiki Pages | Everyone | February 17, 23:59 |
-| | Issue Labels and Customization | who | February 17, 23:59 |
+| | Issue Labels and Customization | Everyone | February 17, 23:59 |
 | | Github Repo Research | Everyone | February 17, 23:59 |
-| | Communication Plan | who | February 17, 23:59 |
-| | Next week's meeting preparation| who | February 17, 23:59 |
+| | Communication Plan | Adil Numan | February 17, 23:59 |
+| | Next week's meeting preparation | Buse | Just after Assignment 2 is released |
