@@ -1,0 +1,1 @@
+I am a Computer Engineering student at Boğaziçi University. This is my personal page for CMPE352 Group 2. 
