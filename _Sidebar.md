@@ -6,7 +6,7 @@ Group 2
 * 
 
 # Members
-* [[Murat Can Bayraktar]] (Communicator)
+* [[Murat Can Bayraktar(Communicator)]] 
 * [[Mert Yüksekgönül]]
 * [[Adil Numan Çelik]]
 * [[Buse Giledereli]]
