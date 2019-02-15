@@ -7,7 +7,7 @@ We will be working in this repository for CMPE352 and CMPE451, Fundamentals of S
 
 ### Communication Plan
 
-* You can see our communication plan [here!](https://github.com/bounswe/bounswe2018group2/wiki/Communication-Plan)
+* You can see our communication plan [here!](https://github.com/bounswe/bounswe2019group2/wiki/Communication-Plan)
 
 ### Group Members
 * [[Murat Can Bayraktar(Communicator)]] 
