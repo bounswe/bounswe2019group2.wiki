@@ -45,7 +45,7 @@ Item | Notes |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark: | Meeting Notes | Mert | February 17, 23:59 |
 | | Readme Page | Dilruba | February 17, 23:59 |
-| | Wiki Home Page | Furkan | February 17, 23:59 |
+| :heavy_check_mark:| Wiki Home Page | Furkan | February 17, 23:59 |
 | | Personal Wiki Pages | Everyone | February 17, 23:59 |
 | | Issue Labels and Customization | Everyone | February 17, 23:59 |
 | | Github Repo Research | Everyone | February 17, 23:59 |
