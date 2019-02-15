@@ -3,7 +3,8 @@ Group 2
 * [Meeting #1 - February 12](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231)
 
 # Resources
-* 
+* [[A Quick Guide to Git and GitHub]]
+* [[Research on GitHub repositories]]
 
 # Members
 * [[Murat Can Bayraktar(Communicator)]] 
