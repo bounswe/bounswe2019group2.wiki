@@ -1,1 +1,20 @@
 Welcome to the bounswe2019group2 wiki!
+
+We will be working in this repository for CMPE352 and CMPE451, Fundamentals of Software Engineering courses at Bogazici University.
+***
+## Meeting Notes
+* [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (12 Feb 2019)
+
+
+## Group Members
+* [[Murat Can Bayraktar(Communicator)]] 
+* [[Mert Yüksekgönül]]
+* [[Adil Numan Çelik]]
+* [[Buse Giledereli]]
+* [[Yunus Emre İnci]]
+* [[Çağrı Atahan Canbeyler]]
+* [[Fatih İver]]
+* [[Muhammet Furkan Gök]]
+* [[Rukiye Dilruba Köse]]
+* [[Özgür Solak]]
+* [[Yunus Kardaş]]
