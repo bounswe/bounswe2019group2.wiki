@@ -2,6 +2,9 @@ Group 2
 # Meetings
 * [Meeting #1 - February 12](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231)
 
+# Resources
+* 
+
 # Members
 * [Murat Can Bayraktar(Communicator)](https://github.com/bounswe/bounswe2019group2/wiki/Murat-Can-Bayraktar(Communicator))
 * [Mert Yüksekgönül](https://github.com/bounswe/bounswe2019group2/wiki/Mert-Yüksekgönül)
