@@ -19,6 +19,6 @@ _By : [[Mert Yüksekgönül]]_
 ## [Release It](https://github.com/webpro/release-it)
 **"CLI release tool for Git repos and npm packages."**
 * It's a tool for automated release of software, handles many things related to the release from changelogs to pre-releases.
-* The one very neat thing about this repo is their [demo gif](https://github.com/webpro/release-it#release-it-). That's a nice design choice for a readme page, lets you see imagine the tool is about without even reading a thing.
+* The one very neat thing about this repo is their [demo gif](https://github.com/webpro/release-it#release-it-). That's a nice design choice for a readme page, lets you imagine what the tool is about without even reading a thing.
 
 _By : [[Mert Yüksekgönül]]_
