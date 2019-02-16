@@ -7,11 +7,18 @@ We explored Github to discover useful repositories with good software engineerin
 
 _By : [Çağrı Atahan Canbeyler](https://github.com/bounswe/bounswe2019group2/wiki/%C3%87a%C4%9Fr%C4%B1-Atahan-Canbeyler)_
 
-
 ## [Snowplow](https://github.com/snowplow/snowplow)
 **"Snowplow is an enterprise-strength marketing and product analytics platform."**
 * It's basically an end to end platform for data collection and analytics.
 * One things that is really great is the content in the wiki page. Everything a user may need is easily accessible. Even though you are not sure how to start, the wiki page lets you figure out how to get there.
 * The basic depiction of their [technology](https://github.com/snowplow/snowplow#snowplow-technology-101) lets you grasp the idea of their product, even if you are not familiar with the topic. 
+
+_By : [[Mert Yüksekgönül]]_
+
+
+## [Release It](https://github.com/webpro/release-it)
+**"CLI release tool for Git repos and npm packages."**
+* It's a tool for automated release of software, handles many things related to the release from changelogs to pre-releases.
+* The one very neat thing about this repo is their [demo gif](https://github.com/webpro/release-it#release-it-). That's a nice design choice for a readme page, lets you see imagine the tool is about without even reading a thing.
 
 _By : [[Mert Yüksekgönül]]_
