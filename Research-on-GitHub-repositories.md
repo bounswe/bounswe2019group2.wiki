@@ -5,4 +5,4 @@ We explored Github to discover useful repositories with good software engineerin
 * It is not complex to understand, tags and documentation are simple.
 * Users can customize whatever they want.
 
-_picked by : [Çağrı Atahan Canbeyler](https://github.com/aysurzayeb)_
+_By : [Çağrı Atahan Canbeyler](https://github.com/aysurzayeb)_
