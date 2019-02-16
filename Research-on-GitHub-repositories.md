@@ -4,4 +4,5 @@ We explored Github to discover useful repositories with good software engineerin
 #### "Atom is a hackable text editor for the 21st century."
 * It is not complex to understand, tags and documentation are simple.
 * Users can customize whatever they want.
+
 _picked by : [Çağrı Atahan Canbeyler](https://github.com/aysurzayeb)_
