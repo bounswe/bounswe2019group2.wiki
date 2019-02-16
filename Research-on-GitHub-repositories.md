@@ -22,3 +22,11 @@ _By : [[Mert Yüksekgönül]]_
 * The one very neat thing about this repo is their [demo gif](https://github.com/webpro/release-it#release-it-). That's a nice design choice for a readme page, lets you imagine what the tool is about without even reading a thing.
 
 _By : [[Mert Yüksekgönül]]_
+
+## [AllenNLP](https://github.com/allenai/allennlp)
+**"A natural language processing research library, built on PyTorch, for developing state-of-the-art deep learning models on a wide variety of linguistic tasks."**
+* AllenNLP makes it possible to develop deep learning models for NLP tasks without writing any code.
+* Besides its simplicity, its modular design gives you the ability to change or extend any built-in behavior.
+* The source code is well written and tested.
+
+_By : [[Yunus Emre İnci]]_
