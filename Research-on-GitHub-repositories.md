@@ -27,6 +27,6 @@ _By : [[Mert Yüksekgönül]]_
 **"A natural language processing research library, built on PyTorch, for developing state-of-the-art deep learning models on a wide variety of linguistic tasks."**
 * AllenNLP makes it possible to develop deep learning models for NLP tasks without writing any code.
 * Besides its simplicity, its modular design gives you the ability to change or extend any built-in behavior.
-* The source code is well written and tested.
+* Its source code is well written and tested.
 
 _By : [[Yunus Emre İnci]]_
