@@ -1,4 +1,4 @@
-### # ## [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)
+## [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)
 
 I'm sure you've heard about Bitcoin. This repository is all about Bitcoin.
 
@@ -8,7 +8,7 @@ We democratize our societies to have a better world, now it is time for us to de
 
 One more thing, the book is free! It's awesome. [Check it out!](https://github.com/bitcoinbook/bitcoinbook) 
 
-### ## # [Udacity Nanodegrees](https://github.com/mikesprague/udacity-nanodegrees)
+## [Udacity Nanodegrees](https://github.com/mikesprague/udacity-nanodegrees)
 
 It is sometimes hard to find a free, good organized and high-quality resource to learn a topic. Information is spread out on the Internet. It may be a time-consuming activity to find exactly what you're looking for. 
 
