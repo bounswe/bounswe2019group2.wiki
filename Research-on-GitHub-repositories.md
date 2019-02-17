@@ -32,17 +32,12 @@ _By : [[Mert Yüksekgönül]]_
 _By : [[Yunus Emre İnci]]_
 
 ## [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)
-
-I'm sure you've heard about Bitcoin. This repository is all about Bitcoin.
-
-I've read several books about this digital currency. This book is my favorite one. I highly recommend it to anyone who is looking for detailed explanations for the topic. It may be a little bit overwhelming for starters. If you feel that way, I suggest you skip those pages and just focus on the concepts rather than petty details.
-
-We democratize our societies to have a better world, now it is time for us to democratize our money. It is time to take power back to individuals.
-
-One more thing, the book is free! It's awesome. [Check it out!](https://github.com/bitcoinbook/bitcoinbook) 
+**"Programming the Open Blockchain"**
+* This repository includes detailed explanations about the dynamics of Bitcoin and it's blockchain.
+* The step-by-step approach lets you build your knowledge base in a solid manner. 
+* If it is okay for you to read on GitHub, then it is free and open for contribution.
 
 _By : [Fatih İver](https://github.com/bounswe/bounswe2019group2/wiki/Fatih-%C4%B0ver)_
-
 
 ## [Udacity Nanodegrees](https://github.com/mikesprague/udacity-nanodegrees)
 
