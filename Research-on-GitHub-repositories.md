@@ -55,3 +55,9 @@ _By : [Fatih İver](https://github.com/bounswe/bounswe2019group2/wiki/Fatih-%C4%
 
 _By : [Fatih İver](https://github.com/bounswe/bounswe2019group2/wiki/Fatih-%C4%B0ver)_
 
+## [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)
+**All algorithms implemented in Python for education**
+* It shows basic algorithms with explanations.
+* Also, it has a lot of topics in it like machine learning etc.
+
+_By : [[Rukiye Dilruba Köse]]_
