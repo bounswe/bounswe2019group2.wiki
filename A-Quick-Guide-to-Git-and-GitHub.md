@@ -91,7 +91,7 @@ _Downloads bookmark history and incorporates changes_
 `git reset [commit]` <br>
 _Undoes all commits after [commit], preserving changes locally_
 
-`git reset --hard [commit]`
+`git reset --hard [commit]` <br>
 _Discards all history and changes back to the specified amount_
 
 \* This commands and explanations are taken from the official [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf). 
