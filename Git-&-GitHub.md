@@ -1,4 +1,4 @@
-## What is [Git](https://git-scm.com/)?
+## [What is Git?](https://git-scm.com/)
 
 Git is a distributed version control system. 
 
@@ -22,5 +22,5 @@ Again Git Book says:
 
 ***
 
-## What is [GitHub](https://github.com/)?
+## [What is GitHub?](https://github.com/)
 Github is a website and cloud-based hosting service built around the Git tool that helps developers store and manage their code.
