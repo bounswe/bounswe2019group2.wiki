@@ -10,7 +10,7 @@ _By : [[Çağrı Atahan Canbeyler]]_
 ## [TensorFlow](https://github.com/tensorflow/tensorflow)
 **"TensorFlow is an open source software library for numerical computation using data flow graphs."**
 * Labels are clear and it is easy to understand for everyone.
-* Especially the "Build status" part is made so obvious and well-organized.
+* Especially the "Build status" part is made it so obvious and well-organized.
 
 _By : [[Çağrı Atahan Canbeyler]]_
 
