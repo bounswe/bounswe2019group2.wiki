@@ -94,12 +94,15 @@ _Undoes all commits after [commit], preserving changes locally_
 `git reset --hard [commit]`
 _Discards all history and changes back to the specified amount_
 
+* This commands and explanations are taken from the official [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf). 
+
 ### Resources:
 
 * https://medium.com/launch-school/understanding-git-and-github-8ac987877a5
 * https://www.youtube.com/watch?v=w3jLJU7DT5E
 * https://git-scm.com
 * https://youtu.be/1ffBJ4sVUb4
+* https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
 
 
 
