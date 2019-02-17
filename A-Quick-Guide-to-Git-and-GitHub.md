@@ -35,6 +35,52 @@ _Creates a new local repository with the specified name_
 `git clone [url]` <br>
 _Downloads a project and its entire version history_
 
+### To Make Changes
+`git status` <br>
+_Lists all new or modified files to be committed_
+
+`git diff` <br>
+_Shows file differences not yet staged_
+
+`git add [file]` <br>
+_Snapshots the file in preparation for versioning_
+
+`git commit -m "[descriptive message]"` <br>
+_Records file snapshots permanently in version history_
+
+### To Group Changes
+`git branch` <br>
+_Lists all local branches in the current repository_
+
+`git branch [branch-name]` <br>
+_Creates a new branch_
+
+`git checkout [branch-name]` <br>
+_Switches to the specified branch and updates the working directory_
+
+`git merge [branch]` <br>
+_Combines the specified branch's history into the current branch_
+
+`git branch -d [branch-name]` <br>
+_Deletes the specified branch_
+
+### To Review History
+`git log` <br>
+_Lists version history for the current branch_
+
+`git diff [first-branch]...[second-branch]` <br>
+_Shows content differences between two branches_
+
+`git show [commit]` <br>
+_Outputs metadata and content changes of the specified commit_
+
+
+
+
+
+
+
+
 ### Resources:
 
 * https://medium.com/launch-school/understanding-git-and-github-8ac987877a5
