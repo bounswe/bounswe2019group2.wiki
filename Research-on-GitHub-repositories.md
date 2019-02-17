@@ -39,15 +39,12 @@ _By : [[Yunus Emre İnci]]_
 
 _By : [Fatih İver](https://github.com/bounswe/bounswe2019group2/wiki/Fatih-%C4%B0ver)_
 
-## [Udacity Nanodegrees](https://github.com/mikesprague/udacity-nanodegrees)
-
-It is sometimes hard to find a free, good organized and high-quality resource to learn a topic. Information is spread out on the Internet. It may be a time-consuming activity to find exactly what you're looking for. 
-
-This repository is here to save us! 
-
-It shows in which order the courses on Udacity should be taken to learn a topic and build your knowledge step by step, not by jumping one thing to another. 
-
-I'm sure you will absolutely like it if you are a fan of Udacity like me. Don't forget to [check it out](https://github.com/mikesprague/udacity-nanodegrees)!
+## [Linux](https://github.com/torvalds/linux)
+**"Linux Kernel Source Tree"**
+* This is the original source tree of Linux Project by Linus Torvalds. (Not much to say about it)
+* It is a great place to start coding an operating system since they include documentation about how to start and get involved in the project for starters.
+* They have infinitely many contributors.
+* Since this is a huge and practical repository, it is very likely that you get overwhelmed. It is okay to feel bad.
 
 _By : [Fatih İver](https://github.com/bounswe/bounswe2019group2/wiki/Fatih-%C4%B0ver)_
 
