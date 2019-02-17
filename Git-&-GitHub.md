@@ -23,4 +23,5 @@ Again Git Book says:
 ***
 
 ## [What is GitHub?](https://github.com/)
-Github is a website and cloud-based hosting service built around the Git tool that helps developers store and manage their code.
+
+Github is a website and cloud-based hosting platform built around the Git tool that helps developers store, manage, track and control their code.
