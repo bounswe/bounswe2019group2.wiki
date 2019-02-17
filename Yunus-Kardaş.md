@@ -1,0 +1,1 @@
+Hi, I am Yunus Kardaş. I am a Computer Engineering student at Bogazici University. This is my personal page for CMPE352 group project. You can check out my Github profile [here](https://github.com/ynskardas)
