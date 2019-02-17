@@ -74,12 +74,25 @@ _Shows content differences between two branches_
 `git show [commit]` <br>
 _Outputs metadata and content changes of the specified commit_
 
+### To Synchronize Changes
+`git fetch [bookmark]` <br>
+_Downloads all history from the repository bookmark_
 
+`git merge [bookmark]/[branch]` <br>
+_Combines bookmark's branch into current local branch_
 
+`git push [alias] [branch]` <br>
+_Uploads all local branch commits to GitHub_
 
+`git pull` <br>
+_Downloads bookmark history and incorporates changes_
 
+### To Redo Commits
+`git reset [commit]` <br>
+_Undoes all commits after [commit], preserving changes locally_
 
-
+`git reset --hard [commit]`
+_Discards all history and changes back to the specified amount_
 
 ### Resources:
 
