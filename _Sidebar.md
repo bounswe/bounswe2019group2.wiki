@@ -1,6 +1,6 @@
 Group 2
 # Meetings
-* [Meeting #1 - February 12](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231)
+* [Meeting #1 - February 13](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231)
 * [Meeting #2 - February 20](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232)
 
 # Resources
