@@ -46,8 +46,8 @@ Item | Notes |
 | :heavy_check_mark: | 1-Meeting Notes | Mert | February 17, 23:59 |
 | :heavy_check_mark:| 2-Readme Page | Dilruba | February 17, 23:59 |
 | :heavy_check_mark:| 3-Wiki Home Page | Furkan | February 17, 23:59 |
-| | 4-Personal Wiki Pages | Everyone | February 17, 23:59 |
+|  :heavy_check_mark:| 4-Personal Wiki Pages | Everyone | February 17, 23:59 |
 | :heavy_check_mark:| 5-Issue Labels and Customization | Everyone | February 17, 23:59 |
-| | 6-Github Repo Research | Everyone | February 17, 23:59 |
+| :heavy_check_mark: | 6-Github Repo Research | Everyone | February 17, 23:59 |
 | :heavy_check_mark:| 7-Communication Plan | Adil Numan | February 17, 23:59 |
 | | 8-Next week's meeting preparation | Buse | Just after Assignment 2 is released |
