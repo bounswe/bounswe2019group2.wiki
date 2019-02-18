@@ -3,7 +3,7 @@ Welcome to the bounswe2019group2 wiki!
 We will be working in this repository for CMPE352 and CMPE451, Fundamentals of Software Engineering courses at Bogazici University.
 ***
 ### Meeting Notes
-* [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (12 Feb 2019)
+* [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (13 Feb 2019)
 
 ### Communication Plan
 
