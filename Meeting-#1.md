@@ -1,6 +1,6 @@
 # Meeting Minute - 1
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** February 12, 17:30 <br>
+**Meeting Date/Starting Time:** February 13, 17:30 <br>
 **Meeting Purpose:** Meet and greet, get started <br>
 **Meeting Location:** Bogazici University Northern Campus Study Lounge
 
