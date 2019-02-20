@@ -7,19 +7,15 @@
 * **1.1.1. Sign Up**
   * **1.1.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name and a surname and specifying their location through specifying on Google Maps.
   * **1.1.1.2.** Users should be able to sign up via their Google account. 
-   **1.1.1.3.** Users should be able to select a unique username on sign-in. 
 
 * **1.1.2. Sign In**
-   **1.1.2.1.** Users shall be able to sign in by their e-mail and password combination.
+  * **1.1.2.1.** Users shall be able to sign in by their e-mail and password combination.
   * **1.1.2.2.** Users should be able to sign in via their Google account.
-   **1.1.2.3.** Users shall have an option to reset their password.
-
+  
 * **1.1.3. Profile**
-   **1.1.3.1.** Users shall be able to state their activity interests at any time.
-   **1.1.3.2.** Users should be able to state their personal information (date of birth, nationality).
-   **1.1.3.3.** Users should be able to select whether they will share their event history with non-friend or not.
-   **1.1.3.4.** Users should be able to select whether they want to take automatic recommendation or not.
-   **1.1.3.5.** Users should be able to select whether they want to take automatic emails for the notification
+  * **1.1.3.1.** Users shall be able to have either a public profile or a private profile.
+  * **1.1.3.2.** Users shall follow the other user with the private profile in order to see the contents in a private user profile. 
+  * **1.1.3.3.** Users prediction success rate should be visible in their profile page.
 
 </details>
 <br>
@@ -28,7 +24,7 @@
 
 * **1.2.1. Communication**
   * **1.2.1.1.** Users shall be able to follow each other.
-  * **1.2.1.2.** Users shall be able to follow each other's portfolios.
+
    
 
 * **1.2.2. Sharing**
@@ -36,58 +32,61 @@
   * **1.2.2.2.** Users shall be able to comment and rate ideas of other users
   * **1.2.2.3.** Users shall be able to comment about
 trading equipment.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.3. Information </strong> </summary>
-<br>
-* **1.3.1. Information**
-
- * **1.3.1.1.** Users shall be able to follow and trade indices, stocks, ETFs, commodities, currencies,
-funds, bonds, and cryptocurrencies.
-   
-
-
+  * **1.2.2.4.** Users shall be able to share their portfolio in their profile page.
 
 </details>
 <br>
 
 <details>
-<summary> <strong>1.4. Availablity </strong> </summary>
+<summary> <strong>1.3. Trade Related Properties </strong> </summary>
 
-* **1.4.1. Tools Available To Guests** 
-  * **1.4.1.1.** Guests shall be able to view the price of a trading equipment and read user comments about trading equipment.
+* **1.3.1. Tools Available To Guests** 
+  * **1.3.1.1.** Guests shall be able to view the price of a trading equipment and read user comments about trading equipment.
 
 
-* **1.4.2. Tools Available To Basic Users**
-  * **1.4.2.1.** Basic users shall be able to follow trading equipments. 
-  * **1.4.2.2.** Basic users shall be able to set alerts for certain levels of trading equipment.
-  * **1.4.2.3.** Basic users shall be able to have at least one portfolio.
-  * **1.4.2.4.** Basic users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
-  * **1.4.2.5.** Basic users shall be able to share their portfolio in their profile page.
+* **1.3.2. Tools Available To Basic Users**
+  * **1.3.2.1.** Basic users shall be able to follow trading equipments. 
+  * **1.3.2.2.** Basic users shall be able to set alerts for certain levels of trading equipment.
+  * **1.3.2.3.** Basic users shall be able to have at least one portfolio.
+  * **1.3.2.4.** Basic users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
+  * **1.3.2.5.** Basic users shall be able to follow each other's portfolios.
+  * **1.3.2.6.** Basic users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
+  * **1.3.2.7.** Basic users should be able to filter economic events by considering their significance level and country base.
+  * **1.3.2.8.** Basic users shall have profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
 
-* **1.4.3. Tools Available To Trader Users**
-  * **1.4.3.1.** Trader users shall be able to follow trading equipments. 
-  * **1.4.3.2.** Trader users shall be able to set alerts for certain levels of trading equipment.
-  * **1.4.3.3.** Trader users shall be able to have at least one portfolio.
-  * **1.4.3.4.** Trader users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
-  * **1.4.3.5.** Trader users shall be able to share their portfolio in their profile page.
-  * **1.4.3.6.** Trader users shall be able to invest in any trading equipment.
+* **1.3.3. Tools Available To Trader Users**
+  * **1.3.3.1.** Trader users shall be able to follow trading equipments. 
+  * **1.3.3.2.** Trader users shall be able to set alerts for certain levels of trading equipment.
+  * **1.3.3.3.** Trader users shall be able to have at least one portfolio.
+  * **1.3.3.4.** Trader users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
+  * **1.3.3.5.** Users shall be able to follow each other's portfolios.
+  * **1.3.3.6.** Trader users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
+  * **1.3.3.7.** Trader users should be able to filter economic events by considering their significance level and country base.
+  * **1.3.3.8.** Trader users shall have profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+  * **1.3.3.9.** Trader users shall have “My Investments” section. They shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
 </details>
 <br>
 
 <details>
-<summary> <strong>1.6. Trading Equipment Functionalities </strong> </summary>
+<summary> <strong>1.4. Trading Equipments </strong> </summary>
 
+* **1.4.1. Examples**
+  * **1.4.1.1** Trade indices.
+  * **1.4.1.2** Stocks.
+  * **1.4.1.3.** ETFs.
+  * **1.4.1.4.** Commodities.
+  * **1.4.1.5.** Currencies.
+  * **1.4.1.6.** Funds.
+  * **1.4.1.7.** Bonds.
+  * **1.4.1.8.** Cryptocurrencies. 
 
-* **1.5.1. Functions**
+* **1.4.2. Functions**
 
-  * **1.5.1.1** Trading equipments shall to have previous close.
-  * **1.5.1.2** Trading equipments shall to have percentage change with the previous close.
-  * **1.5.1.3** Trading equipments shall to have amount change with the previous close.
-  * **1.5.1.4** Trading equipments shall to have day's range.
-  * **1.5.1.5** Trading equipments shall to have moving averages.
+  * **1.4.2.1** Trading equipments shall have previous close.
+  * **1.4.2.2** Trading equipments shall have percentage change with the previous close.
+  * **1.4.2.3** Trading equipments shall have amount change with the previous close.
+  * **1.4.2.4** Trading equipments shall have day's range.
+  * **1.4.2.5** Trading equipments shall have moving averages.
 </details>
 <br>
 
@@ -102,6 +101,10 @@ funds, bonds, and cryptocurrencies.
 * **1.5.2. Trading Equipment Searching**
   * **1.5.2.1.** Users shall be able to search trading equipment.
   * **1.5.2.2.** Users shall be able to search similar trading equipments by providing semantic tags to utilize semantic search.
+
+* **1.5.3. Event Searching**
+  * **1.5.3.1.** Users shall be able to search events.
+ 
  
 
 </details>
@@ -110,20 +113,15 @@ funds, bonds, and cryptocurrencies.
 
 <details>
 <summary> <strong>1.6. Recommendation </strong> </summary>
-<br>
+
 
 * **1.6.1. Event Recommendation**
-   **1.6.1.1.** Users shall be able to get recommendations based on their event history, user they follow and their activity interests.
+  * **1.6.1.1.** Users shall be able to get recommendations based on their event history, user they follow and their activity interests.
+
+* **1.6.2. User And Trading Equipment Recommendation**
+  * **1.6.2.1.** Users shall be able to get article or trading equipment recommendations based on their histories (e.g., trading equipment or users they follow).
 
 </details>
 <br>
-<details>
-<summary> <strong>1.7. Annotation </strong> </summary>
-<br>
 
-* **1.7.1. Event Annotation [Check Again]**
-   **1.7.1.1.** Users shall be able to annotate event information with text, link or location information.
-   **1.7.1.2.** Users shall be able to annotate part of the event multimedia with text, link or location information.
-
-</details>
 </ul>
