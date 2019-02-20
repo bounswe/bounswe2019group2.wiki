@@ -2,7 +2,7 @@
 ## Meeting Information <br>
 **Meeting Date/Starting Time:** February 20, 17:30 <br>
 **Meeting Purpose:** Discuss the project description <br>
-**Meeting Location:** Bogazici University Northern Campus Study Lounge
+**Meeting Location:** Bogazici University Northern Campus CMPE Lounge
 
 ## Attendees
 People who attended:
@@ -55,6 +55,6 @@ Item | Notes |
 | | 6- Customer meeting | Fatih, Murat, Yunus Emre, Mert | February 24, 23:59 |
 | | 7- Documentation of questions on wiki | Mert | February 24, 23:59 |
 | | 8- Agenda for 3rd meeting | Yunus K. | February 24, 23:59 |
-| | 9- Opening issues | Dilruba | February 24, 23:59 |
+| | 9- Opening issues | Dilruba | ASAP |
 | | 10- A wikipage for users | Buse | February 24, 23:59 |
 | | 11- Formatting new labels | Mert | February 24, 23:59 |
