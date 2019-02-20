@@ -4,6 +4,7 @@ We will be working in this repository for CMPE352 and CMPE451, Fundamentals of S
 ***
 ### Meeting Notes
 * [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (13 Feb 2019)
+* [Meeting #2 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232) (20 Feb 2019)
 
 ### Communication Plan
 
