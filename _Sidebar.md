@@ -7,7 +7,7 @@ Group 2
 * [[A Quick Guide to Git and GitHub]]
 * [[Research on GitHub repositories]]
 * [[Communication Plan]]
-* [[Project Requirements]]
+* [[Requirements]]
 
 # Members
 * [[Murat Can Bayraktar(Communicator)]] 
