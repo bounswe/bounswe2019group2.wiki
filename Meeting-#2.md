@@ -24,7 +24,7 @@ People who attended:
 Item | Description
 ---- | ----
 **1- Project description**| • Discussing the description together and brainstorm for ideas on our action plan.
-**2- Project requirements** | • Set up a draft for the requierements of our projects.
+**2- Project requirements** | • Set up a draft for the requirements of our projects.
 **3- Customer** | • Prepare questions for our customers to decide on more solid requirements. <br> • Communication plan with our customer.
 **4- Assessment of last week** | • Are we happy with the research, tags etc? 
 **5- Group name** | • Deciding on a draft group name 
