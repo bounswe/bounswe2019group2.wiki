@@ -55,6 +55,6 @@ Item | Notes |
 | | 6- Customer meeting | Fatih, Murat, Yunus Emre, Mert | February 24, 23:59 |
 | | 7- Documentation of questions on wiki | Mert | February 24, 23:59 |
 | | 8- Agenda for 3rd meeting | Yunus K. | February 24, 23:59 |
-| | 9- Opening issues | Dilruba | ASAP |
+|:heavy_check_mark: | 9- Opening issues | Dilruba | ASAP |
 | | 10- A wikipage for users | Buse | February 24, 23:59 |
 | | 11- Formatting new labels | Mert | February 24, 23:59 |
