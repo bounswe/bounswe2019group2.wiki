@@ -34,19 +34,27 @@ Item | Description
 ## Discussion Items
 Item | Notes |
 ----- | ---- |
-**1- ...** | • ... |
-**2- ...** | • ... |
-**3- ...** | • ... |
-**4- ...** | • ... |
-**5- ...** | • ... |
+**1- Requirements** | * Discussed how to shape requirements, how to split the parts and share the responsibilities. *We decided to go over the project description as we decide on how to deal with requirements. * Many things were pointed out, questions were prepared and will be posted.|
+**2- Project Name** | * An issue will be opened. Suggestions will be discussed and shared there. |
+**3- Labels** | * There were a few suggestions about customization of labels. Labels will be updated accordingly |
+**4- Homepage - Readme** | * Homepage and readme will be updated, since the project is revealed. |
+**5- Last week** | * We discussed how the last week went, were there any problems and so forth. |
+**6- Customer meeting** | * Talked about how to conduct the customer meeting, who will be present there. * Decided to document the customer meeting questions in the meeting as a seperate page.|
+**7- Project description** | * Went over the whole project description, discussed on vague points. |
+**8- Functions for users page** | * Decided to prepare a visual page for visitors. For starters, it will include the basic things about the users, such as the difference between a guest, basic user and trader user. |
 
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- ... |  | February 17, 23:59 |
-| | 2- ... |  | February 17, 23:59 |
-| | 3- ... |  | February 17, 23:59 |
-| | 4- ... |  | February 17, 23:59 |
-| | 5- ... |  | February 17, 23:59 |
-| | 6- ... |  | February 17, 23:59 |
+|:heavy_check_mark: | 1- Meeting Notes | Mert | ASAP |
+| | 2- Requirements page | Adil,Buse, Çağrı, Furkan, Yunus Emre | February 24, 23:59 |
+| | 3- Name discussion | Everyone | Until consensus |
+| | 4- Wiki Homepage | Murat | February 24, 23:59 |
+| | 5- Readme update | Özgür | February 24, 23:59 |
+| | 6- Customer meeting | Fatih, Murat, Yunus Emre, Mert | February 24, 23:59 |
+| | 7- Documentation of questions on wiki | Mert | February 24, 23:59 |
+| | 8- Agenda for 3rd meeting | Yunus K. | February 24, 23:59 |
+| | 9- Opening issues | Dilruba | February 24, 23:59 |
+| | 10- A wikipage for users | Buse | February 24, 23:59 |
+| | 11- Formatting new labels | Mert | February 24, 23:59 |
