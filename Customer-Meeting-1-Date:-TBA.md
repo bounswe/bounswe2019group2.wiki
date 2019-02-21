@@ -15,3 +15,4 @@
 **2.7** What kind of events should we include for users to read and comment on? Should we get that data from another website or newspaper, or should they be self-generated ones? How are we supposed to decide on the significance levels of the posts, should we let the users rate them? <br>
 **2.8** What is the prediction success rate for a user? <br>
 **2.9** How to quantify Profit/Loss? Should that be a ratio to the investment or the whole amount of profit/loss, or both? <br> 
+**2.10** Looking at our [[User Types]] page, are we on the same page about the user qualifications? <br>
