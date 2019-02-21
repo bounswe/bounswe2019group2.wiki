@@ -4,11 +4,14 @@ Group 2
 * [Meeting #2 - February 20](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232)
 * [[Customer Meeting 1 Date: TBA]]
 
+# Project
+* [[Requirements]]
+* [[User Types]]
+
 # Resources
 * [[A Quick Guide to Git and GitHub]]
 * [[Research on GitHub repositories]]
 * [[Communication Plan]]
-* [[Requirements]]
 
 # Members
 * [[Murat Can Bayraktar(Communicator)]] 
