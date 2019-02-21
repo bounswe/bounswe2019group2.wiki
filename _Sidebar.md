@@ -2,6 +2,7 @@ Group 2
 # Meetings
 * [Meeting #1 - February 13](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231)
 * [Meeting #2 - February 20](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232)
+* [[Customer Meeting 1 Date: TBA]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
