@@ -15,7 +15,7 @@
 **2.4** Why do basic users have portfolios in their profiles if they cannot trade? If they should really have, are we supposed to let the users add the assets that do not exist in our system in their portfolios? <br>
 `In a portfolio, financial assets are grouped together. For instance, a user may want to create a portfolio which includes several high-risk cryptocurrencies to track changes in their states separately. Users don't have to make investments to have portfolios, portfolios are different. They only help users to categorize and track trading equipment easily according to their needs. In addition to that, all users should have at least one portfolio even if it is empty.`  <br>
 **2.5** What is the boundary for trading equipment? Should we also let users trade things like eggs or pillows? 😆 <br>
-`You need to provide common trading equipment. You may check [Investing](https://www.investing.com/) to see what they are providing.` <br>
+`You need to provide common trading equipment. You may check`[Investing](https://www.investing.com/) `to see what they are providing.` <br>
 **2.6** How should we present users' portfolios? Should we include the whole history of the portfolio; like purchases and selling stocks? Or only the existing state?<br>
 **2.7** What kind of events should we include for users to read and comment on? Should we get that data from another website or newspaper, or should they be self-generated ones? How are we supposed to decide on the significance levels of the posts, should we let the users rate them? <br>
 **2.8** What is the prediction success rate for a user? <br>
