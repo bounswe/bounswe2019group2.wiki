@@ -2,14 +2,14 @@
 
 * **Article:** A piece of writing in a newspaper, magazine, or other publication about trading that the users can read and share.<br>
 * **Basic User:** A person who has signed in and has access to basic application functionalities.<br>
-* **Event:** An economic event that has a specific significance level(one star, two star, three star).<br>
+* **Event:** An economic event that has a specific significance level(one star, two stars, three stars).<br>
 * **Follow:** Getting updates of other users posts or events.<br>
 * **Guest:** A person who has not signed in and has limited access to application functionalities.<br>
-* **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies that the users buy in order to make a profit.<br>
-* **Moving average:** A succession of averages derived from successive segments (typically of constant size and overlapping) of a series of values.<b>
+* **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit.<br>
+* **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.<b>
 * **Password:** A string of characters that allows access to the system.<b>
 * **Portfolio:** A collection of investments that are owned by the user.<br>
-* **Semantic search:** A data searching technique which aims to determine the intent and contextual meaning of the the words a person is using for search.<br>
+* **Semantic search:** A data searching technique which aims to determine the intent and contextual meaning of the words a person is using for search.<br>
 * **Sign up:** Registering to the system providing the necessary information.<br>
 * **Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.<br>
 * **Trading User:** A person who has signed in and has access to all application functionalities.<br>
@@ -22,7 +22,7 @@
 <summary> <strong>1.1. User Basics</strong> </summary>
 
 * **1.1.1. Sign Up**
-  * **1.1.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name and a surname and specifying their location through specifying on Google Maps.
+  * **1.1.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name, and a surname and specifying their location through specifying on Google Maps.
   * **1.1.1.2.** Users should be able to sign up via their Google account. 
 
 * **1.1.2. Sign In**
@@ -32,7 +32,7 @@
 * **1.1.3. Profile**
   * **1.1.3.1.** Users shall be able to have either a public profile or a private profile.
   * **1.1.3.2.** Users shall follow the other user with the private profile in order to see the contents in a private user profile. 
-  * **1.1.3.3.** Users prediction success rate should be visible in their profile page.
+  * **1.1.3.3.** Users prediction success rate should be visible on their profile page.
 
 </details>
 <br>
@@ -49,7 +49,7 @@
   * **1.2.2.2.** Users shall be able to comment and rate ideas of other users
   * **1.2.2.3.** Users shall be able to comment about
 trading equipment.
-  * **1.2.2.4.** Users shall be able to share their portfolio in their profile page.
+  * **1.2.2.4.** Users shall be able to share their portfolio on their profile page.
 
 </details>
 <br>
@@ -58,29 +58,30 @@ trading equipment.
 <summary> <strong>1.3. Trade Related Properties </strong> </summary>
 
 * **1.3.1. Tools Available To Guests** 
-  * **1.3.1.1.** Guests shall be able to view the price of a trading equipment and read user comments about trading equipment.
+  * **1.3.1.1.** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
 
 
 * **1.3.2. Tools Available To Basic Users**
-  * **1.3.2.1.** Basic users shall be able to follow trading equipments. 
+  * **1.3.2.1.** Basic users shall be able to follow trading equipment. 
   * **1.3.2.2.** Basic users shall be able to set alerts for certain levels of trading equipment.
   * **1.3.2.3.** Basic users shall be able to have at least one portfolio.
   * **1.3.2.4.** Basic users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
   * **1.3.2.5.** Basic users shall be able to follow each other's portfolios.
   * **1.3.2.6.** Basic users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
   * **1.3.2.7.** Basic users should be able to filter economic events by considering their significance level and country base.
-  * **1.3.2.8.** Basic users shall have profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
-
+  * **1.3.2.8.** Basic users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
+  * **1.3.2.9.** Basic users shall be able to make predictions about the trading equipment and shall be able to display the success rate of their predictions on their profile page.
 * **1.3.3. Tools Available To Trader Users**
-  * **1.3.3.1.** Trader users shall be able to follow trading equipments. 
+  * **1.3.3.1.** Trader users shall be able to follow trading equipment. 
   * **1.3.3.2.** Trader users shall be able to set alerts for certain levels of trading equipment.
   * **1.3.3.3.** Trader users shall be able to have at least one portfolio.
   * **1.3.3.4.** Trader users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
   * **1.3.3.5.** Users shall be able to follow each other's portfolios.
   * **1.3.3.6.** Trader users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
   * **1.3.3.7.** Trader users should be able to filter economic events by considering their significance level and country base.
-  * **1.3.3.8.** Trader users shall have profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
-  * **1.3.3.9.** Trader users shall have “My Investments” section. They shall be able to invest on any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+  * **1.3.3.8.** Trader users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+  * **1.3.3.9.** Trader users shall have “My Investments” section. They shall be able to invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+  * **1.3.3.10.** Trader users shall be able to make predictions about trading equipment and shall be able to display the success rate of their predictions on their profile page.
 </details>
 <br>
 
@@ -99,11 +100,11 @@ trading equipment.
 
 * **1.4.2. Functions**
 
-  * **1.4.2.1** Trading equipments shall have previous close.
-  * **1.4.2.2** Trading equipments shall have percentage change with the previous close.
-  * **1.4.2.3** Trading equipments shall have amount change with the previous close.
-  * **1.4.2.4** Trading equipments shall have day's range.
-  * **1.4.2.5** Trading equipments shall have moving averages.
+  * **1.4.2.1** Trading equipment shall have the previous close.
+  * **1.4.2.2** Trading equipment shall have percentage change with the previous close.
+  * **1.4.2.3** Trading equipment shall have amount change with the previous close.
+  * **1.4.2.4** Trading equipment shall have day's range.
+  * **1.4.2.5** Trading equipment shall have moving averages.
 </details>
 <br>
 
@@ -111,16 +112,16 @@ trading equipment.
 <summary> <strong>1.5. Searching </strong> </summary>
 
 * **1.5.1. User Searching**
-  * **1.5.1.1.** Users shall be able to search other users.
-  * **1.5.1.2.** Users shall be able to search similar users by providing semantic tags to utilize semantic search.
-  * **1.5.1.3.** Users should be able to search other users in a specific location.
+  * **1.5.1.1.** Users shall be able to search for other users.
+  * **1.5.1.2.** Users shall be able to search for similar users by providing semantic tags to utilize semantic search.
+  * **1.5.1.3.** Users should be able to search for other users in a specific location.
 
 * **1.5.2. Trading Equipment Searching**
-  * **1.5.2.1.** Users shall be able to search trading equipment.
-  * **1.5.2.2.** Users shall be able to search similar trading equipments by providing semantic tags to utilize semantic search.
+  * **1.5.2.1.** Users shall be able to search for trading equipment.
+  * **1.5.2.2.** Users shall be able to search similar trading equipment by providing semantic tags to utilize semantic search.
 
 * **1.5.3. Event Searching**
-  * **1.5.3.1.** Users shall be able to search events.
+  * **1.5.3.1.** Users shall be able to search for events.
  
  
 
