@@ -201,10 +201,10 @@ trading equipment.
 
 <details>
 <summary> <strong>3.1. Interactions </strong> </summary>
-* **3.1.1** The system shall support sharing ideas as an article.
-* **3.1.2** The system shall support commenting and rating ideas of other users.
-* **3.1.3** The system shall support commenting about trading equipment.
-* **3.1.4** The system shall let users to follow other users and trading equipments.
+   * **3.1.1.** The system shall support sharing ideas as an article.
+   * **3.1.2.** The system shall support commenting and rating ideas of other users.
+   * **3.1.3.** The system shall support commenting about trading equipment.
+   * **3.1.4.** The system shall let users to follow other users and trading equipments.
 </details>
 
 </ul>
