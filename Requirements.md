@@ -143,3 +143,43 @@ trading equipment.
 <br>
 
 </ul>
+
+## 2. Non-Functional Requirements 
+
+<ul>
+<details>
+<summary> <strong>2.1. Security</strong> </summary>
+
+  * **2.1.1.** https
+  * **2.1.2.** attacks sql injection xss
+  * **2.1.3.** hash passwords
+
+</details>
+<br>
+
+<details>
+<summary> <strong>2.2. Performance</strong> </summary>
+
+   * **2.2.1.** x requests per sec
+
+</details>
+<br>
+
+<details>
+<summary> <strong>2.3. Availability</strong> </summary>
+
+   * **2.3.1.** in English
+
+</details>
+<br>
+
+
+<details>
+<summary> <strong>2.4. Annotations</strong> </summary>
+
+   * **2.4.1.** w3c ..
+
+</details>
+<br>
+
+</ul>
