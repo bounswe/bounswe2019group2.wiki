@@ -24,3 +24,4 @@
 `Users should be able to predict the daily change in trading equipment by simply guessing. After each day, you update the prediction success rate of the user according to the user's guess. If it is correct, the prediction rate increases. Otherwise, it decreases.` <br>
 **2.9** How to quantify Profit/Loss? Should that be a ratio to the investment or the whole amount of profit/loss, or both? <br> 
 **2.10** Looking at our [[User Types]] page, are we on the same page about the user qualifications? <br>
+`Guest users shall be able to see the events section and shall be able to filter events. Besides that, your table looks correct.` <br>
