@@ -148,11 +148,12 @@ trading equipment.
 
 <ul>
 <details>
-<summary> <strong>2.1. Security</strong> </summary>
+<summary> <strong>2.1. Security & Reliability</strong> </summary>
 
   * **2.1.1.** https
   * **2.1.2.** attacks sql injection xss
   * **2.1.3.** hash passwords
+  * **2.1.4.** backup user related data
 
 </details>
 <br>
@@ -161,14 +162,21 @@ trading equipment.
 <summary> <strong>2.2. Performance</strong> </summary>
 
    * **2.2.1.** x requests per sec
+   * **2.2.2.** x users at the same time
+   * **2.2.3.** functions (like searching) should works with reasonable time
 
 </details>
 <br>
 
 <details>
-<summary> <strong>2.3. Availability</strong> </summary>
+<summary> <strong>2.3. Availability and Accessibility</strong> </summary>
 
    * **2.3.1.** in English
+   * **2.3.2.** shall work on any web browser
+   * **2.3.3.** shall work on android
+   * **2.3.4.** provided for both mobile and web
+   * **2.3.5.** should work 7/24 (or not ?)
+   * **2.3.6.** something for disabled people (color-blind schemes, hearing aids for blinds etc)
 
 </details>
 <br>
@@ -177,7 +185,7 @@ trading equipment.
 <details>
 <summary> <strong>2.4. Annotations</strong> </summary>
 
-   * **2.4.1.** w3c ..
+   * **2.4.1.** The W3C Web Annotation Data Model shall be used for annotation.
 
 </details>
 <br>
