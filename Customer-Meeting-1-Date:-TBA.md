@@ -17,7 +17,9 @@
 **2.5** What is the boundary for trading equipment? Should we also let users trade things like eggs or pillows? 😆 <br>
 `You need to provide major trading equipment. You may check`[Investing](https://www.investing.com/) `to see what they are providing.` <br>
 **2.6** How should we present users' portfolios? Should we include the whole history of the portfolio; like purchases and selling stocks? Or only the existing state?<br>
+`When a user clicks one of his/her portfolios, they should be redirected to a page which displays the current state and the old states of the trading equipment in the portfolio.` <br>
 **2.7** What kind of events should we include for users to read and comment on? Should we get that data from another website or newspaper, or should they be self-generated ones? How are we supposed to decide on the significance levels of the posts, should we let the users rate them? <br>
 **2.8** What is the prediction success rate for a user? <br>
+`Users should be able to predict the daily change in trading equipment by simply guessing. After each day, you update the prediction success rate of the user according to the user's guess. If it is correct, the prediction rate increases. Otherwise, it decreases.`
 **2.9** How to quantify Profit/Loss? Should that be a ratio to the investment or the whole amount of profit/loss, or both? <br> 
 **2.10** Looking at our [[User Types]] page, are we on the same page about the user qualifications? <br>
