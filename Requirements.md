@@ -171,11 +171,11 @@ trading equipment.
 <details>
 <summary> <strong>2.3. Availability and Accessibility</strong> </summary>
 
-   * **2.3.1.** The project shall be available in English.
+   * **2.3.1.** The website and the mobile application shall be available in English.
    * **2.3.2.** The project should work on any web browser.
-   * **2.3.3.** The project shall work on android
+   * **2.3.3.** The application shall work on android
    * **2.3.4.** The project shall be provided for both mobile and web platforms.
-   * **2.3.5.** The project should work 7/24 with minimum failure.
+   * **2.3.5.** The system should work 7/24 with minimum failure.
    * **2.3.6.** The project should contains auxiliary features for disabled people.
 
 </details>
