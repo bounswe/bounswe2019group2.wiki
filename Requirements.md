@@ -148,22 +148,21 @@ trading equipment.
 
 <ul>
 <details>
-<summary> <strong>2.1. Security & Reliability</strong> </summary>
+<summary> <strong>2.1. Security</strong> </summary>
 
-  * **2.1.1.** https
-  * **2.1.2.** attacks sql injection xss
-  * **2.1.3.** hash passwords
-  * **2.1.4.** backup user related data
+  * **2.1.1.** The website and the mobile application shall use secure HTTP (HTTPS) for all transfers.
+  * **2.1.2.** The website shall be secure against SQL injection, cross site scripting and cross site request forgery attacks.
+  * **2.1.3.** User passwords shall be stored in the database using a secure hashing algorithm.
+  * **2.1.4.** The system should backup periodically.
 
 </details>
 <br>
-
 <details>
 <summary> <strong>2.2. Performance</strong> </summary>
 
-   * **2.2.1.** x requests per sec
-   * **2.2.2.** x users at the same time
-   * **2.2.3.** functions (like searching) should works with reasonable time
+   * **2.2.1.** The system shall be able to handle 1000 HTTP requests per second.
+   * **2.2.2.** The system shall be capable of serving 1000 users at the same time.
+   * **2.2.3.** The system shall respond to search queries in less than 3 seconds.
 
 </details>
 <br>
