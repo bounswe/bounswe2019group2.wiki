@@ -204,8 +204,30 @@ trading equipment.
    * **3.1.1.** The system shall support sharing ideas as an article.
    * **3.1.2.** The system shall support commenting and rating ideas of other users.
    * **3.1.3.** The system shall support commenting about trading equipment.
-   * **3.1.4.** The system shall let users to follow other users and trading equipments.
+   * **3.1.4.** The system shall let users to follow other users and trading equipment.
+   * **3.1.5.** The system shall provide an alert mechanism which lets traders to get notified about certain levels of a trading equipment.
 
 </details>
-   
+<br>
+
+<details>
+<summary> <strong>3.2. Recommendation </strong> </summary>
+
+   * **3.2.1.** The system shall provide a recommendation mechanism recommending articles or trading equipment to the users based on their histories.
+   * **3.2.2.** The system shall provide predictions about trading equipment.
+
+</details>
+<br>
+
+<details>
+<summary> <strong>3.3. Searching </strong> </summary>
+
+   * **3.3.1.** The system shall contain  a searching mechanism that lets users to search users and trading equipment.
+   * **3.3.2.** Searching mechanism shall consider all the information available in user profiles and trading equipment.
+   * **3.3.3.** The system shall allow semantic search.
+   * **3.3.4.** The system shall support location-based search.
+
+</details>
+<br>
+
 </ul>
