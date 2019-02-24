@@ -63,7 +63,9 @@ trading equipment.
 
 * **1.3.1. Tools Available To Guests** 
   * **1.3.1.1.** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
-
+  * **1.3.1.2.** Guests shall be able to view events section.
+  * **1.3.1.3.** Guests shall be able to filter events.
+ 
 
 * **1.3.2. Tools Available To Basic Users**
   * **1.3.2.1.** Basic users shall be able to follow trading equipment. 
