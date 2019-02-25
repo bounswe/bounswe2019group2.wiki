@@ -1,9 +1,9 @@
 # Questions & Answers
 
 ## 1. Meeting details
-**Meeting Date/Starting Time:** TBA <br>
+**Meeting Date/Starting Time:** February 22, 2019 <br>
 **Meeting Purpose:** Customer meeting about project requirements, clarifying vague points <br>
-**Meeting Location:** TBA
+**Meeting Location:** BM A4
 
 ## 2. Questions & Answers
 **2.1.** Should we really predict or suggest anything about the trading equipment? Isn't this illegal? If we should, what kind of predictions are we expected to make? <br>
