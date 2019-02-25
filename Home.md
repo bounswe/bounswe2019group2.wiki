@@ -11,14 +11,6 @@ We will be working in this repository for CMPE352 and CMPE451, Fundamentals of S
 * [[Requirements]]
 * [[User Types]]
 
-### Communication Plan
-
-* You can see our communication plan [here!](https://github.com/bounswe/bounswe2019group2/wiki/Communication-Plan)
-
-### Project Requirements
-
-* You can see requirements of our project [here!](https://github.com/bounswe/bounswe2019group2/wiki/Requirements)
-
 ### Resources
 * [[A Quick Guide to Git and GitHub]]
 * [[Research on GitHub repositories]]
