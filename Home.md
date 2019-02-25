@@ -2,10 +2,14 @@ Welcome to the bounswe2019group2 wiki!
 
 We will be working in this repository for CMPE352 and CMPE451, Fundamentals of Software Engineering courses at Bogazici University.
 ***
-### Meeting Notes
+### Meetings
 * [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (13 Feb 2019)
 * [Meeting #2 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232) (20 Feb 2019)
 * [[Customer Meeting #1]] (22 Feb 2019)
+
+### Project
+* [[Requirements]]
+* [[User Types]]
 
 ### Communication Plan
 
@@ -20,7 +24,7 @@ We will be working in this repository for CMPE352 and CMPE451, Fundamentals of S
 * [[Research on GitHub repositories]]
 * [[Communication Plan]]
 
-### Group Members
+### Members
 * [[Murat Can Bayraktar(Communicator)]] 
 * [[Mert Yüksekgönül]]
 * [[Adil Numan Çelik]]
