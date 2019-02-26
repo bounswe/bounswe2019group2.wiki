@@ -180,7 +180,7 @@ trading equipment.
    * **2.3.2.** The project should work on any web browser.
    * **2.3.3.** The application shall work on android.
    * **2.3.4.** The project shall be provided for both mobile and web platforms.
-   * **2.3.5.** The system should work 7/24 with minimum failure.
+   * **2.3.5.** The system should work 7/24 with no more than 1% down time.
    * **2.3.6.** The project should contain auxiliary features for disabled people.
 
 </details>
@@ -189,9 +189,7 @@ trading equipment.
 
 <details>
 <summary><strong>2.4. Annotations</strong> </summary>
-
-   * **2.4.1.** The W3C Web Annotation Data Model shall be used for annotation.
-
+   * **2.4.1.** The W3C Web Annotation Data Model and W3C Web Annotation Protocol shall be used for annotations.
 </details>
 <br>
 
