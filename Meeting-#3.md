@@ -1,7 +1,7 @@
 # Meeting Minute - 3
 ## Meeting Information <br>
 **Meeting Date/Starting Time:** February 27, 17:30 <br>
-**Meeting Purpose:** Discuss the requirement updates, preparing for mockups <br>
+**Meeting Purpose:** Discuss the requirement updates, discuss the feedbacks, preparing for mockups <br>
 **Meeting Location:** Bogazici University Northern Campus CMPE Lounge
 
 ## Attendees
