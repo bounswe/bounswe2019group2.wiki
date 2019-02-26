@@ -1,7 +1,7 @@
 # Meeting Minute - 3
 ## Meeting Information <br>
 **Meeting Date/Starting Time:** February 27, 17:30 <br>
-**Meeting Purpose:** Discuss the project ... <br>
+**Meeting Purpose:** Discuss the requirement updates <br>
 **Meeting Location:** Bogazici University Northern Campus CMPE Lounge
 
 ## Attendees
@@ -23,11 +23,11 @@ People who attended:
 
 Item | Description
 ---- | ----
-**1- Project description**| • 
-**2- Project requirements** | • 
-**3- Customer** | • 
-**4- Assessment of last week** | • 
-**5- Group name** | • 
+**1- Project updates**| • ...
+**2- Project requirements** | • ...
+**3- Customer** | • Discuss the answer that in customer meeting <br> • ...
+**4- Assessment of last week** | • Are we happy with the teamwork, tags etc? <br> • How can we become better?
+**5- Group name** | • ...
 
 
 
