@@ -27,7 +27,7 @@ Item | Description
 **2- Project updates**| • Any updates on the project, team's understanding, progress so far.
 **3- Customer** | • Discuss the Q&A from the customer meeting, clarifying any vague points. <br> • Preparing new questions if needed.
 **4- Project requirements** | • Feedback is posted on Piazza. Review of the feedback. Open new issues if necessary.
-**5- Group name** | • The name posted in the issue
+**5- Group name** | • The name posted in the issue. What does everyone think, any further ideas?
 **6- Mockup Prep** | • Preparation of the scenarios, discussion of the possible issues, how to distribute the responsibilities, etc.
 
 ## Discussion Items
