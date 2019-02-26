@@ -23,25 +23,22 @@ People who attended:
 
 Item | Description
 ---- | ----
-**1- Project updates**| • ...
-**2- Project requirements** | • ...
-**3- Customer** | • Discuss the answer that in customer meeting <br> • ...
-**4- Assessment of last week** | • Are we happy with the teamwork, tags etc? <br> • How can we become better?
-**5- Group name** | • ...
-
-
+**1- Assessment of last week** | • Are we happy with the teamwork, repo, wiki page etc? <br> • How can we become better? How is the workload for everyone?
+**2- Project updates**| • Any updates on the project, team's understanding, progress so far.
+**3- Customer** | • Discuss the Q&A from the customer meeting, clarifying any vague points. <br> • Preparing new questions if needed.
+**4- Project requirements** | • Feedback is posted on Piazza. Review of the feedback. Open new issues if necessary.
+**5- Group name** | • The name posted in the issue
+**6- Mockup Prep** | • Preparation of the scenarios, discussion of the possible issues, how to distribute the responsibilities, etc.
 
 ## Discussion Items
 Item | Notes |
 ----- | ---- |
-**1- Requirements** | • ... <br>• ...|
-**2- Project Name** | • ... |
-**3- Labels** | • ... |
-**4- Homepage - Readme** | • ... |
-**5- Last week** | • ... |
-**6- Customer meeting** | • ... <br> • ...|
-**7- Project description** | • ... |
-**8- Functions for users page** | • ... |
+**1- Last week** | • ... |
+**2- Project Updates** | • ... <br>• ...|
+**3- Customer meeting and Q&A** | • ... |
+**4- Requirements** | • ... |
+**5- Group Name** | • ... |
+**6- Preparing for mockup** | • ... <br> • ...|
 
 
 ## Action Items
