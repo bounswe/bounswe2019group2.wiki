@@ -186,12 +186,14 @@ trading equipment.
 </details>
 <br>
 
-
 <details>
-<summary><strong>2.4. Annotations</strong> </summary>
+<summary> <strong>2.4. Annotations</strong> </summary>
+
    * **2.4.1.** The W3C Web Annotation Data Model and W3C Web Annotation Protocol shall be used for annotations.
+
 </details>
 <br>
+
 
 </ul>
 
