@@ -8,6 +8,7 @@ We will be working in this repository for CMPE352 and CMPE451, Fundamentals of S
 * [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (13 Feb 2019)
 * [Meeting #2 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232) (20 Feb 2019)
 * [[Customer Meeting #1]] (22 Feb 2019)
+* [Meeting #3 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%233) (27 Feb 2019)
 
 # Project
 * [[Requirements]]
