@@ -10,3 +10,20 @@ Who | Where | When | Purpose
 **4- All Members** | Slack | Anytime | • General discussions about project <br> • Functional GitHub tools
 **5- All Members** | Phone Call | When necessary | Discussing immediate situations
 **6- Communicator** | Piazza | When necessary | • Getting customer's demand <br> • Explaining group's actions
+
+## Group Members
+* [[Murat Can Bayraktar(Communicator)]] 
+* [[Mert Yüksekgönül]]
+* [[Adil Numan Çelik]]
+* [[Buse Giledereli]]
+* [[Yunus Emre İnci]]
+* [[Çağrı Atahan Canbeyler]]
+* [[Fatih İver]]
+* [[Muhammet Furkan Gök]]
+* [[Rukiye Dilruba Köse]]
+* [[Özgür Solak]]
+* [[Yunus Kardaş]]
+
+## Customers
+* Suzan Üsküdarlı
+* Meriç Turan
