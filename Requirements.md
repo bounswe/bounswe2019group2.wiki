@@ -1,11 +1,11 @@
 ## Glossary
 
 * **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example comment or tag on a single web page or image.<br>
-* **Article:** A piece of writing in a newspaper, magazine, or other publication about trading that the users can read and share.<br>
-* **Basic User:** A person who has signed in and has access to basic application functionalities.<br>
+* **Article:** A piece of writing of users of traders platform about trading that other users can read and share.<br>
+* **Basic User:** A person who has signed in and has access to basic application functionalities like creating a portfolio and keeping track of their profit/loss, following other users, portfolios and trading equipment, sharing, commenting and rating articles.<br>
 * **Event:** An economic event that has a specific significance level(one star, two stars, three stars).<br>
-* **Follow:** Getting updates of other users posts or events.<br>
-* **Guest:** A person who has not signed in and has limited access to application functionalities.<br>
+* **Follow:** A user gets updates of other users posts or events when they follow the user/event.<br>
+* **Guest:** A person who has not signed in and has limited access to application functionalities. Guests can only view price of trading equipments and profiles of other users, read posts and events.<br>
 * **HTTP:** (HyperText Transfer Protocol) The underlying protocol used by the World Wide Web that defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.<br>
 * **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit.<br>
 * **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.<b>
