@@ -5,9 +5,11 @@ View price of trading equipment| ✔️ | ✔️ | ✔️
 Read user comments about trading equipment | ✔️ | ✔️ | ✔️
 View events section | ✔️ | ✔️ | ✔️
 Filter events | ✔️ | ✔️ | ✔️
-Follow trading equipment | ❌ | ✔️ | ✔️
+View prediction rates of users with open profiles | ✔️ | ✔️ | ✔️
 Have a portfolio | ❌ | ✔️ | ✔️
 Add trading equipment to portfolio | ❌ | ✔️ | ✔️
+Follow trading equipment | ❌ | ✔️ | ✔️
+Follow users | ❌ | ✔️ | ✔️
 Follow any portfolio | ❌ | ✔️ | ✔️
 View profit/loss | ❌ | ✔️ | ✔️
 Sharing articles | ❌ | ✔️ | ✔️
