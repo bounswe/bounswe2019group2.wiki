@@ -9,6 +9,7 @@ Group 2
 # Project
 * [[Requirements]]
 * [[User Types]]
+* [[Personas, User Stories and Acceptance Criteria]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
