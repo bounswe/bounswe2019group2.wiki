@@ -33,25 +33,26 @@ Item | Description
 ## Discussion Items
 Item | Notes |
 ----- | ---- |
-**1- Last week** | • ... |
-**2- Project Updates** | • ... <br>• ...|
-**3- Customer meeting and Q&A** | • ... |
-**4- Requirements** | • ... |
-**5- Group Name** | • ... |
-**6- Preparing for mockup** | • ... <br> • ...|
+**1- Assessment of Last week** | • Homepage should be reviewed. <br> • We should add some things related to the trader project, to be more specific.<br> • Each member should close the issue that is assigned to her/him. <br> • Communication plan should be reviewed. <br> • Readme and the wiki page should be updated with a group photo because of the feedback.|
+**2- Customer meeting Review** | • Reviewed the Q&A and the latest PS. <br>• Clarified vague points from the Q&A for the members who could not attend. <br>|
+**3- Requirements** | •  The page should be updated by the feedback, also feedback was discussed among the team members.|
+**4- User Types Page** | • In the user types wiki page, ```add following ``` section was missing. It will be updated. <br> |
+**5- Group Name** | • Generally people were happy with the name suggestions. But since it is not high priority, the final decision can be made later. |
+**6- Preparing for mockup** | • Scenarios and planning was discussed. <br> • Decided to use 3 scenarios, 2 of them which are web. To make the design unified, first the design will be made and then the scenarios will be prepared.|
+
 
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-|:heavy_check_mark: | 1- ... | name | date|
-| | 2- ... | name | date |
-| | 3- ... | name | date |
-| | 4- ... | name | date |
-| | 5- ... | name | date |
-| | 6- ... | name  | date |
-| | 7- ... | name  | date |
-| | 8- ... | name  | date |
-|:heavy_check_mark: | 9- ... | name  | date |
-| | 10- ... | name  | date |
-| | 11- ... | name  | date |
+|:heavy_check_mark: | 1- Homepage, group photo | Dilruba | March 3|
+| | 2- Communication Plan | Murat Can | March 3 |
+| | 3- Requirements update | Buse, Çağrı, Fatih  | March 3 |
+| | 4- Updating user types page | Buse | March 3 |
+| | 5- Lecture and PS notes | Everyone | Indefinitely |
+| | 6- Scenario 1 | Yunus, Yunus Emre, Murat Can | March 3 |
+| | 7- Scenario 2 | Buse, Mert, Adil  | March 3 |
+| | 8- Scenario 3 | Fatih, Özgür  | March 3 |
+|:heavy_check_mark: | 9- Scenario Design | Furkan  | March 1 |
+| | 10- Persona | Çağrı | March 3 |
+| :heavy_check_mark:| 11- Meeting notes | Mert  | March 3 |
