@@ -1,23 +1,49 @@
-## NAME1
+## 1) MUAZZEZ ÇOLAK (TRADER)
 
 **Persona**
 
+* Muazzez Çolak is newly-retired from her job as a teacher. Her age is 58. She likes spending time with her grandkids. She is interested in stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately her retirement bonus is not enough to buy any house at Yalova.
+
 **Story**
+
+* She is not familiar with popular technology and generally avoid them. To make her dreams come true, she is searching a way that she can use her retirement bonus. She knows how to follow the market thanks to her amateur interest in finance. One of her grandsons show her to our project. Eventhough she don't like the computers or mobile phones she accept to try it to not make his grandson upset.
 
 **Acceptance Criteria**
 
-## NAME2
+* She can understand the interface because it is so simple and clear.
+* She can make her profile private to feel more safe.
+* She can follow economic events and news to get more information.
+* She can read comments of other users.
+* She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
+
+## 2) GÖZDE AÇIKGÖZ (BASIC)
 
 **Persona**
 
+* Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her cellphone and she is a social media addict. Her dream is going to Hawaii with her husband.
+
 **Story**
+
+* Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She planning to maximize her profits with these commodities. She needs a mobile application that let her to create virtual portfolio and following profit/loss change of this portfolio.
 
 **Acceptance Criteria**
 
-## NAME3
+* She can create virtual portfolio to follow the profit change of gold and dolar.
+* She can see price of trading equipments.
+
+
+## 3) EMRE TUR (GUEST)
 
 **Persona**
 
+* Emre Tur is a 25 years old recently graduated emergency doctor who has large credit loans to both banks and goverment. He pay nearly his entire salary to these loans. Also when he is at work there will be nearly no free time due to activity of emergency service.
+
 **Story**
 
+* He believes that investments are easy way to make profits. He is eager to enter the market however due to his loans he cannot do that. So he just try to learn more details about economy and follow daily economic events and he want to do that with his cellphone because he has limited time when he is at hospital.
+
 **Acceptance Criteria**
+
+* He can see daily news about economy and major economic events.
+* He can see user comments about articles.
+* He can see price of trading equipments.
