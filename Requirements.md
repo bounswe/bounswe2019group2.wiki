@@ -5,7 +5,7 @@
 * **Basic User:** A person who has signed in and has access to basic application functionalities like creating a portfolio and keeping track of their profit/loss, following other users, portfolios and trading equipment, sharing, commenting and rating articles.<br>
 * **Event:** An economic event that has a specific significance level(one star, two stars, three stars).<br>
 * **Follow:** A user gets updates of other users posts or events when they follow the user/event.<br>
-* **Guest:** A person who has not signed in and has limited access to application functionalities. Guests can only view price of trading equipments and profiles of other users, read posts and events.<br>
+* **Guest:** A person who has not signed in and has limited access to application functionalities. Guests can only view the price of trading equipment and profiles of other users, read posts and events.<br>
 * **HTTP:** (HyperText Transfer Protocol) The underlying protocol used by the World Wide Web that defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.<br>
 * **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit.<br>
 * **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.<b>
@@ -63,7 +63,7 @@ trading equipment.
 
 * **1.3.1. Tools Available To Guests** 
   * **1.3.1.1.** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
-  * **1.3.1.2.** Guests shall be able to view events section.
+  * **1.3.1.2.** Guests shall be able to view the events section.
   * **1.3.1.3.** Guests shall be able to filter events.
  
 
@@ -157,7 +157,7 @@ trading equipment.
 <summary> <strong>2.1. Security</strong> </summary>
 
   * **2.1.1.** The website and the mobile application shall use secure HTTP (HTTPS) for all transfers.
-  * **2.1.2.** The website shall be secure against SQL injection, cross site scripting and cross site request forgery attacks.
+  * **2.1.2.** The website shall be secure against SQL injection, cross-site scripting, and cross-site request forgery attacks.
   * **2.1.3.** User passwords shall be stored in the database using a secure hashing algorithm.
   * **2.1.4.** The system should backup periodically.
 
@@ -180,7 +180,7 @@ trading equipment.
    * **2.3.2.** The project should work on any web browser.
    * **2.3.3.** The application shall work on android.
    * **2.3.4.** The project shall be provided for both mobile and web platforms.
-   * **2.3.5.** The system should work 7/24 with no more than 1% down time.
+   * **2.3.5.** The system should work 7/24 with no more than 1% downtime.
    * **2.3.6.** The project should contain auxiliary features for disabled people.
 
 </details>
@@ -206,8 +206,8 @@ trading equipment.
    * **3.1.1.** The system shall support sharing ideas as an article.
    * **3.1.2.** The system shall support commenting and rating ideas of other users.
    * **3.1.3.** The system shall support commenting about trading equipment.
-   * **3.1.4.** The system shall let users to follow other users and trading equipment.
-   * **3.1.5.** The system shall provide an alert mechanism which lets traders to get notified about certain levels of a trading equipment.
+   * **3.1.4.** The system shall let users follow other users and trading equipment.
+   * **3.1.5.** The system shall provide an alert mechanism which lets traders to get notified about certain levels of trading equipment.
 
 </details>
 <br>
@@ -224,10 +224,19 @@ trading equipment.
 <details>
 <summary> <strong>3.3. Searching </strong> </summary>
 
-   * **3.3.1.** The system shall contain  a searching mechanism that lets users to search users and trading equipment.
-   * **3.3.2.** Searching mechanism shall consider all the information available in user profiles and trading equipment.
-   * **3.3.3.** The system shall allow semantic search.
+   * **3.3.1.** The system shall contain a searching mechanism that lets users search users and trading equipment.
+   * **3.3.2.** The searching mechanism shall consider all the information available in user profiles and trading equipment.
+   * **3.3.3.** The system shall allow the semantic search.
    * **3.3.4.** The system shall support location-based search.
+
+</details>
+<br>
+
+<details>
+<summary> <strong>3.4. Platform </strong> </summary>
+
+   * **3.4.1.** The system shall support Android KitKat 4.4 and later.
+
 
 </details>
 <br>
