@@ -48,13 +48,13 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 |:heavy_check_mark: | 1- Meeting Notes | Mert | ASAP |
-| | 2- Requirements page | Adil, Buse, Çağrı, Furkan, Yunus Emre | February 24, 23:59 |
+|:heavy_check_mark:  | 2- Requirements page | Adil, Buse, Çağrı, Furkan, Yunus Emre | February 24, 23:59 |
 | | 3- Name discussion | Everyone | Until consensus |
-| | 4- Wiki Homepage | Murat | February 24, 23:59 |
-| | 5- Readme update | Özgür | February 24, 23:59 |
-| | 6- Customer meeting | Fatih, Murat, Yunus Emre, Mert | February 24, 23:59 |
-| | 7- Documentation of questions on wiki | Mert | February 24, 23:59 |
-| | 8- Agenda for 3rd meeting | Yunus K. | February 24, 23:59 |
+|:heavy_check_mark:  | 4- Wiki Homepage | Murat | February 24, 23:59 |
+|:heavy_check_mark:  | 5- Readme update | Özgür | February 24, 23:59 |
+|:heavy_check_mark:  | 6- Customer meeting | Fatih, Murat, Yunus Emre, Mert | February 24, 23:59 |
+|:heavy_check_mark:  | 7- Documentation of questions on wiki | Mert | February 24, 23:59 |
+|:heavy_check_mark:  | 8- Agenda for 3rd meeting | Yunus K. | February 24, 23:59 |
 |:heavy_check_mark: | 9- Opening issues | Dilruba | ASAP |
-| | 10- A wikipage for users | Buse | February 24, 23:59 |
-| | 11- Formatting new labels | Mert | February 24, 23:59 |
+|:heavy_check_mark:  | 10- A wikipage for users | Buse | February 24, 23:59 |
+|:heavy_check_mark:  | 11- Formatting new labels | Mert | February 24, 23:59 |
