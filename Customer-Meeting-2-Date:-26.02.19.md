@@ -1,5 +1,3 @@
-# Meeting Notes
-
 ## 1. Meeting details
 **Meeting Date/Starting Time:** February 22, 2019 <br>
 **Meeting Purpose:** Customer meeting about project requirements, clarifying vague points <br>
