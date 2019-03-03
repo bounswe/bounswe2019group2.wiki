@@ -1,5 +1,7 @@
 ## 1) MUAZZEZ ÇOLAK (TRADER)
 
+![](https://i.hizliresim.com/5azz1M.jpg)
+
 **Persona**
 
 * Muazzez Çolak is newly-retired from her job as a teacher. Her age is 58. She likes spending time with her grandkids. She is interested in stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately her retirement bonus is not enough to buy any house at Yalova.
@@ -18,6 +20,8 @@
 
 ## 2) GÖZDE AÇIKGÖZ (BASIC)
 
+![](https://i.hizliresim.com/dvEEAZ.jpg)
+
 **Persona**
 
 * Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her cellphone and she is a social media addict. Her dream is going to Hawaii with her husband.
@@ -33,6 +37,8 @@
 
 
 ## 3) EMRE TUR (GUEST)
+
+![](https://i.hizliresim.com/bVRRdY.jpg)
 
 **Persona**
 
