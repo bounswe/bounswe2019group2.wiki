@@ -67,27 +67,19 @@ trading equipment.
   * **1.3.1.3.** Guests shall be able to filter events.
  
 
-* **1.3.2. Tools Available To Basic Users**
-  * **1.3.2.1.** Basic users shall be able to follow trading equipment. 
-  * **1.3.2.2.** Basic users shall be able to set alerts for certain levels of trading equipment.
-  * **1.3.2.3.** Basic users shall be able to have at least one portfolio.
-  * **1.3.2.4.** Basic users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
-  * **1.3.2.5.** Basic users shall be able to follow each other's portfolios.
-  * **1.3.2.6.** Basic users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
-  * **1.3.2.7.** Basic users should be able to filter economic events by considering their significance level and country base.
-  * **1.3.2.8.** Basic users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
-  * **1.3.2.9.** Basic users shall be able to make predictions about the trading equipment and shall be able to display the success rate of their predictions on their profile page.
-* **1.3.3. Tools Available To Trader Users**
-  * **1.3.3.1.** Trader users shall be able to follow trading equipment. 
-  * **1.3.3.2.** Trader users shall be able to set alerts for certain levels of trading equipment.
-  * **1.3.3.3.** Trader users shall be able to have at least one portfolio.
-  * **1.3.3.4.** Trader users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
-  * **1.3.3.5.** Users shall be able to follow each other's portfolios.
-  * **1.3.3.6.** Trader users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
-  * **1.3.3.7.** Trader users should be able to filter economic events by considering their significance level and country base.
-  * **1.3.3.8.** Trader users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
-  * **1.3.3.9.** Trader users shall have “My Investments” section. They shall be able to invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
-  * **1.3.3.10.** Trader users shall be able to make predictions about trading equipment and shall be able to display the success rate of their predictions on their profile page.
+* **1.3.2. Tools Available To Users**
+  * **1.3.2.1.** Users shall be able to follow trading equipment. 
+  * **1.3.2.2.** Users shall be able to set alerts for certain levels of trading equipment.
+  * **1.3.2.3.** Users shall be able to have at least one portfolio.
+  * **1.3.2.4.** Users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
+  * **1.3.2.5.** Users shall be able to follow each other's portfolios.
+  * **1.3.2.6.** Users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
+  * **1.3.2.7.** Users should be able to filter economic events by considering their significance level and country base.
+  * **1.3.2.8.** Users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
+  * **1.3.2.9.** Users shall be able to make predictions about the trading equipment and shall be able to display the success rate of their predictions on their profile page.
+* **1.3.3. Tools Specificly Available To Trader Users**
+  * **1.3.3.1.** Trader users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
+  * **1.3.3.2.** Trader users shall have “My Investments” section. They shall be able to invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
 </details>
 <br>
 
