@@ -166,8 +166,8 @@ trading equipment.
 <details>
 <summary> <strong>3.2. Recommendation </strong> </summary>
 
-   * **3.2.1.** The system shall provide a recommendation mechanism recommending articles or trading equipment to the users based on their histories.
-   * **3.2.2.** The system shall provide predictions about trading equipment.
+   * **3.2.1.** The system shall provide a recommendation mechanism recommending articles, portfolio or trading equipment to the users based on their histories.
+   * **3.2.2.** The system shall let users to make predictions about trading equipment.
 
 </details>
 <br>
@@ -175,9 +175,9 @@ trading equipment.
 <details>
 <summary> <strong>3.3. Searching </strong> </summary>
 
-   * **3.3.1.** The system shall contain a searching mechanism that lets users search users and trading equipment.
+   * **3.3.1.** The system shall contain a searching mechanism that lets users to search users, trading equipment and economic events.
    * **3.3.2.** The searching mechanism shall consider all the information available in user profiles and trading equipment.
-   * **3.3.3.** The system shall allow the semantic search.
+   * **3.3.3.** The system shall allow the semantic search which enables users to make a search by using user defined tags in order to make more specific search.
    * **3.3.4.** The system shall support location-based search.
 
 </details>
