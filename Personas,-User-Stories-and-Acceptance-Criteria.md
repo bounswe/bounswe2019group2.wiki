@@ -1,5 +1,7 @@
 ## 1) MUAZZEZ ÇOLAK (TRADER)
 
+![](https://i.hizliresim.com/5azz1M.jpg)
+
 **Persona**
 
 * Muazzez Çolak is newly-retired from her job as a teacher. Her age is 58. She likes spending time with her grandkids. She is interested in stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately her retirement bonus is not enough to buy any house at Yalova.
