@@ -28,7 +28,7 @@
 <summary> <strong>1.1. User Basics</strong> </summary>
 
 * **1.1.1. Sign Up**
-  * **1.1.1.1.** Users shall be able to sign up by providing an appropriate password, an e-mail address, a name, and a surname and specifying their location through specifying on Google Maps.
+  * **1.1.1.1.** Users shall be able to sign up by providing an appropriate password (at least 8 characters long, can include letters, digits and special characters) , an e-mail address, a name, and a surname and specifying their location through specifying on Google Maps.
   * **1.1.1.2.** Users should be able to sign up via their Google account. 
 
 * **1.1.2. Sign In**
