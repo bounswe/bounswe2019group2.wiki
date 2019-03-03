@@ -3,7 +3,7 @@
 **Meeting Purpose:** Customer meeting about project requirements, clarifying vague points <br>
 **Meeting Location:** BM A4
 
-## 2. Ps Notes
+## 2. Notes
 **2.1.** Mock-up design should include real data, not a place holder. <br>
 **2.2.** Mock-up design should show a possible scenario for a user. <br> 
 **2.3.** In a mock-up design, the design is not the first concern but also should not be the last concern. <br>
