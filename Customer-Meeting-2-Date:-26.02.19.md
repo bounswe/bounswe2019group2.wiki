@@ -18,3 +18,10 @@
 **3.3.** Users should be able to deny the following requests coming from other users. <br>
 **3.4.** If a user profile is private, then the content produced by that user should only be visible to its followers.<br>
 **3.5.** Prediction success rate should be visible to everyone even a user's profile is private. <br>
+**3.6.** If a user follows another user, this user should get a notification about other users activities. <br>
+**3.7.** Economic events should be able to follow by users which a user gets notified after the event happened. <br>
+**3.8.** The application should contain an admin panel for developers to add new currencies into the system. <br>
+**3.9.** Trader users have to verify their email before making their first investment. <br>
+**3.10.** The application should support Turkish characters. The language of the app should be English. Any other language may be supported. <br>
+**3.10.** Specifications for the password should be clarified in the requirements. For example, the minimum length of the password. <br>
+ 
