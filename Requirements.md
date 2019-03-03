@@ -20,7 +20,9 @@
 * **Web Annotation Data Model:** A specification that describes a structured model and format to enable annotations to be shared and reused across different hardware and software platforms.<br>
 
 ## 1. Functional Requirements
-
+<ul>
+<details>
+<summary> <strong>User Requirements</strong> </summary>
 <ul>
 <details>
 <summary> <strong>1.1. User Basics</strong> </summary>
@@ -141,6 +143,49 @@ trading equipment.
 <br>
 
 </ul>
+</details>
+</ul>
+
+<ul>
+<details>
+<summary> <strong>System Requirements</strong> </summary>
+<ul>
+
+<details>
+<summary> <strong>3.1. Interactions </strong> </summary>
+
+   * **3.1.1.** The system shall support sharing ideas as an article.
+   * **3.1.2.** The system shall support commenting and rating ideas of other users.
+   * **3.1.3.** The system shall support commenting about trading equipment.
+   * **3.1.4.** The system shall let users follow other users and trading equipment.
+   * **3.1.5.** The system shall provide an alert mechanism which lets traders to get notified about certain levels of trading equipment.
+
+</details>
+<br>
+
+<details>
+<summary> <strong>3.2. Recommendation </strong> </summary>
+
+   * **3.2.1.** The system shall provide a recommendation mechanism recommending articles or trading equipment to the users based on their histories.
+   * **3.2.2.** The system shall provide predictions about trading equipment.
+
+</details>
+<br>
+
+<details>
+<summary> <strong>3.3. Searching </strong> </summary>
+
+   * **3.3.1.** The system shall contain a searching mechanism that lets users search users and trading equipment.
+   * **3.3.2.** The searching mechanism shall consider all the information available in user profiles and trading equipment.
+   * **3.3.3.** The system shall allow the semantic search.
+   * **3.3.4.** The system shall support location-based search.
+
+</details>
+<br>
+
+</ul>
+</details>
+</ul>
 
 ## 2. Non-Functional Requirements 
 
@@ -189,39 +234,3 @@ trading equipment.
 
 </ul>
 
-## 3. System Requirements
-<ul>
-
-<details>
-<summary> <strong>3.1. Interactions </strong> </summary>
-
-   * **3.1.1.** The system shall support sharing ideas as an article.
-   * **3.1.2.** The system shall support commenting and rating ideas of other users.
-   * **3.1.3.** The system shall support commenting about trading equipment.
-   * **3.1.4.** The system shall let users follow other users and trading equipment.
-   * **3.1.5.** The system shall provide an alert mechanism which lets traders to get notified about certain levels of trading equipment.
-
-</details>
-<br>
-
-<details>
-<summary> <strong>3.2. Recommendation </strong> </summary>
-
-   * **3.2.1.** The system shall provide a recommendation mechanism recommending articles or trading equipment to the users based on their histories.
-   * **3.2.2.** The system shall provide predictions about trading equipment.
-
-</details>
-<br>
-
-<details>
-<summary> <strong>3.3. Searching </strong> </summary>
-
-   * **3.3.1.** The system shall contain a searching mechanism that lets users search users and trading equipment.
-   * **3.3.2.** The searching mechanism shall consider all the information available in user profiles and trading equipment.
-   * **3.3.3.** The system shall allow the semantic search.
-   * **3.3.4.** The system shall support location-based search.
-
-</details>
-<br>
-
-</ul>
