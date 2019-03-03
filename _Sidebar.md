@@ -4,6 +4,7 @@ Group 2
 * [Meeting #2 - February 20](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232)
 * [Customer Meeting #1 - February 22](https://github.com/bounswe/bounswe2019group2/wiki/Customer-Meeting-%231)
 * [Meeting #3 - February 27](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%233)
+* [Customer Meeting #2 - February 26](https://github.com/bounswe/bounswe2019group2/wiki/Customer-Meeting-2-Date:-26.02.19)
 
 
 # Project
