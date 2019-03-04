@@ -24,16 +24,17 @@
 
 **Persona**
 
-* Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her cellphone and she is a social media addict. Her dream is going to Hawaii with her husband.
+* Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her dream is going to Hawaii with her husband.
 
 **Story**
 
-* Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She planning to maximize her profits with these commodities. She needs a mobile application that let her to create virtual portfolio and following profit/loss change of this portfolio.
+* Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. She needs a website that lets her stalk articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
 
 **Acceptance Criteria**
 
-* She can create virtual portfolio to follow the profit change of gold and dolar.
-* She can see price of trading equipments.
+* She can read recent and trending articles to see the current trend in dollars and gold.
+* She can visit other members' profiles, follow them, watch their portfolios.
+* She can see other members' posts and prediction success rates in their profile.
 
 
 ## 3) EMRE TUR (GUEST)
