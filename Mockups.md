@@ -8,23 +8,22 @@
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722212-0dcb4880-3e76-11e9-9e0d-65f34194b58c.png)
 <br>**3- Gozde chooses to log in using her Google account.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722211-0dcb4880-3e76-11e9-900c-5a63f02eabaa.png)
-<br>**4- Gozde chooses to log in using her Google account.**<br>
+<br>**4- Gozde is redirected to homepage, where she lands on the event stream.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722208-0d32b200-3e76-11e9-94e1-fe028e038b9a.png)
-<br>**5- Gozde is redirected to homepage, where she lands on the event stream.**<br>
+<br>**5- She clicks on the articles, where she wants to read about her favourite commodities.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722207-0d32b200-3e76-11e9-92cd-aa078c77e965.png)
-<br>**6- She clicks on the articles, where she wants to read about dollars.**<br>
+<br>**6- She clicks on the news about Trump.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722205-0d32b200-3e76-11e9-8da0-282c6ae80f24.png)
-<br>**7- She clicks on the news about Trump.**<br>
+<br>**7- She really likes it, so she shows appreciation using the like button 😃.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722204-0d32b200-3e76-11e9-84a5-764a85c61004.png)
-<br>**8- She really likes it, so she clicks on the like button 😃 .**<br>
+<br>**8- But she is also pissed off, since she thinks Trump's statements will decrease the value of dollars.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722203-0d32b200-3e76-11e9-9936-271a2195ebd6.png)
-<br>**9- But she is also pissed off, since she thinks Trump's statements will decrease the value of dollars .**<br>
+<br>**9- She visits Marshall's page, since she saw his comments below the Trump news. She reads some of his comments and admires his prediction success rate.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722202-0c9a1b80-3e76-11e9-814b-a405db050ba5.png)
-<br>**10- She visits Marshall's page, since she saw his comments below the Trump news. She reads some of his comments and admires his prediction success rate.**<br>
+<br>**10- Since she admired him, she checks one of his portfolios which he recently shared.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722201-0c9a1b80-3e76-11e9-9357-3f92df4a6a11.png)
-<br>**11- Since she admired him, she checks one of his portfolios which he recently shared.**<br>
+<br>**11- After the stalk, she thinks he is the one worthy of stalking regularly. So she follows him by clicking on the follow button.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722198-0c9a1b80-3e76-11e9-8f4e-04befc1a820d.png)
-<br>**12- After the stalk, she thinks he is the one worthy of stalking regularly. So she follows him by clicking on the follow button.**<br>
 
 ## Scenario 3
 ***
