@@ -1,6 +1,6 @@
 ## 1) MUAZZEZ ÇOLAK (TRADER)
 
-[![image](https://i.hizliresim.com/5azz1M.jpg)](https://hizliresim.com/5azz1M)
+[![image](https://i.ibb.co/8Xtq3S6/muazzez.jpg)](https://i.ibb.co/8Xtq3S6/muazzez.jpg)
 
 **Persona**
 
@@ -20,7 +20,7 @@
 
 ## 2) GÖZDE AÇIKGÖZ (BASIC)
 
-[![image](https://i.hizliresim.com/dvEEAZ.jpg)](https://hizliresim.com/dvEEAZ)
+[![image](https://i.ibb.co/0KvVbBB/gozde.jpg)](https://i.ibb.co/0KvVbBB/gozde.jpg)
 
 **Persona**
 
@@ -38,7 +38,7 @@
 
 ## 3) EMRE TUR (GUEST)
 
-[![image](https://i.hizliresim.com/bVRRdY.jpg)](https://hizliresim.com/bVRRdY)
+[![image](https://i.ibb.co/dKS2v96/emre.jpg)](https://i.ibb.co/dKS2v96/emre.jpg)
 
 **Persona**
 
