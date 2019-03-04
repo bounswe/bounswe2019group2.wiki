@@ -1,7 +1,7 @@
 ## Scenario 2
 ***
 
-### One can also reach the prototype using: [the figma prototype.](https://www.figma.com/proto/jWlvA6vV7lpzn065OJR5hX/CMPE352-G2-Scenario-2?node-id=40%3A129&scaling=min-zoom) 
+### One can also reach the prototype using: [the figma prototype link.](https://www.figma.com/proto/jWlvA6vV7lpzn065OJR5hX/CMPE352-G2-Scenario-2?node-id=40%3A129&scaling=min-zoom) 
 **1- Homepage**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722190-073cd100-3e76-11e9-8187-d850dd528719.png)
 <br>**2- Sign In Screen shows up.**<br>
