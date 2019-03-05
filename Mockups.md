@@ -46,13 +46,13 @@
 ## Scenario 3
 ***
 
-**1- Launch Screen**<br>
+**1- Muazzes launches the application.**<br>
 ![google pixel 2](https://user-images.githubusercontent.com/29541534/53822742-66d3d300-3f81-11e9-8993-e03426c89bd2.png)
 <br>**2- Muazzez wants to invest her turkish liras to dollars and clik usd/try to see the fluctuations in detail.**<br>
 ![google pixel 2 1](https://user-images.githubusercontent.com/29541534/53822817-866afb80-3f81-11e9-94bc-ed303aa914d6.png)
 <br>**3-After analyzing the fluctuations, she decides to buy US dollar and click buy button .**<br>
 ![google pixel 2 2](https://user-images.githubusercontent.com/29541534/53822854-9a166200-3f81-11e9-8f23-d1e0c2f21d2f.png)
-<br>**4-She enter the amount of dollar and buy it .**<br>
+<br>**4-She puts a limit order to buy some amount of dollars.**<br>
 ![google pixel 2 3](https://user-images.githubusercontent.com/29541534/53822895-adc1c880-3f81-11e9-94f4-8d972458906e.png)
-<br>**5-After buying dollar, she check whether this invesment is seen or not in her portfolio .**<br>
+<br>**5-After she get notified, she goes to the investment tab to see her new investment.**<br>
 ![google pixel 2 4](https://user-images.githubusercontent.com/29541534/53822919-bdd9a800-3f81-11e9-83ee-a6eadc8a96e6.png)
