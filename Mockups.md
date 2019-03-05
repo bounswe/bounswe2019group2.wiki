@@ -2,7 +2,7 @@
 ***
  
 **1- Emre lands on the homepage.**<br>
-![adsiz](https://user-images.githubusercontent.com/18687880/53820048-23c33100-3f7c-11e9-866d-a908c89ca771.png)
+![adsiz](https://user-images.githubusercontent.com/18687880/53820474-e1e6ba80-3f7c-11e9-89fa-19b5b76dd660.png)
 <br>
 **2- He searches for events about Trump.**<br>
 ![adsiz](https://user-images.githubusercontent.com/18687880/53820050-23c33100-3f7c-11e9-8edd-4c0a7630de78.png)
