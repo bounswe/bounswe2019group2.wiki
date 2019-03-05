@@ -46,9 +46,13 @@
 ## Scenario 3
 ***
 
-
+**1- Mainpage**<br>
 ![whatsapp image 2019-03-03 at 13 31 56](https://user-images.githubusercontent.com/24240100/53716865-5e877500-3e67-11e9-8e68-303d2dea9b60.jpeg)
+<br>**2- Muazzez wants to invest her turkish liras to dollars and clik usd/try to see the fluctuations in detail.**<br>
 ![whatsapp image 2019-03-03 at 13 31 54](https://user-images.githubusercontent.com/24240100/53716875-67784680-3e67-11e9-9022-57c438c5e900.jpeg)
+<br>**3-After analyzing the fluctuations, she decides to buy US dollar and click buy button .**<br>
 ![whatsapp image 2019-03-03 at 13 31 55](https://user-images.githubusercontent.com/24240100/53716880-6ba46400-3e67-11e9-8f12-57d93506634f.jpeg)
+<br>**4-She enter the amount of dollar and buy it .**<br>
 ![whatsapp image 2019-03-03 at 13 31 55 1](https://user-images.githubusercontent.com/24240100/53716884-6d6e2780-3e67-11e9-9886-263031a0caed.jpeg)
+<br>**5-After buying dollar, she check whether this invesment is seen or not in her portfolio .**<br>
 ![whatsapp image 2019-03-03 at 13 31 55 2](https://user-images.githubusercontent.com/24240100/53716885-6f37eb00-3e67-11e9-9e15-7c2ecbb608fa.jpeg)
