@@ -7,7 +7,7 @@
 **2- He searches for events about Trump.**<br>
 ![adsiz](https://user-images.githubusercontent.com/18687880/53818781-ae566100-3f79-11e9-9562-6ac1319feacf.png)
 <br>
-**3- He clicks on one of the events and reads it.**<br>
+**3- He clicks one of the events and reads it.**<br>
 ![adsiz](https://user-images.githubusercontent.com/18687880/53818785-b0202480-3f79-11e9-9374-5bbafb51bc70.png)
 <br>
 **4- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
