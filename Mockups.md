@@ -2,16 +2,16 @@
 ***
  
 **1- Emre lands on the homepage.**<br>
-![adsiz](https://user-images.githubusercontent.com/18687880/53818753-a4346280-3f79-11e9-86e7-edb8de0326e5.png)
+![adsiz](https://user-images.githubusercontent.com/18687880/53820048-23c33100-3f7c-11e9-866d-a908c89ca771.png)
 <br>
 **2- He searches for events about Trump.**<br>
-![adsiz](https://user-images.githubusercontent.com/18687880/53818781-ae566100-3f79-11e9-9562-6ac1319feacf.png)
+![adsiz](https://user-images.githubusercontent.com/18687880/53820050-23c33100-3f7c-11e9-8edd-4c0a7630de78.png)
 <br>
 **3- He clicks one of the events and reads it.**<br>
-![adsiz](https://user-images.githubusercontent.com/18687880/53818785-b0202480-3f79-11e9-9374-5bbafb51bc70.png)
+![adsiz](https://user-images.githubusercontent.com/18687880/53820051-23c33100-3f7c-11e9-95f2-54b583adb972.png)
 <br>
 **4- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
-![adsiz](https://user-images.githubusercontent.com/18687880/53818787-b1515180-3f79-11e9-8196-1257dd160f3d.png)
+![adsiz](https://user-images.githubusercontent.com/18687880/53820053-245bc780-3f7c-11e9-9ec8-3691dc624b15.png)
 <br>
 
 
