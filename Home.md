@@ -16,6 +16,7 @@ We will be working in this repository for CMPE352 and CMPE451, Fundamentals of S
 * [[User Types]]
 * [[Personas, User Stories and Acceptance Criteria]]
 * [[Mockups]]
+* [[Use Case Diagrams]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
