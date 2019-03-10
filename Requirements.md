@@ -79,9 +79,15 @@ trading equipment.
   * **1.3.2.7.** Users should be able to filter economic events by considering their significance level and country base.
   * **1.3.2.8.** Users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
   * **1.3.2.9.** Users shall be able to make predictions about the trading equipment and shall be able to display the success rate of their predictions on their profile page.
+  * **1.3.2.10.**Users shall be able to deny the following requests coming from other users. 
+  * **1.3.2.11.**If a user profile is private, then the content produced by that user should only be visible to its followers.
+  * **1.3.2.12.**Prediction success rate should be visible to everyone even a user's profile is private. 
+  * **1.3.2.13.**Users should be able to follow economic events. A user who is following an event should be notified after the event happened.
+
 * **1.3.3. Tools Specificly Available To Trader Users**
   * **1.3.3.1.** Trader users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
   * **1.3.3.2.** Trader users shall have “My Investments” section. They shall be able to invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
+  * **1.3.3.3.**Trader users have to verify their email before making their first investment. 
 </details>
 <br>
 
@@ -159,6 +165,7 @@ trading equipment.
    * **3.1.3.** The system shall support commenting about trading equipment.
    * **3.1.4.** The system shall let users follow other users and trading equipment.
    * **3.1.5.** The system shall provide an alert mechanism which lets traders to get notified about certain levels of trading equipment.
+   * **3.1.6.**If a user follows another user, this user should get a notification about other users activities. 
 
 </details>
 <br>
