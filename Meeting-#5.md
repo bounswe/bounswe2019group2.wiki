@@ -1,6 +1,6 @@
-# Meeting Minute - 4
+# Meeting Minute - 5
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** March 6, 18:00 <br>
+**Meeting Date/Starting Time:** March 13, 18:00 <br>
 **Meeting Purpose:** Discuss the assignment of the week <br>
 **Meeting Location:** Bogazici University Northern Campus BM A6
 
@@ -23,23 +23,18 @@ People who attended:
 
 Item | Description
 ---- | ----
-**1- Assessment of last week** | • Are we happy with the mockups? <br> • How can we become better? How is the workload for everyone?
-**2- Assignment**| • Discuss the assignment, meaning of use case, class diagram, sequence diagram etc.
-**3- PS** | • Discuss the new information about assignment that is taught in PS.
-**4- Project requirements** | • New requirements should be added after Customer Meeting 2.
-**5- Group name** | • The name posted in the issue. What does everyone think, any further ideas?
+**1- item** | • subject
+**2- item** | • subject
+**3- item** | • subject
 
 ## Discussion Items
 Item | Notes |
 ----- | ---- |
-
 **1- item** | •subject.|
-**1- item** | •subject.|
-**1- item** | •subject.|
-
-
-
-
+**2- item** | •subject.|
+**3- item** | •subject.|
+**4- item** | •subject.|
+**5- item** | •subject.|
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
