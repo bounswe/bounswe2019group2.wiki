@@ -21,25 +21,25 @@
 
 ### One can also reach the prototype using: [the figma prototype link.](https://www.figma.com/proto/jWlvA6vV7lpzn065OJR5hX/CMPE352-G2-Scenario-2?node-id=40%3A129&scaling=min-zoom) 
 **1- Homepage**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722190-073cd100-3e76-11e9-8187-d850dd528719.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090149-1e058b00-4382-11e9-9825-d14ea9957321.png)
 <br>**2- Sign In Screen shows up.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722212-0dcb4880-3e76-11e9-9e0d-65f34194b58c.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090154-32498800-4382-11e9-9dfd-95ef27263ca5.png)
 <br>**3- Gozde chooses to log in using her Google account.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722211-0dcb4880-3e76-11e9-900c-5a63f02eabaa.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090159-3c6b8680-4382-11e9-9c3d-68d5688b140b.png)
 <br>**4- Gozde is redirected to homepage, where she lands on the event stream.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722208-0d32b200-3e76-11e9-94e1-fe028e038b9a.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090163-45f4ee80-4382-11e9-9b13-8b78bfa89b86.png)
 <br>**5- She clicks on the articles, where she wants to read about her favourite commodities.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722207-0d32b200-3e76-11e9-92cd-aa078c77e965.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090165-4ee5c000-4382-11e9-8637-7c5e2b1dc35a.png)
 <br>**6- She clicks on the news about Trump.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722205-0d32b200-3e76-11e9-8da0-282c6ae80f24.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090166-573dfb00-4382-11e9-847c-31ff42c91a3d.png)
 <br>**7- She really likes it, so she shows appreciation using the like button 😃.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722204-0d32b200-3e76-11e9-84a5-764a85c61004.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090170-5efd9f80-4382-11e9-8298-678dc1efaf47.png)
 <br>**8- But she is also pissed off, since she thinks Trump's statements will decrease the value of dollars.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722203-0d32b200-3e76-11e9-9936-271a2195ebd6.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090176-6b81f800-4382-11e9-8277-ef58b6026b47.png)
 <br>**9- She visits Marshall's page, since she saw his comments below the Trump news. She reads some of his comments and admires his prediction success rate.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722202-0c9a1b80-3e76-11e9-814b-a405db050ba5.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090180-73419c80-4382-11e9-9bd1-2966e398703d.png)
 <br>**10- Since she admired him, she checks one of his portfolios which he recently shared.**<br>
-![adsiz](https://user-images.githubusercontent.com/29640736/53722201-0c9a1b80-3e76-11e9-9357-3f92df4a6a11.png)
+![adsiz](https://user-images.githubusercontent.com/44122592/54090186-7dfc3180-4382-11e9-94e2-5ad4943eda52.png)
 <br>**11- After the stalk, she thinks he is the one worthy of stalking regularly. So she follows him by clicking on the follow button.**<br>
 ![adsiz](https://user-images.githubusercontent.com/29640736/53722198-0c9a1b80-3e76-11e9-8f4e-04befc1a820d.png)
 
