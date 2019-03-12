@@ -24,11 +24,11 @@ People who attended:
 Item | Description
 ---- | ----
 **1- Assessment of last week** | • Will be discussed
-**1- Assignment Feedback** | • Assignment feedback will be discussed.
-**2- Mockup** | • Mockups will be reviewed
-**3- Use Case Diagrams** | • Use Case diagrams will be reviewed
-**4- Class Diagrams** | • Will be reviewed
-**5- Sequence Diagrams** | • Will be planned
+**2- Assignment Feedback** | • Assignment feedback will be discussed.
+**3- Mockup** | • Mockups will be reviewed
+**4- Use Case Diagrams** | • Use Case diagrams will be reviewed
+**5- Class Diagrams** | • Will be reviewed
+**6- Sequence Diagrams** | • Will be planned
 
 
 ## Discussion Items
