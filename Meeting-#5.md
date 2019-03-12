@@ -24,11 +24,11 @@ People who attended:
 Item | Description
 ---- | ----
 **1- Assessment of last week** | • Will be discussed
-**2- Assignment Feedback** | • Assignment feedback will be discussed.
-**3- Mockup** | • Mockups will be reviewed
-**4- Use Case Diagrams** | • Use Case diagrams will be reviewed
-**5- Class Diagrams** | • Will be reviewed
-**6- Sequence Diagrams** | • Will be planned
+**2- Assignment Feedback** | • Assignment feedback is posted. Discuss and create issues accordingly.
+**3- Mockup** | • Mockups will be reviewed according to the feedback.
+**4- Use Case Diagrams** | • Use Case diagrams are posted on repo. Will review them as a group.
+**5- Class Diagrams** | • Deadline is meeting time. Also will review them as a group.
+**6- Sequence Diagrams** | • Will be planned and responsibilities will be shared accordingly.
 
 
 ## Discussion Items
