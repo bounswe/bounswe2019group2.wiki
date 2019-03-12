@@ -23,9 +23,13 @@ People who attended:
 
 Item | Description
 ---- | ----
-**1- item** | • subject
-**2- item** | • subject
-**3- item** | • subject
+**1- Assessment of last week** | • Will be discussed
+**1- Assignment Feedback** | • Assignment feedback will be discussed.
+**2- Mockup** | • Mockups will be reviewed
+**3- Use Case Diagrams** | • Use Case diagrams will be reviewed
+**4- Class Diagrams** | • Will be reviewed
+**5- Sequence Diagrams** | • Will be planned
+
 
 ## Discussion Items
 Item | Notes |
@@ -46,4 +50,3 @@ Item | Notes |
 | | 5- job | | March 17, 10:00 AM |
 | | 6- job | | March 17, 10:00 AM |
 | | 7- job | | March 17, 10:00 AM |
-
