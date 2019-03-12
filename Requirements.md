@@ -10,7 +10,7 @@
 * **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit.<br>
 * **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.<b>
 * **Password:** A string of characters that allows access to the system.<b>
-* **Portfolio:** A collection of investments that are owned by the user.<br>
+* **Portfolio:** A collection of trading equipments that the user chooses.<br>
 * **Semantic search:** A data searching technique which aims to determine the intent and contextual meaning of the words a person is using for search.<br>
 * **Sign up:** Registering to the system providing the necessary information.<br>
 * **SQL injection:** A code injection technique, used to attack data-driven applications, in which nefarious SQL statements are inserted into an entry field for execution.<br>
@@ -38,7 +38,7 @@
 * **1.1.3. Profile**
   * **1.1.3.1.** Users shall be able to have either a public profile or a private profile.
   * **1.1.3.2.** Users shall follow the other user with the private profile in order to see the contents in a private user profile. 
-  * **1.1.3.3.** Users prediction success rate should be visible on their profile page.
+  * **1.1.3.3.** Users prediction success rate for a specific trading equipment should be visible on their profile page.
 
 </details>
 <br>
