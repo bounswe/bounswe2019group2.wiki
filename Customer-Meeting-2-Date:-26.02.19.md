@@ -23,5 +23,5 @@
 **3.8.** The application should contain an admin panel for developers to add new currencies into the system. <br>
 **3.9.** Trader users have to verify their email before making their first investment. <br>
 **3.10.** The application should support Turkish characters. The language of the app should be English. Any other language may be supported. <br>
-**3.10.** Specifications for the password should be clarified in the requirements. For example, the minimum length of the password. <br>
+**3.11.** Specifications for the password should be clarified in the requirements. For example, the minimum length of the password. <br>
  
