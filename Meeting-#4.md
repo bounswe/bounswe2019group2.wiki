@@ -43,11 +43,11 @@ Item | Notes |
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- Use Cases | Çağrı, Buse, Murat Can, Yunus | March 10, 10:00 AM |
-| | 2- Class Diagram | Fatih, Adil, Yunus Emre, Furkan | March 13, 17:00 |
+| :heavy_check_mark:| 1- Use Cases | Çağrı, Buse, Murat Can, Yunus | March 10, 10:00 AM |
+| :heavy_check_mark:| 2- Class Diagram | Fatih, Adil, Yunus Emre, Furkan | March 13, 17:00 |
 | | 3- Sequence Diagram | Dilruba, Özgür, Mert  | March 17, 23:59 |
-| | 4- Updating Mockups | Murat Can, Adil, Fatih | March 10, 23:59 |
-| | 5- Wiki update | Buse | March 10, 23:59 |
+| :heavy_check_mark:| 4- Updating Mockups | Murat Can, Adil, Fatih | March 10, 23:59 |
+| :heavy_check_mark:| 5- Wiki update | Buse | March 10, 23:59 |
 | | 6- Requirement update | Dilruba | March 10, 23:59 |
-| | 7- Agenda | Mert | March 13, 17:00 |
+| :heavy_check_mark:| 7- Agenda | Mert | March 13, 17:00 |
 | :heavy_check_mark: | 8- Meeting notes | Buse | ASAP |
