@@ -37,18 +37,18 @@ Item | Notes |
 **2- Use Case Diagrams** | • Suggestions were made about the make investments entity. Diagram will be updated accordingly. <br> • Cash-in should be added. <br> • Funds/Wallet should be added. <br> • Alarm should be added.|
 **3- Class Diagrams** | •Diagram was discussed and explained to the group.|
 **4- Sequence Diagrams** | •Key Use Cases: Sign Up, Sign In, Post Comment to Article, Make Investment, Search Equipment, Create Portfolio, Post Article, Track Event, Predict Equipment, Buy/Sell Order. <br> •Suggestion for make investment: Check if e-mail is validated.|
+**3- Requirements Page** | •Yunus Emre wants a revolution for the requirements page 🤣 .|
+
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | | March 17, 10:00 AM |
-| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | | March 17, 10:00 AM |
-| | 2- Reorder Mockups | | March 17, 10:00 AM |
-| | 3- Update Scenario 1 Currency Levels | | March 17, 10:00 AM |
-| | 4- Update Events in Mockups | | March 17, 10:00 AM |
-| | 5- Update Class Diagrams | | March 16, 10:00 AM |
-| | 6- Review Mockups | | March 17, 10:00 AM |
-| | 7- Updating Use Case Diagrams | | March 16, 10:00 AM |
-| | 8- Sequence Diagrams | | March 16, 10:00 AM |
-| | 9- Meeting Notes | Mert | March 17, 10:00 AM |
-| | 10- Meeting Agenda | | March 17, 10:00 AM |
+| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | Murat Can | March 17, 10:00 AM |
+| | 2- Updating Scenario2, User Scenario, Acceptance Criteria, Mockup | Buse | March 17, 10:00 AM |
+| | 3- Updating Scenario3, User Scenario, Acceptance Criteria, Mockup | Fatih | March 17, 10:00 AM |
+| | 4- Update Requirements Page | Yunus Emre | March 16, 10:00 AM |
+| | 5- Update Class Diagrams | Fatih, Furkan, Yunus Emre | March 16, 10:00 AM |
+| | 6- Updating Use Case Diagrams | Cagri | March 16, 10:00 AM |
+| | 7- Sequence Diagrams |  Adil, Dilruba, Mert, Ozgur, Yunus | March 16, 10:00 AM |
+| :heavy_check_mark: | 8- Meeting Notes | Mert | March 17, 10:00 AM |
+| | 9- Meeting Agenda | Furkan | March 17, 10:00 AM |
