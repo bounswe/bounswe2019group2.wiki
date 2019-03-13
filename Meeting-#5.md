@@ -41,13 +41,14 @@ Item | Notes |
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- Updating User Scenarios in Persona Page | | March 17, 10:00 AM |
-| | 2- Updating Acceptance Criteria in Persona Page | | March 17, 10:00 AM |
-| | 3- Reorder Mockups | | March 17, 10:00 AM |
-| | 4- Update Scenario 1 Currency Levels | | March 17, 10:00 AM |
-| | 5- Update Events in Mockups | | March 17, 10:00 AM |
-| | 6- Update Class Diagrams | | March 17, 10:00 AM |
-| | 7- Review Mockups | | March 17, 10:00 AM |
-| | 8- Updating Use Case Diagrams | | March 17, 10:00 AM |
-| | 9- Sequence Diagrams | | March 17, 10:00 AM |
-| | 10- Meeting Notes | Mert | March 17, 10:00 AM |
+| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | | March 17, 10:00 AM |
+| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | | March 17, 10:00 AM |
+| | 2- Reorder Mockups | | March 17, 10:00 AM |
+| | 3- Update Scenario 1 Currency Levels | | March 17, 10:00 AM |
+| | 4- Update Events in Mockups | | March 17, 10:00 AM |
+| | 5- Update Class Diagrams | | March 16, 10:00 AM |
+| | 6- Review Mockups | | March 17, 10:00 AM |
+| | 7- Updating Use Case Diagrams | | March 16, 10:00 AM |
+| | 8- Sequence Diagrams | | March 16, 10:00 AM |
+| | 9- Meeting Notes | Mert | March 17, 10:00 AM |
+| | 10- Meeting Agenda | | March 17, 10:00 AM |
