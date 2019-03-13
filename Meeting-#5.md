@@ -37,7 +37,7 @@ Item | Notes |
 **2- Use Case Diagrams** | • Suggestions were made about the make investments entity. Diagram will be updated accordingly. <br> • Cash-in should be added. <br> • Funds/Wallet should be added. <br> • Alarm should be added.|
 **3- Class Diagrams** | •Diagram was discussed and explained to the group.|
 **4- Sequence Diagrams** | •Key Use Cases: Sign Up, Sign In, Post Comment to Article, Make Investment, Search Equipment, Create Portfolio, Post Article, Track Event, Predict Equipment, Buy/Sell Order. <br> •Suggestion for make investment: Check if e-mail is validated.|
-**3- Requirements Page** | •Yunus Emre wants a revolution for the requirements page 🤣 .|
+**5- Requirements Page** | •Yunus Emre wants a revolution for the requirements page 🤣 .|
 
 
 ## Action Items
