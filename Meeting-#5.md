@@ -43,12 +43,12 @@ Item | Notes |
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | Murat Can | March 17, 10:00 AM |
-| | 2- Updating Scenario2, User Scenario, Acceptance Criteria, Mockup | Buse | March 17, 10:00 AM |
-| | 3- Updating Scenario3, User Scenario, Acceptance Criteria, Mockup | Fatih | March 17, 10:00 AM |
+| | 1- Updating Scenario1, User Scenario, Acceptance Criteria, Mockup | Murat Can | March 16, 10:00 AM |
+| | 2- Updating Scenario2, User Scenario, Acceptance Criteria, Mockup | Buse | March 16, 10:00 AM |
+| | 3- Updating Scenario3, User Scenario, Acceptance Criteria, Mockup | Fatih | March 16, 10:00 AM |
 | | 4- Update Requirements Page | Yunus Emre | March 16, 10:00 AM |
 | | 5- Update Class Diagrams | Fatih, Furkan, Yunus Emre | March 16, 10:00 AM |
 | | 6- Updating Use Case Diagrams | Cagri | March 16, 10:00 AM |
 | | 7- Sequence Diagrams |  Adil, Dilruba, Mert, Ozgur, Yunus | March 16, 10:00 AM |
-| :heavy_check_mark: | 8- Meeting Notes | Mert | March 17, 10:00 AM |
-| | 9- Meeting Agenda | Furkan | March 17, 10:00 AM |
+| :heavy_check_mark: | 8- Meeting Notes | Mert | ASAP |
+| | 9- Meeting Agenda | Furkan | March 18, 10:00 AM |
