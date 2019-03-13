@@ -5,7 +5,7 @@
          * [1.1.1. User Basics](#111-user-basics)
             * [1.1.1.1. Sign Up](#1111-sign-up)
             * [1.1.1.2. Sign In](#1112-sign-in)
-            * [1.1.1.3 Profile](#1113-profile)
+            * [1.1.1.3. Profile](#1113-profile)
          * [1.1.2. User Interactions](#112-user-interactions)
             * [1.1.2.1. Communication](#1121-communication)
             * [1.1.2.2. Sharing](#1122-sharing)
@@ -70,7 +70,7 @@
   * **1.1.1.2.1.** Users shall be able to sign in by their e-mail and password combination.
   * **1.1.1.2.2.** Users should be able to sign in via their Google account.
   
-#### 1.1.1.3 Profile
+#### 1.1.1.3. Profile
   * **1.1.1.3.1.** Users shall be able to have either a public profile or a private profile.
   * **1.1.1.3.2.** Users shall follow the other user with the private profile in order to see the contents in a private user profile. 
   * **1.1.1.3.3.** Users prediction success rate for a specific trading equipment should be visible on their profile page.
