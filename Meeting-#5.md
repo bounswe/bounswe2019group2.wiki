@@ -50,4 +50,4 @@ Item | Notes |
 | | 7- Review Mockups | | March 17, 10:00 AM |
 | | 8- Updating Use Case Diagrams | | March 17, 10:00 AM |
 | | 9- Sequence Diagrams | | March 17, 10:00 AM |
-| | 10- Meeting Notes | | March 17, 10:00 AM |
+| | 10- Meeting Notes | Mert | March 17, 10:00 AM |
