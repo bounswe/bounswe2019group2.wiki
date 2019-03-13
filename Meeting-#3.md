@@ -46,13 +46,13 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark: | 1- Homepage, group photo | Dilruba | March 3|
-| | 2- Communication Plan | Murat Can | March 3 |
-| | 3- Requirements update | Buse, Çağrı, Fatih  | March 3 |
+|:heavy_check_mark: | 2- Communication Plan | Murat Can | March 3 |
+| :heavy_check_mark:| 3- Requirements update | Buse, Çağrı, Fatih  | March 3 |
 | :heavy_check_mark: | 4- Updating user types page | Buse | March 3 |
-| | 5- Lecture and PS notes | Everyone | Indefinitely |
-| | 6- Scenario 1 | Yunus, Yunus Emre, Murat Can | March 3 |
-| | 7- Scenario 2 | Buse, Mert, Adil  | March 3 |
-| | 8- Scenario 3 | Fatih, Özgür  | March 3 |
+| :heavy_check_mark:| 5- Lecture and PS notes | Everyone | Indefinitely |
+| :heavy_check_mark:| 6- Scenario 1 | Yunus, Yunus Emre, Murat Can | March 3 |
+|:heavy_check_mark: | 7- Scenario 2 | Buse, Mert, Adil  | March 3 |
+| :heavy_check_mark:| 8- Scenario 3 | Fatih, Özgür  | March 3 |
 |:heavy_check_mark: | 9- Scenario Design | Furkan  | March 1 |
-| | 10- Persona | Çağrı | March 3 |
+| :heavy_check_mark:| 10- Persona | Çağrı | March 3 |
 | :heavy_check_mark:| 11- Meeting notes | Mert  | March 3 |
