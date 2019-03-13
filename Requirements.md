@@ -36,24 +36,24 @@
 
 # Glossary
 
-* **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example comment or tag on a single web page or image.<br>
-* **Article:** A piece of writing of users of traders platform about trading that other users can read and share.<br>
-* **Basic User:** A person who has signed in and has access to basic application functionalities like creating a portfolio and keeping track of their profit/loss, following other users, portfolios and trading equipment, sharing, commenting and rating articles.<br>
-* **Event:** An economic event that has a specific significance level(one star, two stars, three stars).<br>
-* **Follow:** A user gets updates of other users posts or events when they follow the user/event.<br>
-* **Guest:** A person who has not signed in and has limited access to application functionalities. Guests can only view the price of trading equipment and profiles of other users, read posts and events.<br>
-* **HTTP:** (HyperText Transfer Protocol) The underlying protocol used by the World Wide Web that defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands.<br>
-* **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit.<br>
-* **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.<b>
-* **Password:** A string of characters that allows access to the system.<b>
-* **Portfolio:** A collection of trading equipments that the user chooses.<br>
-* **Semantic search:** A data searching technique which aims to determine the intent and contextual meaning of the words a person is using for search.<br>
-* **Sign up:** Registering to the system providing the necessary information.<br>
-* **SQL injection:** A code injection technique, used to attack data-driven applications, in which nefarious SQL statements are inserted into an entry field for execution.<br>
-* **Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies.<br>
-* **Trading User:** A person who has signed in and has access to all application functionalities.<br>
-* **Username:** A unique string of identification used by a registered user.<br>
-* **Web Annotation Data Model:** A specification that describes a structured model and format to enable annotations to be shared and reused across different hardware and software platforms.<br>
+* **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example comment or tag on a single web page or image. 
+* **Article:** A piece of writing of users of traders platform about trading that other users can read and share. 
+* **Basic User:** A person who has signed in and has access to basic application functionalities like creating a portfolio and keeping track of their profit/loss, following other users, portfolios and trading equipment, sharing, commenting and rating articles. 
+* **Event:** An economic event that has a specific significance level(one star, two stars, three stars). 
+* **Follow:** A user gets updates of other users posts or events when they follow the user/event. 
+* **Guest:** A person who has not signed in and has limited access to application functionalities. Guests can only view the price of trading equipment and profiles of other users, read posts and events. 
+* **HTTP:** (HyperText Transfer Protocol) The underlying protocol used by the World Wide Web that defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands. 
+* **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit. 
+* **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.
+* **Password:** A string of characters that allows access to the system. 
+* **Portfolio:** A collection of trading equipments that the user chooses. 
+* **Semantic search:** A data searching technique which aims to determine the intent and contextual meaning of the words a person is using for search. 
+* **Sign up:** Registering to the system providing the necessary information. 
+* **SQL injection:** A code injection technique, used to attack data-driven applications, in which nefarious SQL statements are inserted into an entry field for execution. 
+* **Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies. 
+* **Trading User:** A person who has signed in and has access to all application functionalities. 
+* **Username:** A unique string of identification used by a registered user. 
+* **Web Annotation Data Model:** A specification that describes a structured model and format to enable annotations to be shared and reused across different hardware and software platforms. 
 
 # 1. Functional Requirements
 
