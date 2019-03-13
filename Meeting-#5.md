@@ -14,7 +14,6 @@ People who attended:
 - Muhammet Furkan Gök
 - Murat Can Bayraktar 
 - Rukiye Dilruba Köse
-- Özgür Solak
 - Yunus Emre İnci
 - Yunus Kardaş
 
@@ -34,19 +33,21 @@ Item | Description
 ## Discussion Items
 Item | Notes |
 ----- | ---- |
-**1- item** | •subject.|
-**2- item** | •subject.|
-**3- item** | •subject.|
-**4- item** | •subject.|
-**5- item** | •subject.|
+**1- Assignment Feedback** | • User scenarios should be updated in persona page. <br> • Preconditions and requirements should be added to persona page. <br> • Should reorder personas according to mockups. <br> • Should update currency levels in Scenario 1 and events in scenarios.|
+**2- Use Case Diagrams** | • Suggestions were made about the make investments entity. Diagram will be updated accordingly. <br> • Cash-in should be added. <br> • Funds/Wallet should be added. <br> • Alarm should be added.|
+**3- Class Diagrams** | •Diagram was discussed and explained to the group.|
+**4- Sequence Diagrams** | •Key Use Cases: Sign Up, Sign In, Post Comment to Article, Make Investment, Search Equipment, Create Portfolio, Post Article, Track Event, Predict Equipment, Buy/Sell Order. <br> •Suggestion for make investment: Check if e-mail is validated.|
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- job | | March 17, 10:00 AM |
-| | 2- job | | March 17, 10:00 AM |
-| | 3- job | | March 17, 10:00 AM |
-| | 4- job | | March 17, 10:00 AM |
-| | 5- job | | March 17, 10:00 AM |
-| | 6- job | | March 17, 10:00 AM |
-| | 7- job | | March 17, 10:00 AM |
+| | 1- Updating User Scenarios in Persona Page | | March 17, 10:00 AM |
+| | 2- Updating Acceptance Criteria in Persona Page | | March 17, 10:00 AM |
+| | 3- Reorder Mockups | | March 17, 10:00 AM |
+| | 4- Update Scenario 1 Currency Levels | | March 17, 10:00 AM |
+| | 5- Update Events in Mockups | | March 17, 10:00 AM |
+| | 6- Update Class Diagrams | | March 17, 10:00 AM |
+| | 7- Review Mockups | | March 17, 10:00 AM |
+| | 8- Updating Use Case Diagrams | | March 17, 10:00 AM |
+| | 9- Sequence Diagrams | | March 17, 10:00 AM |
+| | 10- Meeting Notes | | March 17, 10:00 AM |
