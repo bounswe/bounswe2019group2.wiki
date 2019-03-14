@@ -16,17 +16,17 @@
 
 
 
-## Scenario 2
+## Scenario 2: Looking at profiles of other users
 ***
 
-### One can also reach the prototype using: [the figma prototype link.](https://www.figma.com/proto/jWlvA6vV7lpzn065OJR5hX/CMPE352-G2-Scenario-2?node-id=40%3A129&scaling=min-zoom) 
-**1- Homepage**<br>
+### One can also reach the prototype using: [the figma prototype link.](https://www.figma.com/file/TJw7qlvs6ZwHgghYWVwdso/CMPE352-G2-(Copy)-(Copy)?node-id=40%3A129) 
+**1- Özge opens the homepage of TrAiders as usual after her favorite TV show ends. She clicks the Sign In button since she wants to stalk the great users she is following and see if they posted any articles.**<br>
 ![1](https://user-images.githubusercontent.com/32413631/54383035-3f2beb80-46a2-11e9-8c49-09e30bd29b06.png)
-<br>**2- Sign In Screen shows up.**<br>
+<br>**2- Sign In Screen shows up, Özge signs in with Google because she doesn't want to enter her email and password manually. She thinks this site is great because it provides such an easy sign in option.**<br>
 ![2](https://user-images.githubusercontent.com/32413631/54383036-3f2beb80-46a2-11e9-9258-e4e31d5c109a.png)
-<br>**3- Gozde chooses to log in using her Google account.**<br>
+<br>**3- Özge's email is filled automatically by her browser, she simply clicks the next button and she gets logged in.**<br>
 ![3](https://user-images.githubusercontent.com/32413631/54383037-3f2beb80-46a2-11e9-9c28-ac2b3d1cfcda.png)
-<br>**4- Gozde is redirected to homepage, where she lands on the event stream.**<br>
+<br>**4- Özge is redirected to homepage, where she lands on the event stream. **<br>
 ![4](https://user-images.githubusercontent.com/32413631/54383038-3fc48200-46a2-11e9-8530-ccb488878fdd.png)
 <br>**5- She clicks on the articles, where she wants to read about her favourite commodities.**<br>
 ![5](https://user-images.githubusercontent.com/32413631/54383039-3fc48200-46a2-11e9-822c-8e249d71e5b9.png)
