@@ -18,23 +18,46 @@
 * She can read comments of other users.
 * She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
 
-## 2) GÖZDE AÇIKGÖZ (BASIC)
+## 2) GÖZDE AÇIKGÖZ (BASIC USER)
 
 [![image](https://i.ibb.co/0KvVbBB/gozde.jpg)](https://i.ibb.co/0KvVbBB/gozde.jpg)
 
 **Persona**
 
-* Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her dream is going to Hawaii with her husband.
+* 26 years old
+* Lives in İstanbul
+* Housewife
+* Social media addict
+* Stalker
+* Was gifted a lot of money in her wedding so she wants to make investments
+* Wants to make enough money to go to Hawaii with his husband and post 50 selfies everyday on social media
 
 **Story**
 
-* Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. She needs a website that lets her stalk articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
+* Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. Her dream is going to Hawaii with her husband with that profit and make everyone jelaous by posting endless pictures on social media. She needs a website for finance which will give her the joy she gets from social media. A site which lets her stalk other users articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
+
+**Preconditions**
+
+1. She signed up with Google before.
+2. She is following some users.
+3. Marshall Hiepler's profile is public.
+4. Marshall Hiepler has a portfolio called Techno Stocks.
 
 **Acceptance Criteria**
 
-* She can read recent and trending articles to see the current trend in dollars and gold.
-* She can visit other members' profiles, follow them, watch their portfolios.
-* She can see other members' posts and prediction success rates in their profile.
+1. 
+2. 
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
 
 
 ## 3) EMRE TUR (GUEST)
