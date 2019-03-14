@@ -19,7 +19,10 @@
 ## Scenario 2: Looking at profiles of other users
 ***
 
-### One can also reach the prototype using: [the figma prototype link.](https://www.figma.com/file/TJw7qlvs6ZwHgghYWVwdso/CMPE352-G2-(Copy)-(Copy)?node-id=40%3A129) 
+* **User:** Özge Bozkurt <br>
+* **Platform:** Web <br>
+* **User Type:** Basic User <br>
+
 **1- Özge opens the homepage of TrAiders as usual after her favorite TV show ends. She clicks the Sign In button since she wants to stalk the great users she is following and see if they posted any articles.**<br>
 ![1](https://user-images.githubusercontent.com/32413631/54383035-3f2beb80-46a2-11e9-8c49-09e30bd29b06.png)
 <br>**2- Sign In Screen shows up, Özge signs in with Google because she doesn't want to enter her email and password manually. She thinks this site is great because it provides such an easy sign in option.**<br>
