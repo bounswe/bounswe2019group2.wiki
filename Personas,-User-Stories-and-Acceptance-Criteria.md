@@ -18,7 +18,7 @@
 * She can read comments of other users.
 * She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
 
-## 2) GÖZDE AÇIKGÖZ (BASIC USER)
+## 2) ÖZGE BOZKURT (BASIC USER)
 
 [![image](https://i.ibb.co/0KvVbBB/gozde.jpg)](https://i.ibb.co/0KvVbBB/gozde.jpg)
 
@@ -34,7 +34,7 @@
 
 **Story**
 
-* Gözde Açıkgöz is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. Her dream is going to Hawaii with her husband with that profit and make everyone jelaous by posting endless pictures on social media. She needs a website for finance which will give her the joy she gets from social media. A site which lets her stalk other users articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
+* Özge Bozkurt is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. Her dream is going to Hawaii with her husband with that profit and make everyone jelaous by posting endless pictures on social media. She needs a website for finance which will give her the joy she gets from social media. A site which lets her stalk other users articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
 
 **Preconditions**
 
