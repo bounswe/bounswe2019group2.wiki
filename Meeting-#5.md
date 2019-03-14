@@ -36,7 +36,7 @@ Item | Notes |
 **1- Assignment Feedback** | • User scenarios should be updated in persona page. <br> • Preconditions and requirements should be added to persona page. <br> • Should reorder personas according to mockups. <br> • Should update currency levels in Scenario 1 and events in scenarios.|
 **2- Use Case Diagrams** | • Suggestions were made about the make investments entity. Diagram will be updated accordingly. <br> • Cash-in should be added. <br> • Funds/Wallet should be added. <br> • Alarm should be added.|
 **3- Class Diagrams** | •Diagram was discussed and explained to the group.|
-**4- Sequence Diagrams** | •Key Use Cases: Sign Up, Sign In, Post Comment to Article, Make Investment, Search Equipment, Create Portfolio, Post Article, Track Event, Predict Equipment, Buy/Sell Order. <br> •Suggestion for make investment: Check if e-mail is validated.|
+**4- Sequence Diagrams** | •Key Use Cases: Sign Up, Sign In, Post Comment to Article, Make Investment, Search Equipment, Create Portfolio, Post Article, Track Event, Predict Equipment, Buy/Sell Order, Follow a User. <br> •Suggestion for make investment: Check if e-mail is validated.|
 **5- Requirements Page** | •Yunus Emre wants a revolution for the requirements page 🤣 .|
 
 
