@@ -41,7 +41,6 @@
 <br>**10- She likes the portfolio of Marshall, she thinks oil is not safe to invest in anymore and since she loves social media platforms this Tech Stocks portfolio is perfect for her. She believes Facebook will rule the world one day. She decides to follow the portfolio, she clicks the follow button.**<br>
 ![10](https://user-images.githubusercontent.com/32413631/54383045-40f5af00-46a2-11e9-89dc-32a61cc9877f.png)
 <br>**11- She closes the portfolio.**<br>
-After the stalk, she thinks he is the one worthy of stalking regularly. So she follows him by clicking on the follow button.
 ![11](https://user-images.githubusercontent.com/32413631/54383046-40f5af00-46a2-11e9-95ac-1deb9755fc89.png)
 <br>**12- She follows Marshall, from now on she will stalk him regularly on her homepage.**<br>
 ![12](https://user-images.githubusercontent.com/32413631/54383048-418e4580-46a2-11e9-9d09-97aa0df14239.png)
