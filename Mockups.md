@@ -26,22 +26,24 @@
 ![2](https://user-images.githubusercontent.com/32413631/54383036-3f2beb80-46a2-11e9-9258-e4e31d5c109a.png)
 <br>**3- Özge's email is filled automatically by her browser, she simply clicks the next button and she gets logged in.**<br>
 ![3](https://user-images.githubusercontent.com/32413631/54383037-3f2beb80-46a2-11e9-9c28-ac2b3d1cfcda.png)
-<br>**4- Özge is redirected to homepage, where she lands on the event stream. **<br>
+<br>**4- Özge is redirected to homepage, where she lands on the event stream. She casually looks at the events that took place today. She sees nothing extraordinary happened, so she clicks the articles to see if any of the great users she follows posted anything interesting.**<br>
 ![4](https://user-images.githubusercontent.com/32413631/54383038-3fc48200-46a2-11e9-8530-ccb488878fdd.png)
-<br>**5- She clicks on the articles, where she wants to read about her favourite commodities.**<br>
+<br>**5- She clicks on the article about Trump. She invested in oil so she got concerned of the latest news.**<br>
 ![5](https://user-images.githubusercontent.com/32413631/54383039-3fc48200-46a2-11e9-822c-8e249d71e5b9.png)
-<br>**6- She clicks on the news about Trump.**<br>
+<br>**6- She reads the article and thinks her investments are at risk.**<br>
 ![6](https://user-images.githubusercontent.com/32413631/54383040-3fc48200-46a2-11e9-8183-f81a8b8d4a12.png)
-<br>**7- She really likes it, so she shows appreciation using the like button 😃.**<br>
+<br>**7- She gets furious at Trump and she wants to share her anger by commenting. She then clicks the post button.**<br>
 ![7](https://user-images.githubusercontent.com/32413631/54383041-3fc48200-46a2-11e9-8e23-c83c91055a9e.png)
-<br>**8- But she is also pissed off, since she thinks Trump's statements will decrease the value of dollars.**<br>
+<br>**8- She sees the comment of Marshall Hiepler, it seems like a clever comment. She thinks she should check his page to see if he is worthy of stalking.**<br>
 ![8](https://user-images.githubusercontent.com/32413631/54383043-405d1880-46a2-11e9-967c-b1588bbb9b1b.png)
-<br>**9- She visits Marshall's page, since she saw his comments below the Trump news. She reads some of his comments and admires his prediction success rate.**<br>
+<br>**9- She looks at Marshall's prediction success rate in USD/TL and becomes amazed. His articles look really clever. She sees that he shared his portfolio recently, so she clicks on the portfolio.**<br>
 ![9](https://user-images.githubusercontent.com/32413631/54383044-40f5af00-46a2-11e9-854d-01e1eabeb621.png)
-<br>**10- Since she admired him, she checks one of his portfolios which he recently shared.**<br>
+<br>**10- She likes the portfolio of Marshall, she thinks oil is not safe to invest in anymore and since she loves social media platforms this Tech Stocks portfolio is perfect for her. She believes Facebook will rule the world one day. She decides to follow the portfolio, she clicks the follow button.**<br>
 ![10](https://user-images.githubusercontent.com/32413631/54383045-40f5af00-46a2-11e9-89dc-32a61cc9877f.png)
-<br>**11- After the stalk, she thinks he is the one worthy of stalking regularly. So she follows him by clicking on the follow button.**<br>
+<br>**11- She closes the portfolio.**<br>
+After the stalk, she thinks he is the one worthy of stalking regularly. So she follows him by clicking on the follow button.
 ![11](https://user-images.githubusercontent.com/32413631/54383046-40f5af00-46a2-11e9-95ac-1deb9755fc89.png)
+<br>**12- She follows Marshall, from now on she will stalk him regularly on her homepage.**<br>
 ![12](https://user-images.githubusercontent.com/32413631/54383048-418e4580-46a2-11e9-9d09-97aa0df14239.png)
 ![13](https://user-images.githubusercontent.com/32413631/54383049-418e4580-46a2-11e9-8a29-49c626ec28df.png)
 
