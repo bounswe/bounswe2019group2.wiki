@@ -1,6 +1,9 @@
 ## Scenario 1
 ***
- 
+* **User:** Emre Tur <br>
+* **Platform:** Web <br>
+* **User Type:** Guest <br>
+
 **1- Emre lands on the homepage.**<br>
 ![Screen Shot 2019-03-11 at 11 04 48](https://user-images.githubusercontent.com/32342117/54108858-17146200-43ee-11e9-9e8b-190fe0287b20.png)
 <br>
