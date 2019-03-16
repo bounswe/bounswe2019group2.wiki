@@ -70,10 +70,11 @@
 
 **Story**
 
-* He believes that investments are easy way to make profits. He is eager to enter the market however due to his loans he cannot do that. So he just try to learn more details about economy and follow daily economic events and he want to do that with his cellphone because he has limited time when he is at hospital.
+* He believes that investments are easy way to make profits. He is eager to enter the market however due to his loans he cannot do that. So he just try to learn more details about economy and follow daily economic events and he want to do that with a hospital computer because he has so much time when he is at watch in hospital.
 
 **Acceptance Criteria**
 
 * He can see daily news about economy and major economic events.
+* He can search and filter news with keywords.
 * He can see user comments about articles.
 * He can see price of trading equipments.
