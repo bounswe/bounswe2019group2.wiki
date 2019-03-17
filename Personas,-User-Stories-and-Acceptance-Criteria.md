@@ -1,23 +1,21 @@
-## 1) MUAZZEZ ÇOLAK (TRADER)
+## 1) EMRE TUR (GUEST)
 
-[![image](https://i.ibb.co/8Xtq3S6/muazzez.jpg)](https://i.ibb.co/8Xtq3S6/muazzez.jpg)
+[![image](https://i.ibb.co/dKS2v96/emre.jpg)](https://i.ibb.co/dKS2v96/emre.jpg)
 
 **Persona**
 
-* Muazzez Çolak is newly-retired from her job as a teacher. Her age is 58. She likes spending time with her grandkids. She is interested in stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately her retirement bonus is not enough to buy any house at Yalova.
+* Emre Tur is a 25 years old recently graduated emergency doctor who has large credit loans to both banks and government. He pays nearly his entire salary to these loans. Also when he is at work there will be nearly no free time due to the activity of emergency service.
 
 **Story**
 
-* She is not familiar with popular technology and generally avoid them. To make her dreams come true, she is searching a way that she can use her retirement bonus. She knows how to follow the market thanks to her amateur interest in finance. One of her grandsons show her to our project. Eventhough she don't like the computers or mobile phones she accept to try it to not make his grandson upset.
+* He believes that investments are an easy way to make profits. He is eager to enter the market however due to his loans he cannot do that. So he just tries to learn more details about the economy and follow daily economic events and he wants to do that with a hospital computer because he has so much time when he is at a watch in hospital.
 
 **Acceptance Criteria**
 
-* She can understand the interface because it is so simple and clear.
-* She can make her profile private to feel more safe.
-* She can follow economic events and news to get more information.
-* She can read comments of other users.
-* She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
-
+* He can see daily news about the economy and major economic events.
+* He can search and filter news with keywords.
+* He can see user comments about articles.
+* He can see the price of trading equipment.
 ## 2) ÖZGE BOZKURT (BASIC USER)
 
 [![image](https://i.ibb.co/0KvVbBB/gozde.jpg)](https://i.ibb.co/0KvVbBB/gozde.jpg)
@@ -30,11 +28,11 @@
 * Social media addict
 * Stalker
 * Was gifted a lot of money in her wedding so she wants to make investments
-* Wants to make enough money to go to Hawaii with his husband and post 50 selfies everyday on social media
+* Wants to make enough money to go to Hawaii with his husband and post 50 selfies every day on social media
 
 **Story**
 
-* Özge Bozkurt is recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her husband's and her relatives gifted considerable amount of dolars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. Her dream is going to Hawaii with her husband with that profit and make everyone jelaous by posting endless pictures on social media. She needs a website for finance which will give her the joy she gets from social media. A site which lets her stalk other users articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
+* Özge Bozkurt is a recently married woman who is 26 years old. She lives in İstanbul. She likes spending time with her PC and she is a social media addict. Her husband's and her relatives gifted a considerable amount of dollars and gold during the wedding ceremony as tradition. She is planning to maximize her profits with these commodities. Her dream is going to Hawaii with her husband with that profit and make everyone jealous by posting endless pictures on social media. She needs a website for finance which will give her the joy she gets from social media. A site which lets her stalk other users articles and experienced investors to enhance her portfolio. She does stalking by means of reading the comments of individuals, visiting their profile, watching their portfolios, reading their posts and success rates. She also likes to interact with people using comments sections of events and articles.
 
 **Preconditions**
 
@@ -58,23 +56,22 @@
 11.
 12.
 
+## 3) MUAZZEZ ÇOLAK (TRADER)
 
-
-## 3) EMRE TUR (GUEST)
-
-[![image](https://i.ibb.co/dKS2v96/emre.jpg)](https://i.ibb.co/dKS2v96/emre.jpg)
+[![image](https://i.ibb.co/8Xtq3S6/muazzez.jpg)](https://i.ibb.co/8Xtq3S6/muazzez.jpg)
 
 **Persona**
 
-* Emre Tur is a 25 years old recently graduated emergency doctor who has large credit loans to both banks and goverment. He pay nearly his entire salary to these loans. Also when he is at work there will be nearly no free time due to activity of emergency service.
+* Muazzez Çolak is newly-retired from her job as a teacher. Her age is 58. She likes spending time with her grandkids. She is interested in the stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately, her retirement bonus is not enough to buy any house at Yalova.
 
 **Story**
 
-* He believes that investments are easy way to make profits. He is eager to enter the market however due to his loans he cannot do that. So he just try to learn more details about economy and follow daily economic events and he want to do that with a hospital computer because he has so much time when he is at watch in hospital.
+* She is not familiar with popular technology and generally avoids them. To make her dreams come true, she is searching for a way that she can use her retirement bonus. She knows how to follow the market thanks to her amateur interest in finance. One of her grandsons shows her to our project. Even though she doesn't like computers or mobile phones she accepts to try it to not make his grandson upset.
 
 **Acceptance Criteria**
 
-* He can see daily news about economy and major economic events.
-* He can search and filter news with keywords.
-* He can see user comments about articles.
-* He can see price of trading equipments.
+* She can understand the interface because it is so simple and clear.
+* She can make her profile private to feel safer.
+* She can follow economic events and news to get more information.
+* She can read comments of other users.
+* She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
