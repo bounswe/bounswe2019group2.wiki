@@ -62,11 +62,11 @@
 
 **Persona**
 
-* Muazzez Çolak is newly-retired from her job as a teacher. Her age is 58. She likes spending time with her grandkids. She is interested in the stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately, her retirement bonus is not enough to buy any house at Yalova.
+* Muazzez Çolak is newly-retired from her job as a history teacher. Her age is 58. She likes spending time with her grandkids. She is interested in the stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately, her retirement bonus is not enough to buy any house at Yalova. To make her dreams come true, she has been searching for a way that she can use her retirement bonus. She knows how to follow the market thanks to her amateur interest in finance.
 
 **Story**
 
-* She is not familiar with popular technology and generally avoids them. To make her dreams come true, she is searching for a way that she can use her retirement bonus. She knows how to follow the market thanks to her amateur interest in finance. One of her grandsons shows her to our project. Even though she doesn't like computers or mobile phones she accepts to try it to not make his grandson upset.
+* She is not familiar with popular technology and generally avoids them. She prefers to do things in an old-fashioned way. Although her feelings on technology, one of her grandsons gifted her a smartphone for her birthday. Even though she doesn't like computers or mobile phones she was happy for her present and she decided to give it a try an not make his grandson upset. For a while, she has been seeing our advertisement which introduces our user-friendly mobile application on billboards. An idea has occurred to her which is with her new present and with our new mobile application, she could have started to make an investment.
 
 **Acceptance Criteria**
 
