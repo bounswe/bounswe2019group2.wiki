@@ -15,6 +15,7 @@ Group 2
 * [[Personas, User Stories and Acceptance Criteria]]
 * [[Mockups]]
 * [[Use Case Diagrams]]
+* [[Sequence Diagrams]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
