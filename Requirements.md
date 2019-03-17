@@ -1,165 +1,132 @@
 # Table of Contents
-   * [Glossary](#glossary)
+ * [Glossary](#glossary)
    * [1. Functional Requirements](#1-functional-requirements)
       * [1.1. User Requirements](#11-user-requirements)
-         * [1.1.1. User Basics](#111-user-basics)
-            * [1.1.1.1. Sign Up](#1111-sign-up)
-            * [1.1.1.2. Sign In](#1112-sign-in)
-            * [1.1.1.3. Profile](#1113-profile)
-         * [1.1.2. User Interactions](#112-user-interactions)
-            * [1.1.2.1. Communication](#1121-communication)
-            * [1.1.2.2. Sharing](#1122-sharing)
-         * [1.1.3. Trade Related Properties](#113-trade-related-properties)
-            * [1.1.3.1. Tools Available To Guests](#1131-tools-available-to-guests)
-            * [1.1.3.2. Tools Available To Users](#1132-tools-available-to-users)
-            * [1.1.3.3. Tools Specificly Available To Trader Users](#1133-tools-specificly-available-to-trader-users)
-         * [1.1.4. Trading Equipments](#114-trading-equipments)
-            * [1.1.4.1. Examples](#1141-examples)
-            * [1.1.4.2. Functions](#1142-functions)
-         * [1.1.5. Searching](#115-searching)
-            * [1.1.5.1. User Searching](#1151-user-searching)
-            * [1.1.5.2. Trading Equipment Searching](#1152-trading-equipment-searching)
-            * [1.1.5.3. Event Searching](#1153-event-searching)
-         * [1.1.6. Recommendation](#116-recommendation)
-            * [1.1.6.1. Event Recommendation](#1161-event-recommendation)
-            * [1.1.6.2. User And Trading Equipment Recommendation](#1162-user-and-trading-equipment-recommendation)
+         * [1.1.1. Sign Up](#111-sign-up)
+         * [1.1.2. Sign In](#112-sign-in)
+         * [1.1.3. Profile](#113-profile)
+         * [1.1.4. Social Interactions and Communication](#114-social-interactions-and-communication)
+         * [1.1.5. Economic Events](#115-economic-events)
+         * [1.1.6. Portfolios](#116-portfolios)
+         * [1.1.7. Trading Equipment and Parities](#117-trading-equipment-and-parities)
+         * [1.1.8. Investments](#118-investments)
+         * [1.1.9. Profit/Loss](#119-profitloss)
+         * [1.1.10. Search](#1110-search)
+         * [1.1.11. Recommendations](#1111-recommendations)
+         * [1.1.12. Admin Panel](#1112-admin-panel)
       * [1.2. System Requirements](#12-system-requirements)
          * [1.2.1. Interactions](#121-interactions)
          * [1.2.2. Recommendation](#122-recommendation)
          * [1.2.3. Searching](#123-searching)
+         * [1.2.4. Trading Equipments and Parities](#124-trading-equipments-and-parities)
    * [2. Non-Functional Requirements](#2-non-functional-requirements)
       * [2.1. Security](#21-security)
       * [2.2. Performance](#22-performance)
       * [2.3. Availability and Accessibility](#23-availability-and-accessibility)
       * [2.4. Annotations](#24-annotations)
 
-
 # Glossary
+Note: Aliases for terms are given in parentheses.
 
-* **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example comment or tag on a single web page or image. 
-* **Article:** A piece of writing of users of traders platform about trading that other users can read and share. 
-* **Basic User:** A person who has signed in and has access to basic application functionalities like creating a portfolio and keeping track of their profit/loss, following other users, portfolios and trading equipment, sharing, commenting and rating articles. 
-* **Event:** An economic event that has a specific significance level(one star, two stars, three stars). 
-* **Follow:** A user gets updates of other users posts or events when they follow the user/event. 
-* **Guest:** A person who has not signed in and has limited access to application functionalities. Guests can only view the price of trading equipment and profiles of other users, read posts and events. 
-* **HTTP:** (HyperText Transfer Protocol) The underlying protocol used by the World Wide Web that defines how messages are formatted and transmitted, and what actions Web servers and browsers should take in response to various commands. 
-* **Investment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds, and cryptocurrencies that the users buy in order to make a profit. 
-* **Moving average:** A succession of averages derived from successive segments (typically of a constant size and overlapping) of a series of values.
-* **Password:** A string of characters that allows access to the system. 
-* **Portfolio:** A collection of trading equipments that the user chooses. 
-* **Semantic search:** A data searching technique which aims to determine the intent and contextual meaning of the words a person is using for search. 
-* **Sign up:** Registering to the system providing the necessary information. 
-* **SQL injection:** A code injection technique, used to attack data-driven applications, in which nefarious SQL statements are inserted into an entry field for execution. 
-* **Trading equipment:** Indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies. 
-* **Trading User:** A person who has signed in and has access to all application functionalities. 
-* **Username:** A unique string of identification used by a registered user. 
-* **Web Annotation Data Model:** A specification that describes a structured model and format to enable annotations to be shared and reused across different hardware and software platforms. 
+* **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example a comment or a tag on a single web page or image. 
+* **Article:** A piece of writing of users about trading and investment. Articles have a title and meant to be somewhat longer although the system does not put any restrictions on length.
+* **Asset:** Assets describe investments of trading users which are physically held in the platform. 
+* **Basic User:** A basic is a user who can use all the functionality of the system other than doing real investments.
+* **Comment:** Comments can be written below articles or trading equipments by users to share their ideas.
+* **Economic Event (Event):** Economic events are important incidents that may effect the economy, such as publication of an economical statistic or figure, a speech of an economic leader, a government's bond auction etc. An event's importance level designated with an integer from 1 to 3. 
+* **Guest:** A user who is using the platform but has not signed up yet. 
+* **Investment:** Two types of investments exists in the platform. One is the type of investments that are manually entered by users, and other is the assets that are physically held in the platform. 
+* **Parity:** A pair of trading equipments. Parities describe a valid conversion from one equipment type to another.
+* **Password:** A string of characters that allows access to the system. Passwords are at least 8 characters long, can include letters, digits and special characters.
+* **Portfolio:** A collection of parities the user selects to follow them together.
+* **Sign up:** Registering to the system by providing the necessary information. 
+* **Trading equipment (Equipment):** Any valuable in which users can invest, such as: indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies. A trading equipment does not have a price by itself, price of equipments are only existent within a parity.
+* **Trading User (Trader):**  In addition to basic users, trading users are able to buy and sell trading equipment on the platform.
+
+
 
 # 1. Functional Requirements
 
 ## 1.1. User Requirements
 
-### 1.1.1. User Basics
+Before getting into user requirements it is necessary to define different user types of the system. The system has 4 types of users: **Guest**, **Basic User**, **Trading User (Trader)** and **Admin**. The roles of these user types are briefly explained in the [glossary](#glossary) and will be defined explicitly throughout the following requirements.
 
-#### 1.1.1.1. Sign Up
-  * **1.1.1.1.1.** Users shall be able to sign up by providing an appropriate password (at least 8 characters long, can include letters, digits and special characters) , an e-mail address, a name, and a surname and specifying their location through specifying on Google Maps. Trader users have to provide IBAN additionally.
+In this section, the word "user" will refer to any user of types **Basic User**, **Trader** or **Admin**. The words "guest", "trader" or "admin" will be used when a requirement is specific to only one type of user.
 
-  * **1.1.1.1.2.** Users should be able to sign up via their Google account. 
+The reader is highly encouraged to read the [glossary](#glossary) before reading the requirements as the meanings of terms used in this document might differ from the common knowledge. The reader may also visit [[User Types]] to see a summary of "who can do what".
 
-#### 1.1.1.2. Sign In
-  * **1.1.1.2.1.** Users shall be able to sign in by their e-mail and password combination.
-  * **1.1.1.2.2.** Users should be able to sign in via their Google account.
-  
-#### 1.1.1.3. Profile
-  * **1.1.1.3.1.** Users shall be able to have either a public profile or a private profile.
-  * **1.1.1.3.2.** Users shall follow the other user with the private profile in order to see the contents in a private user profile. 
-  * **1.1.1.3.3.** Users prediction success rate for a specific trading equipment should be visible on their profile page.
+### 1.1.1. Sign Up
+  * **1.1.1.1.** Guests shall be able to sign up by providing their e-mail address, name, surname, location and choosing a [password](#glossary). If the guests wants to register as a trading user, they shall also provide [IBAN](https://en.wikipedia.org/wiki/International_Bank_Account_Number) of their bank account. Location information shall be given using Google Maps. 
 
+  * **1.1.1.2.** Guests should be able to sign up with their Google account. 
 
-### 1.1.2. User Interactions
+### 1.1.2. Sign In
+  * **1.1.2.1.** Users shall be able to sign in with their e-mail and password.
+  * **1.1.2.2.** Users should be able to sign in with their Google account.
 
-#### 1.1.2.1. Communication
-  * **1.1.2.1.1.** Users shall be able to follow each other.
-  * **1.1.2.1.2.** Users shall be able to follow economic events. A user who is following an event should be notified after the event happened.
+### 1.1.3. Profile
+  * **1.1.3.1.** Each user shall have a profile page.
+  * **1.1.3.2.** Users' prediction success rate for each parity shall be visible on their profile page. There should be a lower limit to the number of predictions for the success rate to be visible on the profile page.
+  * **1.1.3.3.** Users' public portfolios shall be shown on their profile page.
+  * **1.1.3.4.** Users shall be able to set their profile to be public or private.
+  * **1.1.3.5.** Public profiles shall be visible to all users and guests. 
+  * **1.1.3.6.** If a user profile is private, then the content produced by that user shall only be visible to its followers.
+  * **1.1.3.7.** Prediction success rate shall be visible to all users and guests even if a user's profile is private.
 
-#### 1.1.2.2. Sharing
-  * **1.1.2.2.1.** Users shall be able to share their ideas as an article.
-  * **1.1.2.2.2.** Users shall be able to comment and rate ideas of other users
-  * **1.1.2.2.3.** Users shall be able to comment about trading equipment.
-  * **1.1.2.2.4.** Users shall be able to share their portfolio on their profile page.
+### 1.1.4. Social Interactions and Communication
+  * **1.1.4.1.** Users shall be able to follow each other. To follow a user who set his profile to be private, a follow request shall be sent first.
+  * **1.1.4.2.** Users shall be able to deny the following requests came from other users. 
+  * **1.1.4.3.** Users shall be able to share their ideas as an article.
+  * **1.1.4.4.** Users shall be able to write comments below the articles of other users.
+  * **1.1.4.5.** Users shall be able to rate articles of other users by clicking the "like" button.
+  * **1.1.4.6.** Users shall be able to write comments about trading equipment. 
 
-### 1.1.3. Trade Related Properties
+### 1.1.5. Economic Events
+  * **1.1.5.1.** Users and guests shall have an “Events” section. In this section, users and guests shall be able to view economic events as a table with columns: 'time', 'importance level', 'country base', 'actual', 'previous' and 'forecast'. [See example](https://www.investing.com/economic-calendar/).
+  * **1.1.5.2.** Users and guests should be able to filter economic events by their importance level and country base.
+  * **1.1.5.3.** Users and guests should be able to search for economic events.
+  * **1.1.5.4.** Users shall be able to follow economic events. A user who is following an event should be notified after the event happened.
 
-#### 1.1.3.1. Tools Available To Guests
-  * **1.1.3.1.1.** Guests shall be able to view the price of trading equipment and read user comments about trading equipment.
-  * **1.1.3.1.2.** Guests shall be able to view the events section.
-  * **1.1.3.1.3.** Guests shall be able to filter events.
- 
-#### 1.1.3.2. Tools Available To Users
-  * **1.1.3.2.1.** Users shall be able to follow trading equipment. 
-  * **1.1.3.2.2.** Users shall be able to set alerts for certain levels of trading equipment.
-  * **1.1.3.2.3.** Users shall be able to have at least one portfolio.
-  * **1.1.3.2.4.** Users shall be able to rename their portfolio and add any trading equipment they want to their portfolio.
-  * **1.1.3.2.5.** Users shall be able to follow each other's portfolios.
-  * **1.1.3.2.6.** Users shall be able to have an “Events” section. In this section, users can chase economic events with different significance levels.
-  * **1.1.3.2.7.** Users should be able to filter economic events by considering their significance level and country base.
-  * **1.1.3.2.8.** Users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by manually entering their investments.
-  * **1.1.3.2.9.** Users shall be able to make predictions about the trading equipment and shall be able to display the success rate of their predictions on their profile page.
-  * **1.1.3.2.10.** Users shall be able to deny the following requests coming from other users. 
-  * **1.1.3.2.11.** If a user profile is private, then the content produced by that user shall only be visible to its followers.
-  * **1.1.3.2.12.** Prediction success rate shall be visible to everyone even a user's profile is private. 
+### 1.1.6. Portfolios
+  * **1.1.6.1.** Users shall have one or more portfolios. Empty portfolios may exist.
+  * **1.1.6.2.** Users shall be able to rename their portfolios.
+  * **1.1.6.3.** Users shall be able to add or remove parities from their portfolios.
+  * **1.1.6.4.** Users shall be able to follow each other's portfolios. Followed portfolios shall be shown in user's portfolios section.
 
-#### 1.1.3.3. Tools Specificly Available To Trader Users
-  * **1.1.3.3.1.** Trader users shall have a profit/loss section. This section will be private to the user. They shall be able to see their profit/loss amount in terms of the currency they choose by both manually entering their investments and using the investments they made in the Traders Platform.
-  * **1.1.3.3.2.** Trader users shall have “My Investments” section. They shall be able to invest in any trading equipment, make a buy order for a specified rate, and set stop/loss limits.
-  * **1.1.3.3.3.** Trader users shall have to verify their email before making their first investment. 
+### 1.1.7. Trading Equipment and Parities
+  * **1.1.7.1.** Users and guests shall be able to view conversion ratio, previous close, percentage and amount change according to the previous close, day's range and moving averages for a parity.
+  * **1.1.7.2.** Users and guests shall be able to read user comments about trading equipment.
+  * **1.1.7.3.** Users shall be able to make predictions about the parities for the day. A prediction shall be either "will increase" or "will decrease". The result of the prediction is determined by comparing the last close and today's close of the ratio. 
+  * **1.1.7.4.** Users shall be able to set alerts for certain ratios of parities. Users shall be notified when the target ratio is met.
 
+### 1.1.8. Investments
+  * **1.1.8.1.** Users shall have a "My Investments" section which contains information about their assets that are physically held in the platform and also manual investments which they made outside of the platform. 
+  * **1.1.8.2.** Users shall be able to enter manual investments.
+  * **1.1.8.3.** Traders shall have to verify their e-mail address before making an investment.
+  * **1.1.8.4.** Traders shall be able to buy trading equipment by selling another equipment from their assets if a conversion exists between those equipments.  For example, a trader could sell Turkish liras (TRY) to buy United States dollars (USD) whereas he couldn't directly convert his golds to Apple stocks because such a conversion does not exist.
+  * **1.1.8.5.** Traders shall also have an option of paying with a credit card instead of selling their assets when making an investment.
+  * **1.1.8.6.** Traders shall be able to give buy orders for a desired ratio. When the current price goes below the desired ratio, the system shall make the buy automatically.
+  * **1.1.8.7.** Traders shall be able to give stop/loss orders by specifying a maximum loss. The system shall automatically reverse the investment when the amount of lost goes above the maximum loss.
 
-### 1.1.4. Trading Equipments
+### 1.1.9. Profit/Loss
+  * **1.1.9.1.** Users shall have a profit/loss section. They shall be able to see their profit/loss amount in the currency of their choice. Users' manual investments and assets shall be both accounted when calculating their profit/loss.
+  * **1.1.9.2.** Users and guests shall not be able to see the profit/loss of other users.
 
-#### 1.1.4.1. Examples
-  * **1.1.4.1.1.** Trade indices such as S&P 500, Dow 30, DAX...
-  * **1.1.4.1.2.** Stocks such as Apple, Alibaba, IBM...
-  * **1.1.4.1.3.** ETFs such as SPDR S&P 500, SPDR DJIA, iShares Russel 2000...
-  * **1.1.4.1.4.** Commodities such as Gold, Natural Gas, Silver...
-  * **1.1.4.1.5.**  The application should support chief monetary units in the world. Currencies such as Euro, American Dollar, Turkish Lira...
-  * **1.1.4.1.6.** Funds such as Pimko Total Return, Vanguard Total Stock Market Index Fund, American Funds Growth Fund of America...
-  * **1.1.4.1.7.** Bonds such as Euro Bund, UK Gild, Japan Government Bond...
-  * **1.1.4.1.8.** Cryptocurrencies such as Bitcoin, Ethereum, XRP...
+### 1.1.10. Search
+  * **1.1.10.1.** Users and guests shall be able to search for trading equipment, parities and other users. The search algorithm shall consider all information available in user profiles (such as portfolios) and shall retrieve semantically similar results to the query.
+  * **1.1.10.2.** Users and guests shall be able to filter users around a location when searching.
 
-#### 1.1.4.2. Functions
-  * **1.1.4.2.1.** Trading equipment shall have the previous close.
-  * **1.1.4.2.2.** Trading equipment shall have percentage change with the previous close.
-  * **1.1.4.2.3.** Trading equipment shall have amount change with the previous close.
-  * **1.1.4.2.4.** Trading equipment shall have day's range.
-  * **1.1.4.2.5.** Trading equipment shall have moving averages.
+### 1.1.11. Recommendations
+  * **1.1.11.1.** Users shall receive article and trading equipment recommendations based on their investments, users and events they follow.
 
-### 1.1.5. Searching
-
-#### 1.1.5.1. User Searching
-  * **1.1.5.1.1.** Users shall be able to search for other users.
-  * **1.1.5.1.2.** Users shall be able to search for similar users by providing semantic tags to utilize semantic search.
-  * **1.1.5.1.3.** Users should be able to search for other users in a specific location.
-
-#### 1.1.5.2. Trading Equipment Searching
-  * **1.1.5.2.1.** Users shall be able to search for trading equipment.
-  * **1.1.5.2.2.** Users shall be able to search similar trading equipment by providing semantic tags to utilize semantic search.
-
-#### 1.1.5.3. Event Searching
-  * **1.1.5.3.1.** Users shall be able to search for events.
- 
-### 1.1.6. Recommendation 
-
-#### 1.1.6.1. Event Recommendation
-  * **1.1.6.1.1.** Users shall be able to get recommendations based on their event history, user they follow and their activity interests.
-
-#### 1.1.6.2. User And Trading Equipment Recommendation
-  * **1.1.6.2.1.** Users shall be able to get article or trading equipment recommendations based on their histories (e.g., trading equipment or users they follow).
+### 1.1.12. Admin Panel
+   * **1.1.12.1.** Admins shall have an admin panel to administrate the platform.
+   * **1.1.12.2.** Admins shall be able to add new trading equipment and parities.
+   * **1.1.12.3.** Admins shall be able to ban or delete users. Banned users shall not be able to sign in.
+   * **1.1.12.4.** Admins shall be able to delete articles and comments.
+   * **1.1.12.5.** Admins shall be able to add or delete events.
 
 ## 1.2. System Requirements
-
-The application should contain an admin panel for developers to add new currencies into the system. 
-The application should support Turkish characters. The language of the app should be English. Any other language may be supported. 
 
 ### 1.2.1. Interactions
    * **1.2.1.1.** The system shall support sharing ideas as an article.
@@ -179,11 +146,23 @@ The application should support Turkish characters. The language of the app shoul
    * **1.2.3.3.** The system shall allow the semantic search which enables users to make a search by using user defined tags in order to make more specific search.
    * **1.2.3.4.** The system shall support location-based search.
 
+### 1.2.4. Trading Equipments and Parities
+The system shall support following equipments and possible conversions between them:
+  * **1.2.4.1.** Trade indices such as S&P 500, Dow 30, DAX...
+  * **1.2.4.2.** Stocks such as Apple, Alibaba, IBM...
+  * **1.2.4.3.** ETFs such as SPDR S&P 500, SPDR DJIA, iShares Russel 2000...
+  * **1.2.4.4.** Commodities such as Gold, Natural Gas, Silver...
+  * **1.2.4.5.**  The application should support chief monetary units in the world. Currencies such as Euro, American Dollar, Turkish Lira...
+  * **1.2.4.6.** Funds such as Pimko Total Return, Vanguard Total Stock Market Index Fund, American Funds Growth Fund of America...
+  * **1.2.4.7.** Bonds such as Euro Bund, UK Gild, Japan Government Bond...
+  * **1.2.4.8.** Cryptocurrencies such as Bitcoin, Ethereum, XRP...
+
+
 # 2. Non-Functional Requirements 
 
 ## 2.1. Security
-  * **2.1.1.** The website and the mobile application shall use secure HTTP (HTTPS) for all transfers.
-  * **2.1.2.** The website shall be secure against SQL injection, cross-site scripting, and cross-site request forgery attacks.
+  * **2.1.1.** The website and the mobile application shall use secure HTTP ([HTTPS](https://en.wikipedia.org/wiki/HTTPS)) for all transfers.
+  * **2.1.2.** The website shall be secure against [SQL injection](https://en.wikipedia.org/wiki/SQL_injection), [cross-site scripting](https://en.wikipedia.org/wiki/Cross-site_scripting), and [cross-site request forgery](https://en.wikipedia.org/wiki/Cross-site_request_forgery) attacks.
   * **2.1.3.** User passwords shall be stored in the database using a secure hashing algorithm.
   * **2.1.4.** The system should backup periodically.
 
@@ -199,8 +178,9 @@ The application should support Turkish characters. The language of the app shoul
    * **2.3.4.** The project shall be provided for both mobile and web platforms.
    * **2.3.5.** The system should work 7/24 with no more than 1% downtime.
    * **2.3.6.** The project should contain auxiliary features for disabled people.
+   * **2.3.7.** The system shall use [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding for all texts.
 
 ## 2.4. Annotations
-   * **2.4.1.** The W3C Web Annotation Data Model and W3C Web Annotation Protocol shall be used for annotations.
+   * **2.4.1.** The [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) and [W3C Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/) shall be used for annotations.
 
 
