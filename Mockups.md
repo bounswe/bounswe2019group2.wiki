@@ -5,19 +5,23 @@
 * **User Type:** Guest <br>
 
 **1- Emre lands on the homepage.**<br>
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/mockups/mockup1/1.png]]
+[[https://user-images.githubusercontent.com/32342117/54496212-b27d6980-48fd-11e9-8540-daf29982881f.png]]
 <br>
 **2- He searches for events about Trump.**<br>
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/mockups/mockup1/2.png]]
+[[https://user-images.githubusercontent.com/32342117/54496214-b27d6980-48fd-11e9-846f-2397ccbf177e.png]]
 <br>
 **3- He clicks one of the events and reads it.**<br>
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/mockups/mockup1/3.png]]
+[[https://user-images.githubusercontent.com/32342117/54496215-b3160000-48fd-11e9-9642-0edaffb669d0.png]]
 <br>
 **4- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/mockups/mockup1/4.png]]
+[[https://user-images.githubusercontent.com/32342117/54496155-400c8980-48fd-11e9-9883-c5e19faa9759.png]]
 <br>
-
-
+**5- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
+[[https://user-images.githubusercontent.com/32342117/54496176-6af6dd80-48fd-11e9-9cb6-a2af430b2d17.png]]
+<br>
+**6- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
+[[https://user-images.githubusercontent.com/32342117/54496184-8530bb80-48fd-11e9-8ed2-13f552c86dbd.png]]
+<br>
 
 ## Scenario 2: Looking at profiles of other users
 ***
