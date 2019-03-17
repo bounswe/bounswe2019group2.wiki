@@ -30,6 +30,7 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [[Personas, User Stories and Acceptance Criteria]]
 * [[Mockups]]
 * [[Use Case Diagrams]]
+* [[Sequence Diagrams]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
