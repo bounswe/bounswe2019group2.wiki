@@ -24,8 +24,8 @@
 [[https://user-images.githubusercontent.com/32342117/54496176-6af6dd80-48fd-11e9-9cb6-a2af430b2d17.png]]
 <br>
 <br>
-**6- After clicking the increase button, he realizes the percentage is increased from 63% to 64%. Emre gets a feeling that this website serves so many tools and information about economy. He decided to sign in but he couldn't do it because his advisor doctor suddenly came into the room and said "I'VE BEEN LOOKING FOR YOU FOR AN HOUR!!".**<br>
-[[https://user-images.githubusercontent.com/32342117/54496184-8530bb80-48fd-11e9-8ed2-13f552c86dbd.png]]
+**6- After clicking the increase button, he gets an alert that invites him to sign in. Emre gets a feeling that this platform serves so many tools and information about economy and trading equipments. He decided to sign in but he couldn't do it because his advisor doctor suddenly came into the room and said "I'VE BEEN LOOKING FOR YOU FOR AN HOUR!!".**<br>
+[[https://user-images.githubusercontent.com/32342117/54497134-42281580-4908-11e9-9a21-8ca92d482185.png]]
 <br>
 <br>
 
