@@ -15,6 +15,7 @@ Group 2
 * [[Personas, User Stories and Acceptance Criteria]]
 * [[Mockups]]
 * [[Use Case Diagrams]]
+* [[Class Diagram]]
 * [[Sequence Diagrams]]
 
 # Resources
