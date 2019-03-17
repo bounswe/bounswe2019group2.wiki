@@ -12,7 +12,7 @@ This is a traders platform for traders and enthusiasts of finance to easily keep
 
 Our privileged trader users can use the platform to buy and sell any trading equipment they want and keep track of their portfolios. Basic users can also enter their transactions manually to keep track of their portfolio. Users can also make predictions about the price levels, estimating whether the prices will drop or rise. What makes this platform unique is that it is also like a social media platform, where you can follow many inspiring users who will give tips on financial matters. You can comment and start discussions about finance and you can learn a lot from others. 
 
-<b>You will never walk alone Traiders are always there for you!</b>
+<b>You will never walk alone TrAiders are always there for you!</b>
 
 # Meetings
 * [Meeting #1 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) (13 Feb 2019)
