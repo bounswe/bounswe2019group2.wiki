@@ -71,7 +71,9 @@
 **Acceptance Criteria**
 
 * She can understand the interface because it is so simple and clear.
-* She can make her profile private to feel safer.
-* She can follow economic events and news to get more information.
-* She can read comments of other users.
+* She can reach any trading equipment even cryptocurrencies with ease.
+* She can see the previous close and the opening price and historical data related to the trading equipment.
+* She can make predictions daily to see how good she is at predicting markets.
+* She can set alarms for trading equipment to be notified when trading equipment exceeds a certain limit.
 * She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
+* She can see her profit/loss ratio and total investment she made so far on investment page.
