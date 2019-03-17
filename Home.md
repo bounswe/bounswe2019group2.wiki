@@ -35,6 +35,7 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [[A Quick Guide to Git and GitHub]]
 * [[Research on GitHub repositories]]
 * [[Communication Plan]]
+* [[Sequence Diagram Designing Tutorial]]
 
 # Members
 * [[Murat Can Bayraktar(Communicator)]] 
