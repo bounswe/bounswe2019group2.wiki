@@ -4,18 +4,23 @@
 
 **Persona**
 
-* Emre Tur is a 25 years old recently graduated emergency doctor who has large credit loans to both banks and government. He pays nearly his entire salary to these loans. Also when he is at work there will be nearly no free time due to the activity of emergency service.
+* Emre Tur is a 25 years old recently graduated emergency doctor who has large credit loans to both banks and government. He pays nearly his entire salary to these loans.
 
 **Story**
 
-* He believes that investments are an easy way to make profits. He is eager to enter the market however due to his loans he cannot do that. So he just tries to learn more details about the economy and follow daily economic events and he wants to do that with a hospital computer because he has so much time when he is at a watch in hospital.
+* He believes that investing is an easy way to make profit. He is eager to enter the market however due to his loans he cannot do that. So he just tries to learn more details about the economy and follow daily economic events and he wants to do that with a hospital computer because he has so much time when he is at a watch in hospital.
+
+**Preconditions**
+
+1. He uses a web browser and visits our webpage.
 
 **Acceptance Criteria**
 
-* He can see daily news about the economy and major economic events.
-* He can search and filter news with keywords.
-* He can see user comments about articles.
-* He can see the price of trading equipment.
+1. 1.1.5.1 , 1.1.5.2 , 1.1.5.3
+2. 1.1.7.1 , 1.1.7.2
+3. 1.1.9.2 
+4. 1.1.10.1 , 1.1.10.2
+
 ## 2) ÖZGE BOZKURT (BASIC USER)
 
 [![image](https://i.ibb.co/0KvVbBB/gozde.jpg)](https://i.ibb.co/0KvVbBB/gozde.jpg)
