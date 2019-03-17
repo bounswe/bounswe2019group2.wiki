@@ -1,12 +1,12 @@
 Group 2
 # Meetings
-|  |  |
+| Regular Meetings | Customer Meetings |
 | --- | --- |
-| [Meeting #1 - February 13](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) | [Meeting #2 - February 20](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232) |
- |[Customer Meeting #1 - February 22](https://github.com/bounswe/bounswe2019group2/wiki/Customer-Meeting-%231) | [Meeting #3 - February 27](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%233) |
-| [Meeting #4 - March 6](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%234) | [Meeting #5 - March 13](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%235)
-
-
+| [Meeting #1](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%231) | [Customer Meeting #1](https://github.com/bounswe/bounswe2019group2/wiki/Customer-Meeting-%231) | [Meeting #3](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%233) |
+ |[Meeting #2](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%232) |[Customer Meeting #2](https://github.com/bounswe/bounswe2019group2/wiki/Customer-Meeting-2-Date:-26.02.19)  |
+|[Meeting #3](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%233) | |
+|[Meeting #4](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%234) | |
+|[Meeting #5](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%235) | |
 
 # Project
 * [[Requirements]]
