@@ -66,7 +66,7 @@
 
 **Story**
 
-* She is not familiar with popular technology and generally avoids them. She prefers to do things in an old-fashioned way. Although her feelings on technology, one of her grandsons gifted her a smartphone for her birthday. Even though she doesn't like computers or mobile phones she was happy for her present and she decided to give it a try an not make his grandson upset. For a while, she has been seeing our advertisement which introduces our user-friendly mobile application on billboards. An idea has occurred to her which is with her new present and with our new mobile application, she could have started to make an investment.
+* She is not familiar with popular technology and generally avoids them. She prefers to do things in an old-fashioned way. Although her feelings on technology, one of her grandsons gifted her a smartphone for her birthday. Even though she doesn't like computers or mobile phones she was happy for her present and she decided to give it a try an not make his grandson upset. For a while, she has been seeing our advertisement which introduces our user-friendly mobile application on billboards. An idea has occurred to her which is with her new present and with our new mobile application, she could have started to make an investment. She asked her grandson for help...
 
 **Acceptance Criteria**
 
