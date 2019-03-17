@@ -59,9 +59,17 @@
 ![Google Pixel 2 (1)](https://user-images.githubusercontent.com/29541534/54119000-5ac69600-4405-11e9-8641-29fb81a3619c.png)
 <br><br>**2- Muazzez wants to invest her turkish liras to dollars and clik usd/try to see the fluctuations in detail.**<br>
 ![Google Pixel 2 1 (1)](https://user-images.githubusercontent.com/29541534/54118998-5ac69600-4405-11e9-94af-e8b24f6afc1b.png)
-<br><br>**3-After analyzing the fluctuations, she decides to buy US dollar and click buy button .**<br>
+
+<br><br>**4-She believes there will be increase in USD/TRY parity so she decides to vote up.**<br>
+![Google Pixel 2 5](https://user-images.githubusercontent.com/29541534/54491636-fdcd5300-48d0-11e9-83ba-af1f3446acd5.png)
+
+<br><br>**4-She confirms her prediction since predictions cannot be changed after a certain hour.**<br>
+![Google Pixel 2 7](https://user-images.githubusercontent.com/29541534/54491635-fd34bc80-48d0-11e9-9c06-39244f6c9582.png)
+
+<br><br>**5-After analyzing the fluctuations, she decides to buy US dollar and click buy button .**<br>
 ![Google Pixel 2 2 (1)](https://user-images.githubusercontent.com/29541534/54118997-5a2dff80-4405-11e9-864c-33bc2903031b.png)
-<br><br>**4-She puts a limit order to buy some amount of dollars.**<br>
+
+<br><br>**6-She puts a limit order to buy some amount of dollars.**<br>
 ![Google Pixel 2 3 (1)](https://user-images.githubusercontent.com/29541534/54118995-5a2dff80-4405-11e9-9ac5-4ae5858a3edb.png)
-<br><br>**5-After she gets notified, she goes to the investment tab to see her new investment.**<br>
+<br><br>**7-After she gets notified, she goes to the investment tab to see her new investment.**<br>
 ![Google Pixel 2 4 (1)](https://user-images.githubusercontent.com/29541534/54118994-5a2dff80-4405-11e9-9618-558bb8898865.png)
