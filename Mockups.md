@@ -1,26 +1,32 @@
-## Scenario 1
+## Scenario 1: Searching in articles and making decisions about a parity 
 ***
 * **User:** Emre Tur <br>
 * **Platform:** Web <br>
 * **User Type:** Guest <br>
 
-**1- Emre lands on the homepage.**<br>
+**1- Our guest user Emre is on another watch in the hospital. He got so much leisure time during night. He is interested into economy news. While he is surfing in the internet, he encounters our platform and visits it. He looks economic events.**<br>
 [[https://user-images.githubusercontent.com/32342117/54496212-b27d6980-48fd-11e9-8540-daf29982881f.png]]
 <br>
-**2- He searches for events about Trump.**<br>
+<br>
+**2- Emre clicks on the ARTICLES button then. Realizes the website is full of economy experts' articles. But he is not interested any article on the first page.**<br>
 [[https://user-images.githubusercontent.com/32342117/54496214-b27d6980-48fd-11e9-846f-2397ccbf177e.png]]
 <br>
-**3- He clicks one of the events and reads it.**<br>
+<br>
+**3- Emre realizes the SEARCH bar. Decides to use it to filter articles. He is using "Trump" as a keyword. After entering the word, there are related articles based on his keyword.**<br>
 [[https://user-images.githubusercontent.com/32342117/54496215-b3160000-48fd-11e9-9642-0edaffb669d0.png]]
 <br>
-**4- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
+<br>
+**4- But there is a problem. Emre's English skills are inadequate to read an article:( He is also curious about the current USD/TRY parity for a year to invest into. Then he clicks the USD/TRY on the portfolio bar, goes to the USD/TRY page.**<br>
 [[https://user-images.githubusercontent.com/32342117/54496155-400c8980-48fd-11e9-9883-c5e19faa9759.png]]
 <br>
-**5- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
+<br>
+**5- He looks to the daily details of the parity. He sees other (signed in) users are making 'clever' comments about the parity. He realizes he has to sign in to make comments about the parity. He also finds a daily expectation tool and clicks to the increase button as he guessed.**<br>
 [[https://user-images.githubusercontent.com/32342117/54496176-6af6dd80-48fd-11e9-9cb6-a2af430b2d17.png]]
 <br>
-**6- After reading the news, he decides to checkout USD. So he clicks on the USD/TRY parity on top of the screen.**<br>
+<br>
+**6- After clicking the increase button, he realizes the percentage is increased from 63% to 64%. Emre gets a feeling that this website serves so many tools and information about economy. He decided to sign in but he couldn't do it because his advisor doctor suddenly came into the room and said "I'VE BEEN LOOKING FOR YOU FOR AN HOUR!!".**<br>
 [[https://user-images.githubusercontent.com/32342117/54496184-8530bb80-48fd-11e9-8ed2-13f552c86dbd.png]]
+<br>
 <br>
 
 ## Scenario 2: Looking at profiles of other users
