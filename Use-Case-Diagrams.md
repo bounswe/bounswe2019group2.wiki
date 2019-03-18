@@ -1,1 +1,1 @@
-<a href="https://ibb.co/zRzXtLp"><img src="https://i.ibb.co/ts9q1Ng/g2-1.png" alt="g2-1" border="0"></a>
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/use_case_diagram.png]]
