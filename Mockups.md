@@ -1,4 +1,4 @@
-## Scenario 1: Searching in articles and making decisions about a parity 
+## Scenario 1: Searching in articles and Looking for a parity 
 ***
 * **User:** Emre Tur <br>
 * **Platform:** Web <br>
