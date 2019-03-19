@@ -4,7 +4,12 @@
 
 **Persona**
 
-* Emre Tur is a 25 years old recently graduated emergency doctor who has large credit loans to both banks and government. He pays nearly his entire salary to these loans.
+* 25 years old
+* Doctor
+* Recently graduated
+* Suffers credit loans
+* Spends nearly his entire salary to the loans
+* Curious about investing
 
 **Story**
 
@@ -12,7 +17,7 @@
 
 **Preconditions**
 
-1. He uses a web browser and visits our webpage.
+* He uses a web browser and visits our webpage.
 
 **Acceptance Criteria**
 
