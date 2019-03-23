@@ -7,7 +7,7 @@
 ## Make Manual Investment
 [[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/manual_investment.png]]
 ## Creating a Portfolio
-[[https://user-images.githubusercontent.com/44122592/54496693-81a03300-4903-11e9-85ae-fb71d00fa0e5.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/create_portfolio.png]]
 ## Follow a User
 ![FOLLOWUSER](https://user-images.githubusercontent.com/24240100/54496522-62080b00-4901-11e9-8bc9-6874d5d23eb3.png)
 ## Buy Order
