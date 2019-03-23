@@ -9,9 +9,11 @@
 ## Creating a Portfolio
 [[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/create_portfolio.png]]
 ## Follow a User
-![FOLLOWUSER](https://user-images.githubusercontent.com/24240100/54496522-62080b00-4901-11e9-8bc9-6874d5d23eb3.png)
+<img src="https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/FOLLOWUSER.png" width=500>
+
 ## Buy Order
-![BuyOrder](https://user-images.githubusercontent.com/24240100/54496528-6cc2a000-4901-11e9-946a-a7509ae39d01.png)
+<img src="https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/BuyOrder.png" width=500>
+
 ## Sign Up
 ![Sign up](https://user-images.githubusercontent.com/25434779/54855764-4b4a2580-4d00-11e9-8472-14b8ba7252d6.png)
 ## Search Equipment
