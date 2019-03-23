@@ -5,7 +5,7 @@
 ## Post Comment to Article
 [[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/post_comment.png]]
 ## Make Manual Investment
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/manual_investment.jpg]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/manual_investment.png]]
 ## Creating a Portfolio
 [[https://user-images.githubusercontent.com/44122592/54496693-81a03300-4903-11e9-85ae-fb71d00fa0e5.png]]
 ## Follow a User
