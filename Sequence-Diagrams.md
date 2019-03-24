@@ -1,7 +1,7 @@
 ## Sign In
 [[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/sign_in.png]]
 ## Sharing an Article
-[[https://user-images.githubusercontent.com/44122592/54496692-806f0600-4903-11e9-98ea-1c98badd360c.png]]
+![indir](https://user-images.githubusercontent.com/44122592/54884309-5b890e80-4e80-11e9-997f-85d12f7f1264.png)
 ## Post Comment to Article
 [[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/post_comment.png]]
 ## Make Manual Investment
