@@ -5,17 +5,6 @@
 **Meeting Location:** Bogazici University Northern Campus BM A6
 
 ## Attendees
-- Adil Numan Çelik
-- Buse Giledereli
-- Çağrı Atahan Canbeyler
-- Fatih İver
-- Mert Yüksekgönül
-- Muhammet Furkan Gök
-- Murat Can Bayraktar 
-- Rukiye Dilruba Köse
-- Özgür Solak
-- Yunus Emre İnci
-- Yunus Kardaş
 
 ## Agenda Items
 
