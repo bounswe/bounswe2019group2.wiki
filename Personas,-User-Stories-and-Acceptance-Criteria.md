@@ -93,10 +93,10 @@
 
 **Acceptance Criteria**
 
-* She can understand the interface because it is so simple and clear.
-* She can reach any trading equipment even cryptocurrencies with ease.
-* She can see the previous close and the opening price and historical data related to the trading equipment.
-* She can make predictions daily to see how good she is at predicting markets.
-* She can set alarms for trading equipment to be notified when trading equipment exceeds a certain limit.
-* She can use "buy/sell order" and "set stop/loss limit" functions to maximize her profit.
-* She can see her profit/loss ratio and total investment she made so far on investment page.
+* 2.3.1. & 2.3.4.
+* 1.2.2.2. 
+* 1.2.4.2. & 1.2.4.4. & 1.2.4.5. & 1.2.4.8.
+* 1.1.7.1. 
+* 1.1.7.3. & 1.1.7.4.
+* 1.1.8.6. & 1.1.8.7.
+* 1.1.9.1.
