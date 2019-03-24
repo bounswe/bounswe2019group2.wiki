@@ -1,1 +1,1 @@
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/Traders Platform Use Case Diagram(1).png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/Traders Platform Use Case Diagram (1).png]]
