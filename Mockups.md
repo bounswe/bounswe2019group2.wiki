@@ -64,7 +64,7 @@
 
 ## Scenario 3: Making an investment & Setting an alarm
 ***
-* **User:** Muazzes Ersoy <br>
+* **User:** Muazzes Çolak <br>
 * **Platform:** Mobile <br>
 * **User Type:** Trader <br>
 
