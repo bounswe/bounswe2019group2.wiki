@@ -4,7 +4,7 @@
 <img src="https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/FOLLOWUSER.png" width=500>
 
 ## Sharing an Article
-![indir](https://user-images.githubusercontent.com/44122592/54884753-9f324700-4e85-11e9-9768-b80f5498855d.png)
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/shareArticle.png]]
 ## Post Comment to Article
 [[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/postComment.png]]
 ## Make Manual Investment
@@ -16,10 +16,9 @@
 <img src="https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/BuyOrder.png" width=500>
 
 ## Sign Up
-![Sign up](https://user-images.githubusercontent.com/25434779/54871659-90ce2780-4dc0-11e9-9543-c61c12fc8d39.png)
-## Search Equipment
-![Search Equipment](https://user-images.githubusercontent.com/25434779/54855735-38cfec00-4d00-11e9-845b-09dcc7209013.png)
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/signUp.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/searchEquipment.png]]
 ## Track Event
-![Track Event](https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/trackEvent.png)
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/trackEvent.png]]
 ## Predict Equipment 
-![Predict Equipment](https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/predictEquipment.png)
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/predictEquipment.png]]
