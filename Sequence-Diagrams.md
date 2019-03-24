@@ -1,24 +1,24 @@
 ## Sign In
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/sign_in.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/signIn.png]]
 ## Follow a User
-<img src="https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/FOLLOWUSER.png" width=500>
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/followUser.png]]
 
 ## Sharing an Article
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/shareArticle.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/shareArticle.png]]
 ## Post Comment to Article
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/postComment.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/postComment.png]]
 ## Make Manual Investment
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/manualInvestment.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/manualInvestment.png]]
 ## Creating a Portfolio
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/createPortfolio.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/createPortfolio.png]]
 
 ## Buy Order
-<img src="https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/BuyOrder.png" width=500>
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/buyOrder.png]]
 
 ## Sign Up
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/signUp.png]]
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/searchEquipment.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/signUp.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/searchEquipment.png]]
 ## Track Event
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/trackEvent.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/trackEvent.png]]
 ## Predict Equipment 
-[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/predictEquipment.png]]
+[[https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/images/predictEquipment.png]]
