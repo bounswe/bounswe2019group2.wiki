@@ -19,6 +19,6 @@
 ## Search Equipment
 ![Search Equipment](https://user-images.githubusercontent.com/25434779/54855735-38cfec00-4d00-11e9-845b-09dcc7209013.png)
 ## Track Event
-![Track Event](https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/Track%20Events.png?raw=true)
+![Track Event](https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/Track%20Event%20.png)
 ## Predict Equipment 
 ![Predict Equipment](https://github.com/bounswe/bounswe2019group2/blob/master/design/sequence-diagrams/Predict%20Equipment.png)
