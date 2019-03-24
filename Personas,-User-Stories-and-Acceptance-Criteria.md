@@ -72,6 +72,14 @@
 
 **Persona**
 
+* Newly retired history teacher
+* She loves spending time with her grandchildren
+* Has a dream of buying a seaside residence
+* Interested in the stock market - nowadays
+* Suffers credit loans
+* Spends nearly his entire salary to the loans
+* Curious about investing
+
 * Muazzez Çolak is newly-retired from her job as a history teacher. Her age is 58. She likes spending time with her grandkids. She is interested in the stock market recently. She lives in Bilecik but she is planning to buy a new house at Yalova to spend her retired life. Unfortunately, her retirement bonus is not enough to buy any house at Yalova. To make her dreams come true, she has been searching for a way that she can use her retirement bonus. She knows how to follow the market thanks to her amateur interest in finance.
 
 **Story**
