@@ -38,7 +38,7 @@ Item | Notes |
 
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1- Updating Use Cases | Çağrı, Murat Can, Buse | March 24, 10:00 AM |
-| | 2- Updating Class Diagrams | Yunus, Fatih | March 24, 10:00 AM |
-| | 3- Updating Sequence Diagram | Mert, Dilruba, Yunus, Özgür, Adil | March 24, 10:00 AM |
-| | 4- Meeting Agenda | Murat Can | March 27, 10:00 AM |
+|:heavy_check_mark: | 1- Updating Use Cases | Çağrı, Murat Can, Buse | March 24, 10:00 AM |
+|:heavy_check_mark: | 2- Updating Class Diagrams | Yunus, Fatih | March 24, 10:00 AM |
+| :heavy_check_mark:| 3- Updating Sequence Diagram | Mert, Dilruba, Yunus, Özgür, Adil | March 24, 10:00 AM |
+| :heavy_check_mark:| 4- Meeting Agenda | Murat Can | March 27, 10:00 AM |
