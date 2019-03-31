@@ -59,4 +59,3 @@
 | :heavy_check_mark:| 5- Meeting Notes | Özgür | March 27, 10:00 AM |
 | :heavy_check_mark:| 6- Meeting Agenda | Adil | Apr 1, 5:00 PM |
 
-![class-diagram](https://user-images.githubusercontent.com/25434779/55294040-d5337600-5405-11e9-93df-78f5be5a998b.png)
