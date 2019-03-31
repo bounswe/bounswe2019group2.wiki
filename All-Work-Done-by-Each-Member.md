@@ -1,7 +1,7 @@
 ## Work Done by Each Member
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| :heavy_check_mark: | 1-Meeting Notes | Mert | February 17, 23:59 |
+| :heavy_check_mark: | 1-Meeting Notes 1-Meeting Notes1-Meeting Notes1-Meeting Notes1-Meeting Notes| Mert | February 17, 23:59 |
 | :heavy_check_mark:| 2-Readme Page | Dilruba | February 17, 23:59 |
 | :heavy_check_mark:| 3-Wiki Home Page | Furkan | February 17, 23:59 |
 |  :heavy_check_mark:| 4-Personal Wiki Pages | Everyone | February 17, 23:59 |
