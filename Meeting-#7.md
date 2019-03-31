@@ -44,4 +44,4 @@ Item | Notes |
 | | 1- Writing Executive Summary | Buse | March 31, 10:00 AM |
 | | 2- Creating Delivarables | Yunus,Dilruba | March 31, 10:00 AM |
 | | 3- Evaluation of the status | Mert , Furkan  | March 31, 10:00 AM |
-| :heavy_check_mark:| 4- Meeting Agenda | Özgür | March 27, 10:00 AM |
+| :heavy_check_mark:| 4- Meeting Notes | Özgür | March 27, 10:00 AM |
