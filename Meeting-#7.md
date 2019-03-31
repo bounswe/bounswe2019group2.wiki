@@ -31,7 +31,7 @@ Item | Notes |
 ----- | ---- |
 **1- Assessment of last week** | • The final situation of the repo, mockups and diagrams discussed. <br>• Decided that we need no further improvement for now. |
 **2- Improvements** | •  We discussed how can we improve our github page. <br> Concluded that we can utilize the github issues, milestones and project part more efficiently. And also we can do better with reviewing. Discussed about instructors' feedback on issues.|
-**3- The Milestone Report** | • We decided that we will write in the report. <br>• The report will be written in a Google Doc in the Drive, then the design will be made and report will be merged by a single group member.|
+**3- The Milestone Report** | • We decided what we will write in the report. <br>• The report will be written in a Google Doc in the Drive, then the design will be made and report will be merged by a single group member.|
 **4- Individual Milestone Deliverable** | • We discussed what might each of us need for the individual milestone, aka exam. <br> |
 
 ## Action Items
