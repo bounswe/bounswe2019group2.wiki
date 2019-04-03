@@ -16,6 +16,7 @@ People who attended:
 - Rukiye Dilruba Köse
 - Yunus Emre İnci
 - Yunus Kardaş
+- Özgür Solak
 
 
 ## Agenda Items
