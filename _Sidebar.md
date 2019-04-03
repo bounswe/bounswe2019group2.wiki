@@ -19,6 +19,7 @@ Group 2
 * [[Use Case Diagrams]]
 * [[Class Diagram]]
 * [[Sequence Diagrams]]
+* [[Milestone Report #1]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
