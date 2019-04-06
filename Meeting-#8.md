@@ -26,4 +26,19 @@ Item | Description
 **1- Assessment of last week** | • Are we done? If not, what should we do? Will be discussed.
 **2- Review of deliverables** | • Will talk about status of deliverables, and whether we should further improve them.
 **3- Project Plan** | •  We will decide how are we going to proceed with the project plan.
-**4- Reviewing** | •  Will talk about a concrete way of reviewing, maybe a guideline.
+
+
+## Discussion Items
+
+Item | Notes |
+----- | ---- |
+**1- Assessment of last week** | • The final situation of the repo was discussed. <br>• Decided that we don't need any further improvements for now. |
+**2- Review of deliverables** | •  We talked about status of deliverables and evaluated them during the meeting.<br> •  Decided that we are good with the submitted version, no need to consider previous deliverables for now.|
+**3- Project Plan** | • We went over project plan examples. <br>• We created a roadmap on how to proceed with the project plan. Shared responsibilities, decided on who will write it down and what the rest will do.|
+
+## Action Items
+
+| Done? | Item | Responsible | Due Date |
+| ---- | ---- | ---- | ---- |
+| :heavy_check_mark:| 1- Meeting Notes | Mert | April 7, 10:00 AM |
+| | 2-  Project Plan | Fatih, Furkan, Adil, Yunus| April 7, 10:00 AM |
