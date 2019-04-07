@@ -35,6 +35,7 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [[Use Case Diagrams]]
 * [[Class Diagram]]
 * [[Sequence Diagrams]]
+* [[Project Plan]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
