@@ -20,6 +20,8 @@
 * [[Class Diagram]]
 * [[Sequence Diagrams]]
 * [[Milestone Report #1]]
+* [[Project Plan]]
+
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
