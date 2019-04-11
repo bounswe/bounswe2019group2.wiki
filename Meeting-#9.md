@@ -1,6 +1,6 @@
 # Meeting Minute - 9
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** April 10, 18:00<br>
+**Meeting Date/Starting Time:** April 17, 18:00<br>
 **Meeting Purpose:** Discuss the assignments of the last week and this week <br>
 **Meeting Location:** Bogazici University Northern Campus (exact place TBA)
 
