@@ -41,4 +41,4 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes | Mert | April 7, 10:00 AM |
-| | 2-  Project Plan | Fatih, Furkan, Adil, Yunus| April 7, 10:00 AM |
+| :heavy_check_mark:| 2-  Project Plan | Fatih, Furkan, Adil, Yunus| April 7, 10:00 AM |
