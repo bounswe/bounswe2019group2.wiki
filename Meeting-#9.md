@@ -28,7 +28,7 @@ Item | Notes |
 **4- Development Media** | • Decided to use Python and Django. Yunus Emre will share a tutorial. For the frontend, we decided to use React. <br> • We will use Postgresql or MySQL, it will be decided when we get to there and familiarize with that point. <br> • How to use GitHub? We may utilize existing flows. <br> • Talked about MVC structure of Django.
 **5- First step** | • Everyone will setup Django and related media this week. |• We'll open a milestone for the project. Yunus Emre gave a short tutorial for a possible git workflow. <br>
 **6- Project Plan** | •  Talked about the feedback and discussed how to improve it. <br>
-**7- System Requirements for API ** | •  Will write the first draft as soon as possible for seeing what's ahead of us. <br>
+**7- System Requirements for API** | •  Will write the first draft as soon as possible for seeing what's ahead of us. 
 
 ## Action Items
 
