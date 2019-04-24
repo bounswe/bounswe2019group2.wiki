@@ -36,7 +36,7 @@ Item | Notes |
 **6- Postman Demo** | • Demonstrated the use of Postman as a tutorial to teammates. <br>
 **7- API Documentation** | • Talked about possible use of https://django-rest-swagger.readthedocs.io. <br>
 **8- External API** | • Datasets and external APIs can be abstracted as a class to implement other sources easily in the future.<br>
-**9- Code Formatter** | • We decided to stick to pep8. <br>
+**9- Code Formatter** | • We decided to stick to [PEP8](https://www.python.org/dev/peps/pep-0008/). <br>
 **10- PyCharm** | • Suggested development environment is PyCharm, due to its version control system, code formatting etc. <br>
 
  
