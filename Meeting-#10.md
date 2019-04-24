@@ -37,7 +37,7 @@ Item | Notes |
 **7- API Documentation** | • Talked about possible use of https://django-rest-swagger.readthedocs.io. <br>
 **8- External API** | • Datasets and external APIs can be abstracted as a class to implement other sources easily in the future.<br>
 **9- Code Formatter** | • We decided to stick to pep8. <br>
-**10- PyCharm** | • Suggested development environemnt is PyCharm, due to its version control system, code formatting etc. <br>
+**10- PyCharm** | • Suggested development environment is PyCharm, due to its version control system, code formatting etc. <br>
 
  
 ## Action Items
@@ -45,4 +45,6 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes | Mert | April 24, 10:00 AM |
-| | 2-  License to the repo| Yunus Emre| April 17, 10:00 AM |
+| | 2-  License to the repo | Yunus Emre | April 31, 10:00 AM |
+| | 3-  How to implement a cron job for parity | Fatih | April 31, 10:00 AM |
+| | 4-  Implementing models| Yunus Emre, Mert | April 31, 10:00 AM |
