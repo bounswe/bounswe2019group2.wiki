@@ -38,6 +38,7 @@ Item | Notes |
 **8- External API** | • Datasets and external APIs can be abstracted as a class to implement other sources easily in the future.<br>
 **9- Code Formatter** | • We decided to stick to [PEP8](https://www.python.org/dev/peps/pep-0008/). <br>
 **10- PyCharm** | • Suggested development environment is PyCharm, due to its version control system, code formatting etc. <br>
+**11- Issues** | • After the models are implemented, issues for views and tests will be opened. <br> • Person who is interested in the implementation will self-assign herself(until everyone has 1 implementation job and 1 test job that is assigned to her, only 1 issue per person). <br>
 
  
 ## Action Items
@@ -47,4 +48,5 @@ Item | Notes |
 | :heavy_check_mark:| 1- Meeting Notes | Mert | April 24, 10:00 AM |
 | | 2-  License to the repo | Yunus Emre | April 31, 10:00 AM |
 | | 3-  How to implement a cron job for parity | Fatih | April 31, 10:00 AM |
-| | 4-  Implementing models| Yunus Emre, Mert | April 31, 10:00 AM |
+| | 4-  Implementing models | Yunus Emre, Mert | April 31, 10:00 AM |
+| | 5-  Class Diagrams | Fatih | May 6, 10:00 AM |
