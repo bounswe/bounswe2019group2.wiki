@@ -17,7 +17,7 @@
 * **1.2.3.** System shall be able to provide the list of all of the existing parities in the system.
 
 ### 1.3 Investment
-* **1.3.1.** System shall list all investments of a user.
+* **1.3.1.** System shall provide a list of all investments for a user.
 * **1.3.2.** System shall allow a user to create a new investment.
 * **1.3.3.** System shall allow a user to delete an existing investment.
 * **1.3.4.** System shall provide a user current profit/loss for a given investment.
