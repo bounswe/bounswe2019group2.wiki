@@ -46,7 +46,7 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes | Mert | April 24, 10:00 AM |
-| | 2-  License to the repo | Yunus Emre | April 31, 10:00 AM |
+|  :heavy_check_mark:| 2-  License to the repo | Yunus Emre | April 31, 10:00 AM |
 | | 3-  How to implement a cron job for parity | Fatih | April 31, 10:00 AM |
-| | 4-  Implementing models | Yunus Emre, Mert | April 31, 10:00 AM |
+|  :heavy_check_mark:| 4-  Implementing models | Yunus Emre, Mert | April 31, 10:00 AM |
 | | 5-  Class Diagrams | Fatih | May 6, 10:00 AM |
