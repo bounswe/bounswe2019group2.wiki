@@ -44,7 +44,8 @@ Item | Notes |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes | Mert | April 17, 10:00 AM |
 | :heavy_check_mark:| 2-  Sharing Django Tutorial | Yunus Emre | April 19, 10:00 AM |
-| | 3-  Studying Django | Everyone | Indefinitely |
-| | 4-  Setting up Django | Everyone | April 19, 10:00 AM |
+| :heavy_check_mark:| 3-  Studying Django | Everyone | Indefinitely |
+| :heavy_check_mark:| 4-  Setting up Django | Everyone | April 19, 10:00 AM |
 | | 5-  Reviewing Project Plan | Furkan, Yunus, Adil, Buse, Murat | April 21, 10:00 AM |
-| | 6-  System Requirements for API | Mert, Yunus Emre | April 21, 10:00 AM |
+| :heavy_check_mark:| 6-  System Requirements for API | Mert, Yunus Emre | April 21, 10:00 AM |
+| :heavy_check_mark:| 7-  Integrate Travis | Mert | April 21, 10:00 AM |
