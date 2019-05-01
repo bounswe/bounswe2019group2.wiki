@@ -9,7 +9,7 @@
 
 ### 1.1 Registration and Authorization
 * **1.1.1.** System shall be able to register a user given a username, an email address and a password.
-* **1.1.2.** System shall be able to provide an endpoint for a user to sign in with their username and password.
+* **1.1.2.** System shall be able to provide an endpoint for a user to sign in with their email and password.
 
 ### 1.2 Parity
 * **1.2.1.** System shall be able to provide historic parity data.
