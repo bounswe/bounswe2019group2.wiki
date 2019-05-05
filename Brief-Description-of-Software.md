@@ -14,7 +14,7 @@ Below, you may see the complete list of endpoints our application provides to th
 ### Parity Rates
 
 *  Get current exchange rate of the given parity at [api.traiders-practice.tk/parity](http://api.traiders-practice.tk/parity)
-*  Get historical exhange rate of the given parity at [api.traiders-practice.tk/parity/<date>](http://api.traiders-practice.tk/parity/<date>)
+*  Get historical exhange rate of the given parity at [api.traiders-practice.tk/parity/<date>](http://api.traiders-practice.tk/parity/"date")
 *  Display all parities that exist in the system at [api.traiders-practice.tk/parity/list](http://api.traiders-practice.tk/register)
 
 ### Manual Investments
