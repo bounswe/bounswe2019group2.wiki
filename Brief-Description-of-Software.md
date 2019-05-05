@@ -8,20 +8,20 @@ Below, you may see the complete list of endpoints our application provides to th
 
 ### Registration and Login
 
-*  Register at [traiders-practice.tk/register](http://traiders-practice.tk/register)
-*  Log in at [traiders-practice.tk/login](http://traiders-practice.tk/login)
+*  Register at [api.traiders-practice.tk/register](http://api.traiders-practice.tk/register)
+*  Log in at [api.traiders-practice.tk/login](http://api.traiders-practice.tk/login)
 
 ### Parity Rates
 
-*  Get current exchange rate of the given parity at [traiders-practice.tk/parity](http://traiders-practice.tk/parity)
-*  Get historical exhange rate of the given parity at [traiders-practice.tk/parity/<date>](http://traiders-practice.tk/parity/<date>)
-*  Display all parities that exist in the system at [traiders-practice.tk/parity/list](http://traiders-practice.tk/register)
+*  Get current exchange rate of the given parity at [api.traiders-practice.tk/parity](http://api.traiders-practice.tk/parity)
+*  Get historical exhange rate of the given parity at [api.traiders-practice.tk/parity/<date>](http://api.traiders-practice.tk/parity/<date>)
+*  Display all parities that exist in the system at [api.traiders-practice.tk/parity/list](http://api.traiders-practice.tk/register)
 
 ### Manual Investments
 
-*  Create, delete and list manual investments at [traiders-practice.tk/investments](http://traiders-practice.tk/investments)
-*  Get your profit for a specific investment at [traiders-practice.tk/profit](http://traiders-practice.tk/profit)
-*  Get your total profit from all the investments you've made at [traiders-practice.tk/total_profit](http://traiders-practice.tk/total_profit)
+*  Create, delete and list manual investments at [api.traiders-practice.tk/investments](http://api.traiders-practice.tk/investments)
+*  Get your profit for a specific investment at [api.traiders-practice.tk/profit](http://api.traiders-practice.tk/profit)
+*  Get your total profit from all the investments you've made at [api.traiders-practice.tk/total_profit](http://api.traiders-practice.tk/total_profit)
 
 ### Documentation
-*  If you need more information, you may find it at [traiders-practice.tk/doc](http://traiders-practice.tk/doc)
+*  If you need more information, you may find it at [api.traiders-practice.tk/doc](http://api.traiders-practice.tk/doc)
