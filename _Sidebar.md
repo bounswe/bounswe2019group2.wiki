@@ -23,11 +23,11 @@
 * [[Sequence Diagrams]]
 * [[Milestone Report #1]]
 * [[Project Plan]]
-* [[Design for API]]
 
 # Practice App
 * [[Brief Description of Software]]
 * [[User Manual]]
+* [[Design for API]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
