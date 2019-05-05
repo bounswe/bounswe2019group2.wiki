@@ -25,6 +25,9 @@
 * [[Project Plan]]
 * [[Design for API]]
 
+# Practice App
+* [[Brief Description of Software]]
+* [[User Manual]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
