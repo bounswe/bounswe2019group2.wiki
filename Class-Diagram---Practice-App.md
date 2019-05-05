@@ -1,0 +1,1 @@
+![Practice App - Class Diagram](https://user-images.githubusercontent.com/29541534/57201555-fc500b00-6fa2-11e9-979e-0649e075f856.png)
