@@ -20,8 +20,8 @@ Below, you may see the complete list of endpoints our application provides to th
 ### Manual Investments
 
 *  Create, delete and list manual investments at [api.traiders-practice.tk/investments](http://api.traiders-practice.tk/investments)
-*  Get your profit for a specific investment at [api.traiders-practice.tk/profit](http://api.traiders-practice.tk/profit)
-*  Get your total profit from all the investments you've made at [api.traiders-practice.tk/total_profit](http://api.traiders-practice.tk/total_profit)
+*  Get your profit for a specific investment at [api.traiders-practice.tk/investments/profit](http://api.traiders-practice.tk/investments/profit)
+*  Get your total profit from all the investments you've made at [api.traiders-practice.tk/investments/total_profit](http://api.traiders-practice.tk/investments/total_profit)
 
 ### Documentation
 *  If you need more information, you may find it at [api.traiders-practice.tk/doc](http://api.traiders-practice.tk/doc)
