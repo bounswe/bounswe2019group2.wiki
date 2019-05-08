@@ -29,6 +29,7 @@
 * [[User Manual]]
 * [[Design for API]]
 * [[API System Requirements]]
+* [[Practice App Deployment Notes]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
