@@ -28,7 +28,7 @@
 * [[Brief Description of Software]]
 * [[User Manual]]
 * [[API Use Case Diagram]]
-* [[Class Diagram Practice App]]
+* [[API Class Diagram]]
 * [[API Sequence Diagram]]
 * [[API System Requirements]]
 * [[Practice App Deployment Notes]]
