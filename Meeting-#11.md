@@ -44,4 +44,3 @@ Item | Notes |
 | | 7-  Migrate new image files in design elements to the repo and review them | Dilruba, Fatih | May 11, 10:00 AM |
 | | 8-  Document the "Coding Meeting #1 (TBC)"  | Murat | May 11, 10:00 AM |
 | | 9-  API Documentation  | TBA | May 11, 10:00 AM |
-
