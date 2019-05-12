@@ -1,5 +1,5 @@
 # Table of Contents
- * [Glossary](#glossary)
+ * [Glossary](https://github.com/bounswe/bounswe2019group2/wiki/Requirements#glossary)
  * [1. System Requirements](#1-system-requirements)
      * [1.1. Registration and Authorization](#11-registration)
      * [1.2. Parity](#12-parity)
