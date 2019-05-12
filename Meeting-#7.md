@@ -39,7 +39,7 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Writing Executive Summary | Buse | March 31, 10:00 AM |
-| | 2-  Milestone Report -  Summary of Work Done, Copy-Paste Part for Deliverables | Yunus Emre, Dilruba | March 31, 10:00 AM |
+| :heavy_check_mark:| 2-  Milestone Report -  Summary of Work Done, Copy-Paste Part for Deliverables | Yunus Emre, Dilruba | March 31, 10:00 AM |
 | :heavy_check_mark:| 3- Milestone Report -  Status and Evaluation of Deliverables Part| Mert | March 31, 10:00 AM |
 | | 4- Milestone Report -  Merging Report, Design Part| Fatih | March 31, 10:00 AM |
 | :heavy_check_mark:| 5- Meeting Notes | Özgür | March 27, 10:00 AM |
