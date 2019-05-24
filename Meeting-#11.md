@@ -36,11 +36,11 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes | Mert | April 24, 10:00 AM |
-| | 2-  Executive Summary | Buse | May 11, 10:00 AM |
-| | 3-  List Status and Evaluation of Deliverables | Mert | May 11, 10:00 AM |
-| | 4-  Summary of work done by each member | Everyone | May 11, 10:00 AM |
-| | 5-  Project Plan | Fatih, Furkan, Adil, Yunus | May 11, 10:00 AM |
-| | 6-  Evaluation of tools and processes  | Yunus Emre | May 11, 10:00 AM |
-| | 7-  Migrate new image files in design elements to the repo and review them | Dilruba, Fatih | May 11, 10:00 AM |
+| :heavy_check_mark:| 2-  Executive Summary | Buse | May 11, 10:00 AM |
+| :heavy_check_mark:| 3-  List Status and Evaluation of Deliverables | Mert | May 11, 10:00 AM |
+| :heavy_check_mark:| 4-  Summary of work done by each member | Everyone | May 11, 10:00 AM |
+| :heavy_check_mark:| 5-  Project Plan | Fatih, Furkan, Adil, Yunus | May 11, 10:00 AM |
+| :heavy_check_mark:| 6-  Evaluation of tools and processes  | Yunus Emre | May 11, 10:00 AM |
+| :heavy_check_mark:| 7-  Migrate new image files in design elements to the repo and review them | Dilruba, Fatih | May 11, 10:00 AM |
 | | 8-  Document the "Coding Meeting #1 (TBC)"  | Murat | May 11, 10:00 AM |
-| | 9-  API Documentation  | TBA | May 11, 10:00 AM |
+| :heavy_check_mark:| 9-  API Documentation  | TBA | May 11, 10:00 AM |
