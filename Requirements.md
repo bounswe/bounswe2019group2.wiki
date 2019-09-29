@@ -31,7 +31,7 @@ Note: Aliases for terms are given in parentheses.
 * **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example a comment or a tag on a single web page or image. 
 * **Article:** A piece of writing of users about trading and investment. Articles have a title and meant to be somewhat longer although the system does not put any restrictions on length.
 * **Asset:** Assets describe investments of trading users which are physically held in the platform. 
-* **Basic User:** A basic is a user who can use all the functionality of the system other than making real investments.
+* **Basic User:** A basic user is a user who can use all the functionality of the system other than making real investments.
 * **Comment:** Comments can be written below articles or trading equipments by users to share their ideas.
 * **Economic Event (Event):** Economic events are important incidents that may effect the economy, such as publication of an economical statistic or figure, a speech of an economic leader, a government's bond auction etc. An event's importance level designated with an integer from 1 to 3. 
 * **Guest:** A user who is using the platform but has not signed up yet. 
