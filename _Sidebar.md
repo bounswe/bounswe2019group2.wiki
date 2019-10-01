@@ -43,12 +43,13 @@
 # Members
 * [[Murat Can Bayraktar(Communicator)]] 
 * [[Mert Yüksekgönül]]
-* [[Adil Numan Çelik]]
-* [[Buse Giledereli]]
+* ~~[[Adil Numan Çelik]]~~
+* ~~[[Buse Giledereli]]~~
 * [[Yunus Emre İnci]]
-* [[Çağrı Atahan Canbeyler]]
+* ~~[[Çağrı Atahan Canbeyler]]~~
 * [[Fatih İver]]
 * [[Muhammet Furkan Gök]]
 * [[Rukiye Dilruba Köse]]
 * [[Özgür Solak]]
-* [[Yunus Kardaş]]
+* [[Harun Eren]]
+* ~~[[Yunus Kardaş]]~~
