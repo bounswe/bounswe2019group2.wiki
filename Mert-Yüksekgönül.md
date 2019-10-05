@@ -8,6 +8,6 @@ I am hoping to further continue my studies with a PhD. I am broadly interested i
 * **Uncertainty** in deep networks (https://arxiv.org/abs/1506.02142 is a good read) <br>
 * To be honest basically anything that is **random**, can be **differentiated** and **optimized**. <br>
 * 2 Publications of mine so far! <br> 
-Pretraining boosts out-of-domain robustness for pose estimation networks: arxiv.org/abs/1909.11229  <br>
-Learning maximally-predictive prototypes in Multiple Instance Learning : arxiv.org/abs/1910.00965
+Pretraining boosts out-of-domain robustness for pose estimation networks: https://arxiv.org/abs/1909.11229  <br>
+Learning maximally-predictive prototypes in Multiple Instance Learning : https://arxiv.org/abs/1910.00965
 Contact : mert.yuksekgonul@boun.edu.tr
