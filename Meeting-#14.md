@@ -22,6 +22,7 @@ Item | Description
 **1- Implementation Schedule** | • What to implement next to speed up parallel
 **2- Project Plan** | • Updating project plan
 **3- Standards** | • What software and design standards will be followed?
+**4- Group Communicator** | • After Murat's departure, who will be the new communicator?
 
 ## Discussion Items
 
