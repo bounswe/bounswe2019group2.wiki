@@ -1,8 +1,8 @@
 # Meeting Minute - 14
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** Oct 1, 16:30<br>
+**Meeting Date/Starting Time:** Oct 8, 16:00<br>
 **Meeting Purpose:** Kicking off for Milestone1<br>
-**Meeting Location:** CMPE Building A2
+**Meeting Location:** CMPE Building A6
 
 ## Attendees
 People who attended:
