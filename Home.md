@@ -30,7 +30,7 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [Meeting #11 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2311) (8 May 2019)
 * [Meeting #12 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2312) (28 Sep 2019)
 * [Meeting #13 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2313) (1 Oct 2019)
-
+* [Meeting #14 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2314) (8 Oct 2019)
 
 # Project
 * [[Requirements]]
@@ -49,14 +49,15 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [[Sequence Diagram Designing Tutorial]]
 
 # Members
-* [[Murat Can Bayraktar(Communicator)]] 
-* [[Mert Yüksekgönül]]
-* [[Yunus Emre İnci]]
+
 * [[Fatih İver]]
-* [[Muhammet Furkan Gök]]
-* [[Rukiye Dilruba Köse]]
-* [[Özgür Solak]]
 * [[Harun Eren]]
+* [[Mert Yüksekgönül]]
+* [[Muhammet Furkan Gök]]
+* [[Özgür Solak]]
+* [[Rukiye Dilruba Köse]]
+* [[Yunus Emre İnci]]
+* ~~[[Murat Can Bayraktar]]~~
 * ~~[[Adil Numan Çelik]]~~
 * ~~[[Buse Giledereli]]~~
 * ~~[[Çağrı Atahan Canbeyler]]~~
