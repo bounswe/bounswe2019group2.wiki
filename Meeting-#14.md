@@ -31,6 +31,7 @@ Item | Notes |
 **2- Project Plan** | • Update project plan, look for a collaborative tool. <br>
 **3- Design Standards** | • AirBNB standards will be followed for frontend. <br>
 **4- IBAN** | • Using real IBANs would be better. Can use public ones, i.e. LOSEV, TSK.. <br> 
+**5- Swift** | • In the future, we might also be asked to use foreign IBAN addresses, ie SWIFT operations etc. <br> 
 
 
 ## Action Items
