@@ -30,6 +30,7 @@ Item | Notes |
 **1- Implementation Schedule** | • To enable parallel implementation and execution, what should we implement? <br> • Parity and Equipments should be implemented. <br> • Login/Authorization, Article, Parity, Equipment models and related API endpoints are next steps. <br>
 **2- Project Plan** | • Update project plan, look for a collaborative tool. <br>
 **3- Design Standards** | • AirBNB standards will be followed for frontend. <br>
+**4- IBAN** | • Using real IBANs would be better. Can use public ones, i.e. LOSEV, TSK.. <br> 
 
 
 ## Action Items
