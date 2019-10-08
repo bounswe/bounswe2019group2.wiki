@@ -41,11 +41,11 @@ Item | Notes |
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes for Meeting#13 | Mert | Oct 5, 10:00 AM |
-| | 2-  Meeting Notes for Meeting#12 | Mert | Oct 5, 10:00 AM |
-| | 3- Backend Initialization of Project | Yunus Emre | Oct 5, 10:00 AM |
-| | 4- Mobile Initialization of Project | Fatih | Oct 5, 10:00 AM |
-| | 5- Frontend Initialization of Project | Furkan | Oct 5, 10:00 AM |
-| | 6- Self Study | Everyone | Oct 5, 10:00 AM |
-| | 7- Code Standards | Mert, Furkan, Fatih | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 2-  Meeting Notes for Meeting#12 | Mert | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 3- Backend Initialization of Project | Yunus Emre | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 4- Mobile Initialization of Project | Fatih | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 5- Frontend Initialization of Project | Furkan | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 6- Self Study | Everyone | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 7- Code Standards | Mert, Furkan, Fatih | Oct 5, 10:00 AM |
 | | 8- Meeting Structures | Fatih, Yunus Emre | Oct 5, 10:00 AM |
-| | 9- Database & Models | Mert | Oct 5, 10:00 AM |
+| :heavy_check_mark:| 9- Database & Models | Mert | Oct 5, 10:00 AM |
