@@ -1,8 +1,8 @@
 # Meeting Minute - 14
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** Oct 8, 16:00<br>
+**Meeting Date/Starting Time:** Oct 1, 16:30<br>
 **Meeting Purpose:** Kicking off for Milestone1<br>
-**Meeting Location:** CMPE Building A6
+**Meeting Location:** CMPE Building A2
 
 ## Attendees
 People who attended:
@@ -33,7 +33,9 @@ Item | Notes |
 **3- Design Standards** | • AirBNB standards will be followed for frontend. <br>
 **4- IBAN** | • Using real IBANs would be better. Can use public ones, i.e. LOSEV, TSK.. <br> 
 **5- Swift** | • In the future, we might also be asked to use foreign IBAN addresses, ie SWIFT operations etc. <br> 
-
+**6- Issues** | • Everyone will open issues beforehand, when one has time she will take it on herself and start implementing. We will not wait until the next meeting to open the issues. <br> 
+**7- Milestone** | • We will use weekly milestones. If the time interval is shorter, then we will discuss in a next meeting. <br> 
+**8- Milestone** | • We will use weekly milestones. If the time interval is shorter, then we will discuss in a next meeting. <br> 
 
 ## Action Items
 
@@ -44,3 +46,6 @@ Item | Notes |
 | | 3-  Login & Authorization | | Oct 12, 10:00 AM |
 | | 4-  Parity & Equipment | | Oct 12, 10:00 AM |
 | | 5-  Article & Comment | | Oct 12, 10:00 AM |
+| | 6-  Setup Milestones | | Oct 12, 10:00 AM |
+| | 7-   | | Oct 12, 10:00 AM |
+| | 8-   | | Oct 12, 10:00 AM |
