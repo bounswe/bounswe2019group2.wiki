@@ -1,6 +1,6 @@
 # Meeting Minute - 14
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** Oct 1, 16:30<br>
+**Meeting Date/Starting Time:** Oct 8, 16:30<br>
 **Meeting Purpose:** Kicking off for Milestone1<br>
 **Meeting Location:** CMPE Building A2
 
@@ -35,17 +35,15 @@ Item | Notes |
 **5- Swift** | • In the future, we might also be asked to use foreign IBAN addresses, ie SWIFT operations etc. <br> 
 **6- Issues** | • Everyone will open issues beforehand, when one has time she will take it on herself and start implementing. We will not wait until the next meeting to open the issues. <br> 
 **7- Milestone** | • We will use weekly milestones. If the time interval is shorter, then we will discuss in a next meeting. <br> 
-**8- Milestone** | • We will use weekly milestones. If the time interval is shorter, then we will discuss in a next meeting. <br> 
+**7- Deliverables for M1** | • Homepage : Article, parity, equipment, comment, users, registration ,login, google maps for 22 Oct. <br> 
 
 ## Action Items
 
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes for Meeting#14 | Mert | Oct 5, 10:00 AM |
-| | 2-  Project Plan | | Oct 12, 10:00 AM |
-| | 3-  Login & Authorization | | Oct 12, 10:00 AM |
-| | 4-  Parity & Equipment | | Oct 12, 10:00 AM |
-| | 5-  Article & Comment | | Oct 12, 10:00 AM |
-| | 6-  Setup Milestones | | Oct 12, 10:00 AM |
-| | 7-   | | Oct 12, 10:00 AM |
-| | 8-   | | Oct 12, 10:00 AM |
+| | 2-  Project Plan / Look for a new program | Fatih | Oct 12, 10:00 AM |
+| | 3-  Login & Authorization | Issue | Oct 12, 10:00 AM |
+| | 4-  Parity & Equipment | Issue | Oct 12, 10:00 AM |
+| | 5-  Article & Comment | Issue | Oct 12, 10:00 AM |
+| | 6-  Setup Milestones | Everyone | Oct 12, 10:00 AM |
