@@ -1,4 +1,4 @@
-# Meeting Minute - 14
+# Meeting Minute - 15
 ## Meeting Information <br>
 **Meeting Date/Starting Time:** Oct 15, 16:30<br>
 **Meeting Purpose:** Kicking off for Milestone1<br>
