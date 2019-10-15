@@ -56,7 +56,7 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [[Muhammet Furkan Gök]]
 * [[Özgür Solak]]
 * [[Rukiye Dilruba Köse]]
-* [[Yunus Emre İnci]]
+* [[Yunus Emre İnci(Communicator)]]
 * ~~[[Murat Can Bayraktar(Communicator)]]~~
 * ~~[[Adil Numan Çelik]]~~
 * ~~[[Buse Giledereli]]~~
