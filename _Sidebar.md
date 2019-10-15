@@ -45,14 +45,14 @@
 * [[Sequence Diagram Designing Tutorial]]
 
 # Members
-* [[Murat Can Bayraktar(Communicator)]] 
 * [[Mert Yüksekgönül]]
-* [[Yunus Emre İnci]]
+* [[Yunus Emre İnci(Communicator)]]
 * [[Fatih İver]]
 * [[Muhammet Furkan Gök]]
 * [[Rukiye Dilruba Köse]]
 * [[Özgür Solak]]
 * [[Harun Eren]]
+* ~~[[Murat Can Bayraktar(Communicator)]]~~
 * ~~[[Adil Numan Çelik]]~~
 * ~~[[Buse Giledereli]]~~
 * ~~[[Çağrı Atahan Canbeyler]]~~
