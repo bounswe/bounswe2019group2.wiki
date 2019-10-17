@@ -1,6 +1,6 @@
 # Hello, welcome to my page!
 
- am currently a computer engineering student at Bogazici University.
+I am currently a computer engineering student at Bogazici University.
 
 You can contact me via:
 
