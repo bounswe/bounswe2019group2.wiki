@@ -52,6 +52,7 @@
 * [[Rukiye Dilruba Köse]]
 * [[Özgür Solak]]
 * [[Harun Eren]]
+* [[Alperen Kürşat Özkan]]
 * ~~[[Murat Can Bayraktar(Communicator)]]~~
 * ~~[[Adil Numan Çelik]]~~
 * ~~[[Buse Giledereli]]~~
