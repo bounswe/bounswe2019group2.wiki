@@ -29,7 +29,7 @@
 Note: Aliases for terms are given in parentheses.
 
 * **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example a comment or a tag on a single web page or image. 
-* **Article:** A piece of writing of users about trading and investment. Articles have a title and meant to be somewhat longer although the system does not put any restrictions on length.
+* **Article:** A piece of writing of users about trading and investment. Articles have a title and meant to be somewhat longer.
 * **Asset:** Assets describe investments of trading users which are physically held in the platform. 
 * **Basic User:** A basic user is a user who can use all the functionality of the system other than making real investments.
 * **Comment:** Comments can be written below articles or trading equipments by users to share their ideas.
