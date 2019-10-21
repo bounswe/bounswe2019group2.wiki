@@ -20,23 +20,14 @@
 
 # Project
 * [[Requirements]]
+* [[Mockups]]
 * [[User Types]]
 * [[Personas, User Stories and Acceptance Criteria]]
-* [[Mockups]]
 * [[Use Case Diagrams]]
 * [[Class Diagram]]
 * [[Sequence Diagrams]]
 * [[Milestone Report #1]]
 * [[Project Plan]]
-
-# Practice App
-* [[Brief Description of Software]]
-* [[User Manual]]
-* [[API Use Case Diagram]]
-* [[API Class Diagram]]
-* [[API Sequence Diagram]]
-* [[API System Requirements]]
-* [[Practice App Deployment Notes]]
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
