@@ -19,19 +19,16 @@ People who attended:
 Item | Description
 ---- | ----
 **1- Evaluation of Milestone#1** | • Critique of Milestone#1. <br> • How can we improve our presentation skills for the next one? <br> • Necessary actions for given feedback (password & iban validation, 4 digit ratios, become trader checkbox).
-**1- Planning the future** | • Next feature(s) to implement. <br>
+**2- Planning the future** | • Next feature(s) to implement. <br>
 
 ## Discussion Items
 
 Item | Notes |
 ----- | ---- |
-**1- Dummy Data** | • We need to add dummy data for presentations and milestones. <br> |
-**2- Parity API** | • We need to find an api for fetching the currencies and conversion. <br> • We need to add parity/latest endpoint.|
-**3-  Notifications** | • Notifications will be a problem that is hard to tackle. We need to start looking for ways. <br> |
-**4-  Project Plan** | • Everyone will write down their own work and items. <br> |
-**5-  Diagrams** | • Will be reviewed by one member and updated accordingly. <br> |
-**6-  Annotation** | • Important topic. We need mockups and we will look for implementing & documenting annotations. <br> |
-
+**1- Evaluation of Milestone#1** | • We will do a preparation meeting for the next milestone, decide our roles beforehand, and do a quick test of the presentation. <br> | 
+**2- Development Method** | • We will do group coding sessions more frequently.
+**3- Tracking of progress** | • Make a wiki page for requirements to track our progress. (checkboxes for each team.)<br> • Focus on doing as many requirements as possible by the next milestone. <br> • Reference requirements in issues.
+**4- Next week** | • Each team will implement requirements 1.1.1, 1.1.2, 1.1.3, 1.1.4. |
 
 ## Action Items
 
