@@ -13,6 +13,7 @@ People who attended:
 - Özgür Solak
 - Harun Eren
 - Alperen Kürşad Özkan
+- Rukiye Dilruba Köse
 
 ## Agenda Items
 
@@ -34,8 +35,6 @@ Item | Notes |
 
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| :heavy_check_mark:| 1- Meeting Notes for Meeting#15 | Mert | Oct 21, 10:00 AM |
-| :heavy_check_mark:| 2- Project Plan | Everyone | Oct 21, 10:00 AM |
-| :heavy_check_mark:| 3- Annotation Mockup | Fatih, Mert | Oct 21, 10:00 AM |
-| :heavy_check_mark:| 4- Class Diagram | Yunus Emre | Oct 21, 10:00 AM |
-| :heavy_check_mark:| 5- Review Requirements | Furkan  | Oct 21, 10:00 AM |
+| :heavy_check_mark:| 1- Meeting Notes for Meeting#15 | Yunus |  |
+| | 2- Requirements tracking table | Yunus | Oct 26, 10:00 AM |
+| | 3- Implement requirements 1.1.[1234] | Everyone  | Oct 29, 10:00 AM |
