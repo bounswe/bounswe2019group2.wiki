@@ -1,5 +1,7 @@
+###  **How to update a checkbox?**
 
-
+You need to delete the space between the brackets and type 'x'
+# 
 
 - [ ] **1.1.1. Sign Up**
  - [ ]   1.1.1.1. Guests shall be able to sign up by providing their e-mail address, name, surname, location and choosing a [password](#glossary). If the guests wants to register as a trading user, they shall also provide [IBAN](https://en.wikipedia.org/wiki/International_Bank_Account_Number) of their bank account. Location information shall be given using Google Maps. 
