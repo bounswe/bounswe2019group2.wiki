@@ -26,12 +26,13 @@ Item | Description
 
 Item | Notes |
 ----- | ---- |
-**1- Evaluation of Milestone#1** | • We will do a preparation meeting for the next milestone, decide our roles beforehand, and do a quick test of the presentation. <br> | 
-**2- Development Method** | • We will do group coding sessions more frequently.
+**1- Google Login** | • We discussed how to do it. Backend, mobile and frontend should implement it collectively. We will handle it during a study time. <br> | 
+**2- API Docs** | • If we are not logged in, we cannot display the api docs. Need to fix it. <br>
+**3- Implementing together** | • We'll hold an implementation meeting. We'll use the free time on Tuesday as an implementation meeting. <br>
 
 ## Action Items
 
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
 | :heavy_check_mark:| 1- Meeting Notes for Meeting#17 | Mert | Oct 04, 10:00 AM |
-| | 2- Item | Person | Oct 04, 10:00 AM |
+| | 2- Implementation Meeting | Subset of backend, frontend and mobile teams | Oct 04, 10:00 AM |
