@@ -26,10 +26,10 @@ Item | Description
 
 Item | Notes |
 ----- | ---- |
-**1- Last Week ** | • We cannot complete pages for frontend since we need few more backend endpoints. We will give higher priority to complete specific pages. <br> |
-**2- Milestone2 ** | • We are hoping to complete all/or most of the user requirements in 3 weeks. <br> |
-**3- Dates ** | • Are all of the dates kept in the database in the same format? If not, we need to fix it. <br>|
-**4- Fetching parity data ** | • We are going to use AlphaVantage with replacing the API key periodically, since there is no API for parities with infinite number of requests. <br>|
+** 1- Last Week ** | • We cannot complete pages for frontend since we need few more backend endpoints. We will give higher priority to complete specific pages. <br> |
+** 2- Milestone2 ** | • We are hoping to complete all/or most of the user requirements in 3 weeks. <br> |
+** 3- Dates ** | • Are all of the dates kept in the database in the same format? If not, we need to fix it. <br>|
+** 4- Fetching parity data ** | • We are going to use AlphaVantage with replacing the API key periodically, since there is no API for parities with infinite number of requests. <br>|
 
 ## Action Items
 
