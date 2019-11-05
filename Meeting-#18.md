@@ -1,0 +1,36 @@
+# Meeting Minute - 18
+## Meeting Information <br>
+**Meeting Date/Starting Time:** Oct 31, 20:20<br>
+**Meeting Purpose:** Weekly catch-up, planning ahead<br>
+**Meeting Location:** CMPE Building A4
+
+## Attendees
+People who attended:
+- Mert Yüksekgönül
+- Yunus Emre İnci
+- Fatih İver
+- Muhammet Furkan Gök
+- Özgür Solak
+- Harun Eren
+- Alperen Kürşad Özkan
+- Rukiye Dilruba Köse
+
+## Agenda Items
+
+Item | Description
+---- | ----
+**1- Evaluation of Last week** | • How did the requirement oriented plan go? <br> • How to do better in general? <br>
+**2- Milestone2 Coming Up** | • What would we like to have for milestone2? <br>|
+
+## Discussion Items
+
+Item | Notes |
+----- | ---- |
+**1- Last Week ** | •  <br> |
+**2- Milestone2 ** | •  <br> |
+
+## Action Items
+
+| Done? | Item | Responsible | Due Date |
+| ---- | ---- | ---- | ---- |
+| :heavy_check_mark:| 1- Meeting Notes for Meeting#18 | Mert | Oct 04, 10:00 AM |
