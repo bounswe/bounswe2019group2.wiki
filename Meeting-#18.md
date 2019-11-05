@@ -38,4 +38,4 @@ Item | Notes |
 
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| :heavy_check_mark:| 1- Meeting Notes for Meeting#18 | Mert | Oct 04, 10:00 AM |
+| :heavy_check_mark:| 1- Meeting Notes for Meeting#18 | Mert | Dec 05, 10:00 AM |
