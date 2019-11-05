@@ -19,6 +19,7 @@
 |[Meeting #15](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2315) | |
 |[Meeting #16](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2316) | |
 |[Meeting #17](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2317) | |
+|[Meeting #18](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2318) | |
 
 # Project
 * [[Requirements]]
