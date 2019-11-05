@@ -30,6 +30,9 @@ Item | Notes |
 ** 2- Milestone2 ** | • We are hoping to complete all/or most of the user requirements in 3 weeks. <br> |
 ** 3- Dates ** | • Are all of the dates kept in the database in the same format? If not, we need to fix it. <br>|
 ** 4- Fetching parity data ** | • We are going to use AlphaVantage with replacing the API key periodically, since there is no API for parities with infinite number of requests. <br>|
+** 5- Frontend Milestone ** | • Weekly Req: Equipment page, event page, parity page, create/edit/delete article/comment. <br>|
+** 6- Backend Milestone ** | • Weekly Req: Comment like, parity data fetchleme, event data fetchleme, portfolio, prediction API, register IBAN check <br>|
+** 7- Mobile Milestone ** | • Weekly Req: Event, equipment. <br>|
 
 ## Action Items
 
