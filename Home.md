@@ -33,7 +33,9 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [Meeting #14 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2314) (8 Oct 2019)
 * [Meeting #15 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2315) (15 Oct 2019)
 * [Meeting #16 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2316) (22 Oct 2019)
-* [Meeting #17 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2317) (04 Nov 2019)
+* [Meeting #17 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2317) (01 Nov 2019)
+* [Meeting #18 ](https://github.com/bounswe/bounswe2019group2/wiki/Meeting-%2318) (05 Nov 2019)
+
 
 # Milestones
 * [Milestone#1](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/M1-CMPE451.md)
