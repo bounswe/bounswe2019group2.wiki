@@ -40,7 +40,7 @@ Note: Aliases for terms are given in parentheses.
 * **Parity:** A pair of trading equipments. Parities describe a valid conversion from one equipment type to another.
 * **Password:** A string of characters that allows access to the system. Passwords are at least 8 characters long, can include letters, digits and special characters.
 * **Portfolio:** A collection of parities the user selects to follow them together.
-* **Sign up:** Registering to the system by providing e-mail address, name, surname, location and choosing a password. 
+* **Sign up:** Registering to the system by providing an e-mail address, name, surname, location and choosing a password. 
 * **Trading equipment (Equipment):** Any valuable in which users can invest, such as: indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies. A trading equipment does not have a price by itself, price of equipments are only existent within a parity.
 * **Trading User (Trader):**  In addition to basic users' functionalities, trading users are able to buy and sell trading equipment on the platform.
 
