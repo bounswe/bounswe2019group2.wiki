@@ -28,20 +28,21 @@
 # Glossary
 Note: Aliases for terms are given in parentheses.
 
+* **Admin User:** An administrative user who can ban users and manage contents such as parities, articles, comments and economic events.
 * **Annotation:** A note or comment typically used to convey information about a resource or associations between resources. For example a comment or a tag on a single web page or image. 
 * **Article:** A piece of writing of users about trading and investment. Articles have a title and meant to be somewhat longer.
 * **Asset:** Assets describe investments of trading users which are physically held in the platform. 
 * **Basic User:** A basic user is a user who can use all the functionality of the system other than making real investments.
-* **Comment:** Comments can be written below articles or trading equipments by users to share their ideas.
-* **Economic Event (Event):** Economic events are important incidents that may effect the economy, such as publication of an economical statistic or figure, a speech of an economic leader, a government's bond auction etc. An event's importance level designated with an integer from 1 to 3. 
+* **Comment:** Comments can be written below articles and trading equipments by users to share their ideas.
+* **Economic Event (Event):** Economic events are important incidents that may effect the economy, such as a publication of a statistic. An event's importance level designated with an integer from 1 to 3. 
 * **Guest:** A user who is using the platform but has not signed up yet. 
 * **Investment:** Two types of investments exists in the platform. One is the type of investments that are manually entered by users, and other is the assets that are physically held in the platform. 
 * **Parity:** A pair of trading equipments. Parities describe a valid conversion from one equipment type to another.
 * **Password:** A string of characters that allows access to the system. Passwords are at least 8 characters long, can include letters, digits and special characters.
 * **Portfolio:** A collection of parities the user selects to follow them together.
-* **Sign up:** Registering to the system by providing the necessary information. 
+* **Sign up:** Registering to the system by providing e-mail address, name, surname, location and choosing a password. 
 * **Trading equipment (Equipment):** Any valuable in which users can invest, such as: indices, stocks, ETFs, commodities, currencies, funds, bonds and cryptocurrencies. A trading equipment does not have a price by itself, price of equipments are only existent within a parity.
-* **Trading User (Trader):**  In addition to basic users, trading users are able to buy and sell trading equipment on the platform.
+* **Trading User (Trader):**  In addition to basic users' functionalities, trading users are able to buy and sell trading equipment on the platform.
 
 
 
@@ -102,7 +103,7 @@ The reader is highly encouraged to read the [glossary](#glossary) before reading
 ### 1.1.8. Investments
   * **1.1.8.1.** Users shall have a "My Investments" section which contains information about their assets that are physically held in the platform and also manual investments which they made outside of the platform. 
   * **1.1.8.2.** Users shall be able to enter manual investments.
-  * **1.1.8.3.** Traders shall have to verify their e-mail address before making an investment.
+  * **1.1.8.3.** Traders and basic users shall have to verify their e-mail address before making an investment.
   * **1.1.8.4.** Traders shall be able to buy trading equipment by selling another equipment from their assets if a conversion exists between those equipments.  For example, a trader could sell Turkish liras (TRY) to buy United States dollars (USD) whereas he couldn't directly convert his golds to Apple stocks because such a conversion does not exist.
   * **1.1.8.5.** Traders shall also have an option of paying with a credit card instead of selling their assets when making an investment.
   * **1.1.8.6.** Traders shall be able to give buy orders for a desired ratio. When the current price goes below the desired ratio, the system shall make the buy automatically.
@@ -164,7 +165,7 @@ The system shall support following equipments and possible conversions between t
   * **2.1.1.** The website and the mobile application shall use secure HTTP ([HTTPS](https://en.wikipedia.org/wiki/HTTPS)) for all transfers.
   * **2.1.2.** The website shall be secure against [SQL injection](https://en.wikipedia.org/wiki/SQL_injection), [cross-site scripting](https://en.wikipedia.org/wiki/Cross-site_scripting), and [cross-site request forgery](https://en.wikipedia.org/wiki/Cross-site_request_forgery) attacks.
   * **2.1.3.** User passwords shall be stored in the database using a secure hashing algorithm.
-  * **2.1.4.** The system should backup periodically.
+  * **2.1.4.** The system should backup weekly.
 
 ## 2.2. Performance
    * **2.2.1.** The system shall be able to handle 1000 HTTP requests per second.
@@ -173,7 +174,7 @@ The system shall support following equipments and possible conversions between t
 
 ## 2.3. Availability and Accessibility
    * **2.3.1.** The website and the mobile application shall be available in English.
-   * **2.3.2.** The project should work on any web browser.
+   * **2.3.2.** The project should work on Safari 10 and above, Chrome 70 and above, Opera 60 and above, Firefox 60 and above.
    * **2.3.3.** The application shall work on Android 4.4 and later.
    * **2.3.4.** The project shall be provided for both mobile and web platforms.
    * **2.3.5.** The system should work 7/24 with no more than 1% downtime.
