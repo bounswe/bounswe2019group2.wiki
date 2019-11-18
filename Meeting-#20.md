@@ -21,7 +21,7 @@ Item | Description
 ---- | ----
 **1- Milestone 2** | • Decide scenarios <br> • Write quality content for demo <br> • Decide time and place for demo preparation meeting. <br>
 **2- Parity API** | • Is it slow? How can we improve it? <br> • Should backend return percent changes? <br> • Parities under the navbar. <br>|
-**3- API before Milestone2 | • Anything needs to be done before Milestone2?
+**3- API before Milestone2** | • Anything needs to be done before Milestone2?
 
 ## Discussion Items
 
