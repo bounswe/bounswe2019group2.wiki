@@ -1,6 +1,6 @@
 # Meeting Minute - 18
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** Nov 5, 20:20<br>
+**Meeting Date/Starting Time:** Nov 5, 15:00<br>
 **Meeting Purpose:** Weekly catch-up, planning ahead<br>
 **Meeting Location:** CMPE Building A4
 
