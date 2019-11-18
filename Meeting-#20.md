@@ -19,7 +19,7 @@ People who attended:
 
 Item | Description
 ---- | ----
-**1- Milestone 2** | • Decide scenarios  • Decide time and place for demo preparation meeting. <br>
+**1- Milestone 2** | • Decide scenarios <br> • Decide time and place for demo preparation meeting. <br>
 **2- Parity API** | • Is it slow? How can we improve it? <br> • Should backend return percent changes? <br> • Parities under the navbar. <br>|
 
 ## Discussion Items
