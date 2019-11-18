@@ -68,7 +68,7 @@ The reader is highly encouraged to read the [glossary](#glossary) before reading
 ### 1.1.3. Profile
   * **1.1.3.1.** Each user shall have a profile page.
   * **1.1.3.2.** Users' prediction success rate for each parity shall be visible on their profile page. There should be a lower limit to the number of predictions for the success rate to be visible on the profile page.
-  * **1.1.3.3.** Users' public portfolios shall be shown on their profile page.
+  * **1.1.3.3.** Users' portfolios shall be shown on their profile page.
   * **1.1.3.4.** Users shall be able to set their profile to be public or private.
   * **1.1.3.5.** Public profiles shall be visible to all users and guests. 
   * **1.1.3.6.** If a user profile is private, then the content produced by that user shall only be visible to its followers.
