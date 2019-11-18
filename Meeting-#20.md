@@ -26,7 +26,7 @@ Item | Description
 
 Item | Notes |
 ----- | ---- |
-** 1- Last Week ** | • We cannot complete pages for frontend since we need few more backend endpoints. We will give higher priority to complete specific pages. <br> |
+** 1- ** | •|
 
 ## Action Items
 
