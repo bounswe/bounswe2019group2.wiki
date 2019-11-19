@@ -27,7 +27,8 @@ Item | Description
 
 Item | Notes |
 ----- | ---- |
-** 1- ** Frontend| • Investments Page, Event Follow, Redirect on-click (parity), Articles on homepage, Predictions, success rate on profile and parity.|
+** 1-  Frontend **| • Investments Page, Event Follow, Redirect on-click (parity), Articles on homepage, Predictions, success rate on profile and parity, parities below navbar.|
+** 2-  Scenario 1 **| • .|
 
 ## Action Items
 
