@@ -41,6 +41,7 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 # Milestones
 * [Milestone#1](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/M1-CMPE451.md)
 * [Milestone#2](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/M2-CMPE451.md)
+* [Milestone#3](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/M3-CMPE451.md)
 
 # Project
 * [[Requirements]]
