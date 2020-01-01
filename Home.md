@@ -53,6 +53,9 @@ Our privileged trader users can use the platform to buy and sell any trading equ
 * [[Sequence Diagrams]]
 * [[Project Plan]]
 * [[Final Project Plan]]
+* [System Manual](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/system_manual.md)
+* [User Manual](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/user_manual.md)
+* [TrAiders Annotation Server](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/annotation_implementation.md)
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
