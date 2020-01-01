@@ -32,6 +32,9 @@
 * [[Sequence Diagrams]]
 * [[Milestone Report #1]]
 * [[Project Plan]]
+* [System Manual](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/system_manual.md)
+* [User Manual](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/user_manual.md)
+* [TrAiders Annotation Server](https://github.com/bounswe/bounswe2019group2/blob/master/deliverables/annotation_implementation.md)
 
 # Resources
 * [[A Quick Guide to Git and GitHub]]
